@@ -201,11 +201,13 @@ has small plates with the Pali editions it gives:
 
 - **4NT** (s.4nt.org) — **SR BJT VRI MS** side by side (in the reader
   itself: [Compare](/compare)).
+- **Buddhadust** (buddhadust.net) — **BJT VRI MS05**: Michael Olds'
+  translation into English, where he has one.
 - **Digital Pali Reader** — **SR VRI**, Thai and Burmese editions.
 - **Tipitaka.lk** — **BJT**, the Buddha Jayanti Tipiṭaka.
 - **SuttaCentral** — **MS**.
-- **Theravada.ru**, **Theravada.su** — Russian interface only (Theravada.su
-  for the Dīgha Nikāya, the one collection complete there).
+- **Theravada.ru**, **Theravada.su** — Russian interface only (Theravada.su,
+  **VRI**, for the Dīgha Nikāya, the one collection complete there).
 
 On Vinaya texts whose rule changed over the course of the story, a
 **Final** link next to the menu jumps to the rule's final wording.
