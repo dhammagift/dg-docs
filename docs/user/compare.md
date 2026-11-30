@@ -131,7 +131,7 @@ In detail, with every place: [editions-problems.md](https://github.com/dhammagif
 | Thai edition of 1893 (King Chulalongkorn) | Thailand, Thai | the first printed Tipiṭaka, 39 volumes; a candidate |
 | Fifth Council (Mandalay, 1871, the Kuthodaw marble slabs) | Myanmar, Burmese | the older Burmese text; a candidate |
 
-Not planned: the Nālandā Devanāgarī edition (a reprint of the Sixth Council text, the same as VRI) and the Sipsongpanna manuscripts (a collection of manuscripts, not a printed canon).
+A national edition here is the Tipiṭaka as a people kept and handed it down in its own manuscripts. The Nālandā Devanāgarī edition is not one: it is the Sixth Council text (the same as VRI) set in another script, so it is not planned. The Tai Lue (Sipsongpanna), Lanna, Mon and Shan traditions are national, but they live in manuscripts only: there is no printed edition yet to set line by line beside the others.
 
 Which would you like first, or do you know where one of them is in digital form? Tell us:
 [GitHub](https://github.com/dhammagift/offline-data/issues), [Telegram](https://t.me/dhamma_gift) or
