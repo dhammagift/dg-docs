@@ -121,6 +121,22 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ❗ | 1145 places left where a word stands in another line (in 777 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
 
 In detail, with every place: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Editions we plan to add
+
+| Edition | Country, script | Where it stands |
+|---|---|---|
+| Cambodian Tipiṭaka (Buddhist Institute, Phnom Penh, 1929-1969) | Cambodia, Khmer | national; its Pali is typed for about a third of the volumes ([Silicon Wat](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription), CC0); SN 56.11, DN 22, MN 141 and SN 12.2 already compared; waiting for the rest of the typing |
+| Lao Tipiṭaka | Laos, Lao | no printed Pali canon in digital form found yet (only a Lao translation from Thai); we are asking monks in Laos |
+| Thai edition of 1893 (King Chulalongkorn) | Thailand, Thai | the first printed Tipiṭaka, 39 volumes; a candidate |
+| Fifth Council (Mandalay, 1871, the Kuthodaw marble slabs) | Myanmar, Burmese | the older Burmese text; a candidate |
+
+Not planned: the Nālandā Devanāgarī edition (a reprint of the Sixth Council text, the same as VRI) and the Sipsongpanna manuscripts (a collection of manuscripts, not a printed canon).
+
+Which would you like first, or do you know where one of them is in digital form? Tell us:
+[GitHub](https://github.com/dhammagift/offline-data/issues), [Telegram](https://t.me/dhamma_gift) or
+[e-mail](mailto:agiftofdhamma@gmail.com).
+
 ## Found a mistake?
 
 Send the line link (**✦ → Link**) and what is wrong:
