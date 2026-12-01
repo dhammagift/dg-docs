@@ -24,7 +24,7 @@ editions of the Canon at once, with the differences highlighted.
 ## Only on Dhamma.Gift
 
 - **Six editions of the Canon, the differences in one click.** Any sutta line by line in Siam Rath
-  (Thailand), Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar), the Mahāsaṅgīti, its 2005 print and PTS,
+  (Thailand), Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar), the Mahāsaṅgīti as printed in 2005, its current digital text and PTS,
   with the places where they differ highlighted. See [Compare](/compare).
 - **Search by meaning over the Suttas and the Vinaya.** Describe a passage in your own words, in English or
   Russian, and get the sutta: [`parable of the saw`](https://dhamma.gift/?q=parable%20of%20the%20saw) finds MN 21, [`how not to fear death`](https://dhamma.gift/?q=how%20not%20to%20fear%20death) AN 4.184,
@@ -107,7 +107,7 @@ s.dhamma.gift (the Thai, BJT and CST editions side by side). See
 ## Compare 6 Pali Canon editions
 
 Any text line by line in six editions of the Canon: the three national ones — Siam Rath (Thailand),
-Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar) — then the Mahāsaṅgīti, its 2005 print and PTS. One click
+Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar) — then the Mahāsaṅgīti as printed in 2005, its current digital text and PTS. One click
 highlights where they differ; the national editions decide the reading. ✦ → **Compare** on any line, or the
 **Compare** reader mode (**Alt+Shift+2**). See [Compare](/compare), with each edition's known problems.
 

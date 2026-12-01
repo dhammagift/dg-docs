@@ -35,7 +35,7 @@ The apps work online and offline. Throughout this policy an iOS app behaves exac
 - [Chrome Extension](https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd)
 - [Firefox Add-on](https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/)
 - [Microsoft Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj)
-- Safari Extension for macOS (App Store: "Dict.Dhamma.Gift Extension", not published yet). The
+- [Safari Extension for macOS](https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865) (Mac App Store: "Dict.Dhamma.Gift Extension"). The
   app that installs it only opens Safari's settings; it collects nothing.
 
 ### Cloud Synchronization (Optional)
@@ -259,6 +259,16 @@ CST editions side by side. Each edition keeps the license of its source:
 Each variant reading carries the license of the edition it comes from.
 Details, file by file:
 [LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/LICENSE.md).
+
+### Other English translations: each under its own terms
+
+- **Bhikkhu Bodhi**: only the suttas SuttaCentral publishes by him, under the same terms. MN, SN and AN
+  © Wisdom Publications, [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/); DN 1, 2 and 15
+  © Buddhist Publication Society, for free distribution. The text is verbatim, only cut onto the lines.
+  [BODHI-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/BODHI-LICENSE.md).
+- **Peter Harvey**: SN 56.11, from [Access to Insight](https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.harv.html),
+  under its terms: free of charge, derivatives marked as such, the license text included.
+  [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
 
 ### Everything else — free, non-commercial use only
 

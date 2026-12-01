@@ -21,6 +21,10 @@ Bhikkhu's English among them, and in six editions of the Canon with the
 differences highlighted in one click ([Compare](/compare)). Try it live below (this is the real reader, not a demo
 clone — click around, switch modes, change the font):
 
+Other numberings open the text too, in the search box or the address: Buddha Jayanti (`sn5.12.2.1`),
+PTS volume and page (`SN v 421`, `D ii 47`, `Vin ii 105`) and the Khandhakas (`Mv I.6.10`, `Cv V.1`) —
+e.g. [dhamma.gift/D ii 47](https://dhamma.gift/D%20ii%2047) opens DN 14 at that page.
+
 <AppFrame src="/dn22?lang=en" title="Live reader — DN 22" height={700} />
 
 ## The icons above the text

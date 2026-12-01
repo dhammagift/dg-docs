@@ -35,8 +35,8 @@ import SiteLink from '@site/src/components/SiteLink';
 - [Расширение для Chrome](https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd)
 - [Расширение для Firefox](https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/)
 - [Расширение для Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj)
-- Расширение для Safari на macOS (App Store: «Dict.Dhamma.Gift Extension»,
-  ещё не опубликовано). Приложение, которое его устанавливает, только открывает настройки Safari и
+- [Расширение для Safari на macOS](https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865) (Mac App Store: «Dict.Dhamma.Gift Extension»).
+  Приложение, которое его устанавливает, только открывает настройки Safari и
   ничего не собирает.
 
 ### Облачная синхронизация (опционально)
@@ -262,6 +262,16 @@ Dhamma.gift использует
 Каждое разночтение идёт под лицензией издания, из которого оно взято.
 Подробно, по файлам:
 [LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/LICENSE.md).
+
+### Другие английские переводы: у каждого свои условия
+
+- **Бхиккху Бодхи**: только сутты, которые SuttaCentral публикует в его переводе, на тех же условиях. MN, SN и AN
+  © Wisdom Publications, [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/); DN 1, 2 и 15
+  © Buddhist Publication Society, для бесплатного распространения. Текст дословный, только разнесён по строкам.
+  [BODHI-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/BODHI-LICENSE.md).
+- **Питер Харви**: SN 56.11, с [Access to Insight](https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.harv.html),
+  на его условиях: бесплатно, производные отмечены как производные, текст лицензии приложен.
+  [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
 
 ### Всё остальное — бесплатно и только для некоммерческого использования
 

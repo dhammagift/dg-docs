@@ -42,13 +42,16 @@ Aksharamukha и DharmaMitra. Включается и выключается кл
   <a href="https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/"><img src="/assets/img/buttons/firefox-cta.png" alt="Firefox Add-ons" style={{maxWidth: '180px'}} /></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj"><img src="/assets/img/buttons/edge-cta.png" alt="Microsoft Edge Add-ons" style={{maxWidth: '180px'}} /></a>
   <a href="https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd"><img src="/assets/img/buttons/opera-cta.png" alt="Opera: установка из Chrome Web Store" style={{maxWidth: '180px'}} /></a>
+  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/appstore-cta.png" alt="Safari на macOS: Mac App Store" style={{height: '56px'}} /></a>
 </div>
 
 Отдельной страницы в каталоге Opera нет: в Opera расширение ставится из
 Chrome Web Store (кнопка Opera выше ведёт туда).
 
-Скрипт для Tampermonkey (подходит и для Safari: наше расширение для Safari на
-macOS ещё не опубликовано): [инструкция по установке](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md).
+Safari на macOS: **Dict.Dhamma.Gift Extension** в Mac App Store (кнопка App Store выше); там статья открывается
+во всплывающем окне или в новом окне.
+
+Скрипт для Tampermonkey, для других браузеров: [инструкция по установке](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md).
 Плагин всплывающего словаря можно встроить на любой сайт — [описание здесь](https://github.com/dhammagift/dictPlugin?tab=readme-ov-file#dictplugin).
 
 <ExtensionMock />

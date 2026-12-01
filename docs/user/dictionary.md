@@ -87,6 +87,11 @@ a particular context) shows that Pali phrase in italics instead of *def.* A
 second line, *adhivacana* →, names what the Suttas call by this word, with
 those suttas.
 
+It works the other way too. A word of a simile's image leads to its term, marked *metaphor*: *sibbinī* (the seamstress)
+→ *taṇhā* clinging, AN 6.61. A word inside a term's definition leads to that term: *kāmupādāna* → *def.* →
+*upādāna* sustaining, MN 9; a word found in several definitions lists them under *In the definitions of*. The
+*ariyassa vinaye* pairs work both ways: *gīta* (singing) → *ruṇṇa* weeping, AN 3.107.
+
 The **built-in DPD** mode works fully offline: the definitions from the Suttas and the Vinaya and DPD's
 short meanings load once (as a script, in English or Russian) and every lookup
 after that runs locally in the browser — no request to dict.dhamma.gift or
@@ -241,7 +246,7 @@ The app for phones has a few things of its own:
 Dict.Dhamma.Gift is a separate site you can open directly:
 [dict.dhamma.gift](https://dict.dhamma.gift). It also works outside
 Dhamma.Gift as a [browser extension](/browser-extension) (Chrome, Firefox,
-Edge, Opera), in the side panel by default (in Firefox, a popup). The DPD popup dictionary is
+Edge, Opera, Safari on macOS), in the side panel by default (in Firefox, a popup). The DPD popup dictionary is
 available as a Tampermonkey script
 ([installation](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md));
 the plugin can be embedded on any site
