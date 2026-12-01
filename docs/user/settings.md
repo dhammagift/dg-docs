@@ -119,7 +119,7 @@ anywhere.
 
 ## Pali root text
 
-**Editions in the reader** — **SR**, **BJT**, **VRI**, **MS**, **MS05**,
+**Editions in the reader** — **SR**, **BJT**, **VRI**, **MS05**, **MS**,
 **PTS**: the reader shows the Pali in the editions you pick; a line an
 edition lacks comes from the Mahāsaṅgīti (MS). Several editions are shown
 line by line or one column each. Works for the Suttas and the Vinaya, and
