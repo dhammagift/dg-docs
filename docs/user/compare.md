@@ -24,7 +24,7 @@ Only here are all six editions of the Pali Canon side by side: any text, line by
 | [**VRI**](#chaṭṭha-saṅgāyana-vri) | Chaṭṭha Saṅgāyana (Sixth Council, 1954-1956) | Myanmar, Burmese | national | [Tipitaka.org](https://tipitaka.org) |
 | [**MS05**](#mahāsaṅgīti-2005-printed-ms05) | Mahāsaṅgīti 2005, as printed | Roman script | derived: the Sixth Council edition (Myanmar) in Roman script | [Tipitaka2500](https://tipitaka2500.github.io) |
 | [**MS**](#mahāsaṅgīti-ms) | Mahāsaṅgīti | Roman script | derived from MS05: SuttaCentral's segments and edits | [SuttaCentral](https://suttacentral.net) |
-| [**PTS**](#pts) | Pali Text Society (from the 1880s) | UK, Roman script | critical, European: from manuscripts of Sri Lanka, Myanmar and Thailand | [GRETIL](https://gretil.sub.uni-goettingen.de/) |
+| [**PTS**](#pts) | Pali Text Society (from the 1880s) | UK, Roman script | critical, European: from manuscripts of Sri Lanka, Myanmar and Thailand | [GRETIL](https://gretil.sub.uni-goettingen.de/), © Pali Text Society and Dhammakaya Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 A tag leads to the edition's known problems, below.
 
@@ -114,10 +114,64 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 
 | | what | where |
 |---|---|---|
-| ✅ | lines out of place put back: 577 lines in 73 texts, and 150 lines in 11 texts where a repeated passage shifted the alignment | [sn35.229:1.1](https://dhamma.gift/sn35.229?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an4.102:3.2](https://dhamma.gift/an4.102?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ❗ | 1995 places left where a word stands in another line (in 777 more the edition prints a passage twice, which is no error); worked through by plan, twice a week |  |
+| ✅ | lines out of place put back: 577 lines in 73 texts, and 185 lines in 19 texts where a repeated passage shifted the alignment | [sn35.229:1.1](https://dhamma.gift/sn35.229?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an4.102:3.2](https://dhamma.gift/an4.102?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | a chain of headings printed as one line split into its MS headings: 3079 lines in 96 texts (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | the closing ti of a quotation, printed by PTS as a word of its own, put back on its line: 3026 lines in 1570 texts (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | a line that also held the next, empty line cut at the point where both match (mostly a section title at the end: Buddha Jayanti `[sāriputta sīhanādo]`, Thai Paṭṭhāna `kusalattikahetudukaṃ`): 716 lines (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ❗ | 1145 places left where a word stands in another line (in 777 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
 
 In detail, with every place: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Editions we plan to add
+
+| Edition | Country, script | Where it stands |
+|---|---|---|
+| Cambodian Tipiṭaka (Buddhist Institute, Phnom Penh, 1929-1969) | Cambodia, Khmer | national; its Pali is typed for about a third of the volumes ([Silicon Wat](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription), CC0); SN 56.11, DN 22, MN 141 and SN 12.2 already compared; waiting for the rest of the typing |
+| Lao Tipiṭaka | Laos, Lao | no printed Pali canon in digital form found yet (only a Lao translation from Thai); we are asking monks in Laos |
+| Thai edition of 1893 (King Chulalongkorn) | Thailand, Thai | the first printed Tipiṭaka, 39 volumes; a candidate |
+| Fifth Council (Mandalay, 1871, the Kuthodaw marble slabs) | Myanmar, Burmese | the older Burmese text; a candidate |
+
+A national edition here is the Tipiṭaka as a people kept and handed it down in its own manuscripts. The Nālandā Devanāgarī edition is not one: it is the Sixth Council text (the same as VRI) set in another script, so it is not planned. The Tai Lue (Sipsongpanna), Lanna, Mon and Shan traditions are national, but they live in manuscripts only: there is no printed edition yet to set line by line beside the others.
+
+Which would you like first, or do you know where one of them is in digital form? Tell us:
+[GitHub](https://github.com/dhammagift/offline-data/issues), [Telegram](https://t.me/dhamma_gift) or
+[e-mail](mailto:agiftofdhamma@gmail.com).
+
+## Manuscripts online
+
+The printed editions compared here are editors' digests of manuscripts, sometimes with their own corrections. A reading can be checked in the manuscripts themselves. Each row is one body of manuscripts: different rows are different manuscripts, even within one country, and they may differ from each other. Where the same scans are on two sites, both links are in one row. Collections are given by their own (English) names. When you quote a manuscript, give its collection and shelfmark.
+
+| Tradition (script) | Our edition of it | Collection | Where the scans are | What it holds |
+|---|---|---|---|---|
+| Central Thailand (Khom) | [SR](#siam-rath-1927-sr) | Thai, Lao and Cambodian manuscripts, British Library | [British Library, Asian and African studies blog](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) | the list of what is digitised |
+| Central Thailand and Mon (Khom, Mon, Thai) | [SR](#siam-rath-1927-sr) | EAP1123: Thai and Mon manuscripts | [British Library, EAP1123](https://eap.bl.uk/collection/EAP1123-6) | Mon, Khom and Thai scripts |
+| Central Thailand (Khom) | [SR](#siam-rath-1927-sr) | Thai manuscripts, Penn Libraries | [OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) | Khom-script manuscripts (an example item) |
+| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | Pali Manuscripts, John Rylands Library, University of Manchester | [Manchester Digital Collections](https://www.digitalcollections.manchester.ac.uk/collections/pali) | 21 manuscripts, almost all from Sri Lanka |
+| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | Paramaththa | [AISLS: Paramaththa](https://www.aisls.org/paramaththa/) | hundreds of manuscripts from Sri Lankan vihāras, Pali and Sinhala sections |
+| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | British Library Sinhalese Manuscripts Pilot Digitisation Project | [AISLS: the project](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) | among them the Dīgha and Majjhima Nikāya |
+| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | U Pho Thi Library, Thaton | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | a monastic library of Lower Myanmar |
+| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | Bagaya Monastery collection (National Library of Myanmar) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | a monastery of Upper Myanmar |
+| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | Fragile Palm Leaves collection | [British Library, EAP1150](https://eap.bl.uk/project/EAP1150) · [BDRC](https://www.bdrc.io) (the full collection, being digitised) | 300 Pali and Burmese manuscripts in Burmese script (EAP); the same collection on BDRC |
+| Lanna, Northern Thailand (Tham Lanna) | not yet | Digital Library of Northern Thai Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/lanna) (e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) | over 5,800 manuscripts from Northern Thai monasteries; the portal joins several collections (Preservation of Northern Thai Manuscripts Project, Harald Hundius collection and others), each manuscript with its monastery |
+| Laos (Tham Lao) | not yet | Digital Library of Lao Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/dllm) | manuscripts from monasteries across Laos |
+| Laos (Tham Lao) | not yet | EAP1398: Lao manuscripts, British Library | [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) | among them commentaries on the Dhammacakka |
+| Laos, Luang Prabang (Tham Lao, Tham Lue) | not yet | DREAMSEA: Luang Prabang monasteries | [DREAMSEA](https://dreamsea.co) · [vHMML Reading Room](https://www.vhmml.org/readingRoom/) | Pali, Lao and Lue |
+| Cambodia (Khmer) | not yet | Khmer Manuscript Heritage Project (FEMC) | [BDRC](https://khmer-manuscripts.bdrc.io) | manuscripts from Cambodian monasteries |
+| Cambodia (Khmer) | not yet | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) (scans) · [siliconwat/khmer-tipitaka-transcription](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription) (typed text, CC0) | the 110 printed volumes, Pali with Khmer translation |
+| Shan (Shan, Tai Lue, Tai Khün) | not yet | SEnMai: Shan manuscripts | [Bodleian Libraries](https://senmai.bodleian.ox.ac.uk) | Shan manuscripts in UK and Southeast Asian collections |
+
+**Catalogues across collections**
+
+| Catalogue | Link | What it covers |
+|---|---|---|
+| Buddhist Digital Resource Center (BDRC) | [library.bdrc.io](https://library.bdrc.io) | hosts several of the collections above (Fragile Palm Leaves, the Khmer FEMC collection) and many more Buddhist manuscripts |
+| CrossAsia, Berlin State Library | [iiif.crossasia.org](https://iiif.crossasia.org) | the Lanna and Lao manuscript libraries, with search by title |
+| Endangered Archives Programme, British Library | [eap.bl.uk](https://eap.bl.uk) | projects across Southeast Asia (EAP1123, EAP1150, EAP1398 and others) |
+| vHMML Reading Room, Hill Museum & Manuscript Library | [vhmml.org](https://www.vhmml.org/readingRoom/) | DREAMSEA and other collections |
+| ECHO, Max Planck Institute for the History of Science (archived) | [Fragile Palm Leaves](https://echo.mpiwg-berlin.mpg.de/content/buddhism/fplf) | an experimental, incomplete catalogue of the Burmese Fragile Palm Leaves manuscripts; no longer updated. In print: Peter Nyunt, *A Descriptive Catalogue of Burmese Manuscripts in the Fragile Palm Leaves Collection*, ed. Claudio Cicuzza (2014-2015) |
+
+Some of these sites check for robots before they open; in a browser they open as usual.
+
 ## Found a mistake?
 
 Send the line link (**✦ → Link**) and what is wrong:

@@ -24,7 +24,7 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | [**VRI**](#chaṭṭha-saṅgāyana-vri) | Chaṭṭha Saṅgāyana (Шестой собор, 1954-1956) | Мьянма, бирманское | национальное | [Tipitaka.org](https://tipitaka.org) |
 | [**MS05**](#mahāsaṅgīti-2005-печатная-ms05) | Mahāsaṅgīti 2005, печатная | латиница | производное: издание Шестого собора (Мьянма) латиницей | [Tipitaka2500](https://tipitaka2500.github.io) |
 | [**MS**](#mahāsaṅgīti-ms) | Mahāsaṅgīti | латиница | производное от MS05: сегменты и правки SuttaCentral | [SuttaCentral](https://suttacentral.net) |
-| [**PTS**](#pts) | Pali Text Society (1880-е и позже) | Великобритания, латиница | критическое, европейское: по рукописям Шри-Ланки, Мьянмы, Таиланда | [GRETIL](https://gretil.sub.uni-goettingen.de/) |
+| [**PTS**](#pts) | Pali Text Society (1880-е и позже) | Великобритания, латиница | критическое, европейское: по рукописям Шри-Ланки, Мьянмы, Таиланда | [GRETIL](https://gretil.sub.uni-goettingen.de/), © Pali Text Society и Dhammakaya Foundation, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ru) |
 
 Метка ведёт к известным проблемам издания, ниже.
 
@@ -115,10 +115,64 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 
 | | что | где |
 |---|---|---|
-| ✅ | строки не на месте возвращены на свои: 577 строк в 73 текстах, ещё 150 строк в 11 текстах, где повторённый абзац сдвигал выравнивание | [sn35.229:1.1](https://dhamma.gift/sn35.229?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [an4.102:3.2](https://dhamma.gift/an4.102?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ❗ | осталось 1995 мест, где слово стоит не в своей строке (ещё 777 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, 2 прохода в неделю |  |
+| ✅ | строки не на месте возвращены на свои: 577 строк в 73 текстах, ещё 185 строк в 19 текстах, где повторённый абзац сдвигал выравнивание | [sn35.229:1.1](https://dhamma.gift/sn35.229?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [an4.102:3.2](https://dhamma.gift/an4.102?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ✅ | цепочка заголовков, напечатанная одной строкой, разнесена по строкам MS: 3079 строк в 96 текстах (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ✅ | закрывающее цитату ti, которое PTS печатает отдельным словом, возвращено в свою строку: 3026 строк в 1570 текстах (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ✅ | строка, которая держала и следующую пустую, разрезана там, где обе совпадают (чаще всего заголовок в конце раздела: Buddha Jayanti `[sāriputta sīhanādo]`, тайская Паттхана `kusalattikahetudukaṃ`): 716 строк (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ❗ | осталось 1145 мест, где слово стоит не в своей строке (ещё 777 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, проход раз в неделю |  |
 
 Подробнее, со всеми местами: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Какие издания мы планируем добавить
+
+| Издание | Страна, письмо | Где мы сейчас |
+|---|---|---|
+| Камбоджийская Трипитака (Буддийский институт, Пномпень, 1929-1969) | Камбоджа, кхмерское | национальное; пали набран примерно для трети томов ([Silicon Wat](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription), CC0); SN 56.11, DN 22, MN 141 и SN 12.2 уже сверены; ждём остальной набор |
+| Лаосская Трипитака | Лаос, лаосское | печатного палийского канона в цифре пока не нашли (есть только лаосский перевод с тайского); спрашиваем монахов в Лаосе |
+| Тайское издание 1893 года (король Чулалонгкорн) | Таиланд, тайское | первая печатная Трипитака, 39 томов; кандидат |
+| Пятый собор (Мандалай, 1871, мраморные плиты Кутодо) | Мьянма, бирманское | старший бирманский текст; кандидат |
+
+Национальное издание здесь — это Трипитака, какой её хранил и передавал народ в своих рукописях. Издание Наланда деванагари не такое: это текст Шестого собора (то же, что VRI), набранный другим письмом, поэтому его не планируем. Дайская (Сипсонгпанна), ланнская, монская и шанская традиции национальные, но живут только в рукописях: печатного издания, которое можно положить построчно рядом с остальными, пока нет.
+
+Какое издание вам нужнее, или вы знаете, где одно из них есть в цифре? Напишите:
+[GitHub](https://github.com/dhammagift/offline-data/issues), [Telegram](https://t.me/dhamma_gift) или
+[e-mail](mailto:agiftofdhamma@gmail.com).
+
+## Рукописи онлайн
+
+Печатные издания, которые здесь сравниваются, — это сводки рукописей, сделанные редакторами, иногда с их правкой. Чтение можно проверить по самим рукописям. Каждая строка — отдельное собрание рукописей: разные строки — это разные рукописи, даже в одной стране, и они могут расходиться между собой. Если одни и те же сканы лежат на двух сайтах, обе ссылки стоят в одной строке. Собрания названы своими официальными английскими названиями. Ссылаясь на рукопись, указывайте собрание и шифр.
+
+| Традиция (письмо) | Наше издание этой традиции | Собрание | Где сканы | Что там |
+|---|---|---|---|---|
+| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai, Lao and Cambodian manuscripts, British Library | [British Library, Asian and African studies blog](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) | список оцифрованного |
+| Центральный Таиланд и моны (кхом, мон, тайское) | [SR](#siam-rath-1927-sr) | EAP1123: Thai and Mon manuscripts | [British Library, EAP1123](https://eap.bl.uk/collection/EAP1123-6) | письма мон, кхом и тайское |
+| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai manuscripts, Penn Libraries | [OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) | рукописи письмом кхом (пример) |
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | Pali Manuscripts, John Rylands Library, University of Manchester | [Manchester Digital Collections](https://www.digitalcollections.manchester.ac.uk/collections/pali) | 21 рукопись, почти все из Шри-Ланки |
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | Paramaththa | [AISLS: Paramaththa](https://www.aisls.org/paramaththa/) | сотни рукописей из ланкийских вихар, разделы пали и сингальский |
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | British Library Sinhalese Manuscripts Pilot Digitisation Project | [AISLS: the project](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) | в том числе Дигха и Маджхима-никаи |
+| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | U Pho Thi Library, Thaton | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | монастырская библиотека Нижней Мьянмы |
+| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | Bagaya Monastery collection (National Library of Myanmar) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | монастырь Верхней Мьянмы |
+| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | Fragile Palm Leaves collection | [British Library, EAP1150](https://eap.bl.uk/project/EAP1150) · [BDRC](https://www.bdrc.io) (the full collection, being digitised) | 300 палийских и бирманских рукописей бирманским письмом (EAP); то же собрание на BDRC |
+| Ланна, северный Таиланд (тхам ланна) | пока нет | Digital Library of Northern Thai Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/lanna) (e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) | более 5800 рукописей северотайских монастырей; портал объединяет несколько собраний (Preservation of Northern Thai Manuscripts Project, собрание Харальда Хундиуса и другие), у каждой рукописи указан монастырь |
+| Лаос (тхам лао) | пока нет | Digital Library of Lao Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/dllm) | рукописи монастырей по всему Лаосу |
+| Лаос (тхам лао) | пока нет | EAP1398: Lao manuscripts, British Library | [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) | в том числе комментарии к Дхаммачакке |
+| Лаос, Луангпрабанг (тхам лао, тхам лы) | пока нет | DREAMSEA: Luang Prabang monasteries | [DREAMSEA](https://dreamsea.co) · [vHMML Reading Room](https://www.vhmml.org/readingRoom/) | пали, лаосский и лы |
+| Камбоджа (кхмерское) | пока нет | Khmer Manuscript Heritage Project (FEMC) | [BDRC](https://khmer-manuscripts.bdrc.io) | рукописи камбоджийских монастырей |
+| Камбоджа (кхмерское) | пока нет | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) (scans) · [siliconwat/khmer-tipitaka-transcription](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription) (typed text, CC0) | 110 печатных томов, пали с кхмерским переводом |
+| Шан (шанское, тай лы, тай кхын) | пока нет | SEnMai: Shan manuscripts | [Bodleian Libraries](https://senmai.bodleian.ox.ac.uk) | шанские рукописи в собраниях Великобритании и Юго-Восточной Азии |
+
+**Сводные каталоги**
+
+| Каталог | Ссылка | Что охватывает |
+|---|---|---|
+| Buddhist Digital Resource Center (BDRC) | [library.bdrc.io](https://library.bdrc.io) | держит несколько собраний из таблицы (Fragile Palm Leaves, кхмерский фонд FEMC) и много других буддийских рукописей |
+| CrossAsia, Berlin State Library | [iiif.crossasia.org](https://iiif.crossasia.org) | библиотеки рукописей Ланны и Лаоса, с поиском по названию |
+| Endangered Archives Programme, British Library | [eap.bl.uk](https://eap.bl.uk) | проекты по всей Юго-Восточной Азии (EAP1123, EAP1150, EAP1398 и другие) |
+| vHMML Reading Room, Hill Museum & Manuscript Library | [vhmml.org](https://www.vhmml.org/readingRoom/) | DREAMSEA и другие собрания |
+| ECHO, Max Planck Institute for the History of Science (archived) | [Fragile Palm Leaves](https://echo.mpiwg-berlin.mpg.de/content/buddhism/fplf) | экспериментальный неполный каталог бирманских рукописей Fragile Palm Leaves, больше не обновляется. В печати: Peter Nyunt, *A Descriptive Catalogue of Burmese Manuscripts in the Fragile Palm Leaves Collection*, ed. Claudio Cicuzza (2014-2015) |
+
+Некоторые из этих сайтов сначала проверяют, не робот ли вы; в браузере открываются как обычно.
+
 ## Нашли ошибку?
 
 Пришлите ссылку на строку (**✦ → Ссылка**) и что не так:
