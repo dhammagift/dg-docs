@@ -140,17 +140,26 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 
 ## Рукописи онлайн
 
-Печатные издания, которые здесь сравниваются, — это сводки рукописей, сделанные редакторами, иногда с их правкой. Чтение можно проверить по самим рукописям. Рукописи одной традиции тоже различаются между собой, поэтому, ссылаясь на рукопись, указывайте собрание и шифр, а не только традицию.
+Печатные издания, которые здесь сравниваются, — это сводки рукописей, сделанные редакторами, иногда с их правкой. Чтение можно проверить по самим рукописям. Каждая строка — отдельное собрание рукописей: разные строки — это разные рукописи, даже в одной стране, и они могут расходиться между собой. Если одни и те же сканы лежат на двух сайтах, обе ссылки стоят в одной строке. Собрания названы своими официальными английскими названиями. Ссылаясь на рукопись, указывайте собрание и шифр.
 
-| Традиция (письмо) | Наше издание этой традиции | Оцифрованные рукописи |
-|---|---|---|
-| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | [Библиотека Джона Райлендса, Манчестер: палийские рукописи](https://www.digitalcollections.manchester.ac.uk/collections/pali) (21, почти все из Шри-Ланки) · [Paramaththa](https://www.aisls.org/paramaththa/) (сотни рукописей из ланкийских вихар, пали и сингальский) · [Британская библиотека, пилотный проект сингальских рукописей](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) (в том числе Дигха и Маджхима-никаи) |
-| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) (библиотека У По Тхи, Татон; монастырь Багая) · [Fragile Palm Leaves, EAP1150](https://eap.bl.uk/project/EAP1150) (300 палийских и бирманских рукописей) · [BDRC](https://www.bdrc.io) (полное собрание Fragile Palm Leaves, оцифровывается) |
-| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | [Британская библиотека: тайские, лаосские и камбоджийские рукописи](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) · [EAP1123, тайские и монские рукописи](https://eap.bl.uk/collection/EAP1123-6) (письма мон, кхом, тайское) · [Penn Libraries, OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) (рукописи письмом кхом) |
-| Ланна, северный Таиланд (тхам ланна) | пока нет | [Digital Library of Northern Thai Manuscripts](https://iiif.crossasia.org/s/lanna) (более 5800; например, [сборник с Дхаммачакка-суттой, Ват Пхра Тхат Чанг Кхам, Нан](https://iiif.crossasia.org/s/lanna/manifests/555054)) |
-| Лаос (тхам лао) | пока нет | [Digital Library of Lao Manuscripts](https://iiif.crossasia.org/s/dllm) · [Британская библиотека, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) (в том числе комментарии к Дхаммачакке) · [DREAMSEA и HMML](https://www.hmmlcloud.org/dreamsea/) (монастыри Луангпрабанга; пали, лаосский и лы; письма тхам лао и тхам лы) |
-| Камбоджа (кхмерское) | пока нет | [Khmer Manuscript Heritage Project](https://khmer-manuscripts.bdrc.io) (FEMC, BDRC); печатное издание Буддийского института, сканы: [5000-years.org](https://5000-years.org/kh/albums/1387) |
-| Шан, тай лы, тай кхын | пока нет | [SEnMai, Бодлианская библиотека](https://senmai.bodleian.ox.ac.uk) (шанские рукописи в собраниях Великобритании и Юго-Восточной Азии) |
+| Традиция (письмо) | Наше издание этой традиции | Собрание | Где сканы | Что там |
+|---|---|---|---|---|
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | Pali Manuscripts, John Rylands Library, University of Manchester | [Manchester Digital Collections](https://www.digitalcollections.manchester.ac.uk/collections/pali) | 21 рукопись, почти все из Шри-Ланки |
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | Paramaththa | [AISLS: Paramaththa](https://www.aisls.org/paramaththa/) | сотни рукописей из ланкийских вихар, разделы пали и сингальский |
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | British Library Sinhalese Manuscripts Pilot Digitisation Project | [AISLS: the project](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) | в том числе Дигха и Маджхима-никаи |
+| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | U Pho Thi Library, Thaton | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | монастырская библиотека Нижней Мьянмы |
+| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | Bagaya Monastery collection (National Library of Myanmar) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | монастырь Верхней Мьянмы |
+| Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | Fragile Palm Leaves collection | [British Library, EAP1150](https://eap.bl.uk/project/EAP1150) · [BDRC](https://www.bdrc.io) (the full collection, being digitised) | 300 палийских и бирманских рукописей бирманским письмом (EAP); то же собрание на BDRC |
+| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai, Lao and Cambodian manuscripts, British Library | [British Library, Asian and African studies blog](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) | список оцифрованного |
+| Центральный Таиланд и моны (кхом, мон, тайское) | [SR](#siam-rath-1927-sr) | EAP1123: Thai and Mon manuscripts | [British Library, EAP1123](https://eap.bl.uk/collection/EAP1123-6) | письма мон, кхом и тайское |
+| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai manuscripts, Penn Libraries | [OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) | рукописи письмом кхом (пример) |
+| Ланна, северный Таиланд (тхам ланна) | пока нет | Digital Library of Northern Thai Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/lanna) (e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) | более 5800 рукописей северотайских монастырей; портал объединяет несколько собраний (Preservation of Northern Thai Manuscripts Project, собрание Харальда Хундиуса и другие), у каждой рукописи указан монастырь |
+| Лаос (тхам лао) | пока нет | Digital Library of Lao Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/dllm) | рукописи монастырей по всему Лаосу |
+| Лаос (тхам лао) | пока нет | EAP1398: Lao manuscripts, British Library | [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) | в том числе комментарии к Дхаммачакке |
+| Лаос, Луангпрабанг (тхам лао, тхам лы) | пока нет | DREAMSEA, Luang Prabang monasteries | [HMML Reading Room](https://www.hmmlcloud.org/dreamsea/) | пали, лаосский и лы |
+| Камбоджа (кхмерское) | пока нет | Khmer Manuscript Heritage Project (FEMC) | [BDRC](https://khmer-manuscripts.bdrc.io) | рукописи камбоджийских монастырей |
+| Камбоджа (кхмерское) | пока нет | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) | сканы 110 печатных томов, пали с кхмерским переводом |
+| Шан (шанское, тай лы, тай кхын) | пока нет | SEnMai: Shan manuscripts | [Bodleian Libraries](https://senmai.bodleian.ox.ac.uk) | шанские рукописи в собраниях Великобритании и Юго-Восточной Азии |
 
 Некоторые из этих сайтов сначала проверяют, не робот ли вы; в браузере открываются как обычно.
 

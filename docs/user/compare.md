@@ -139,17 +139,26 @@ Which would you like first, or do you know where one of them is in digital form?
 
 ## Manuscripts online
 
-The printed editions compared here are editors' digests of manuscripts, sometimes with their own corrections. A reading can be checked in the manuscripts themselves. Manuscripts of one tradition also differ from each other, so when you quote one, give its collection and shelfmark, not only the tradition.
+The printed editions compared here are editors' digests of manuscripts, sometimes with their own corrections. A reading can be checked in the manuscripts themselves. Each row is one body of manuscripts: different rows are different manuscripts, even within one country, and they may differ from each other. Where the same scans are on two sites, both links are in one row. Collections are given by their own (English) names. When you quote a manuscript, give its collection and shelfmark.
 
-| Tradition (script) | Our edition of it | Digitised manuscripts |
-|---|---|---|
-| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | [John Rylands Library, Manchester: Pali manuscripts](https://www.digitalcollections.manchester.ac.uk/collections/pali) (21, almost all from Sri Lanka) · [Paramaththa](https://www.aisls.org/paramaththa/) (hundreds of manuscripts from Sri Lankan vihāras, Pali and Sinhala) · [British Library, Sinhala manuscripts pilot](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) (among them the Dīgha and Majjhima Nikāya) |
-| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) (U Pho Thi library, Thaton; Bagaya monastery) · [Fragile Palm Leaves, EAP1150](https://eap.bl.uk/project/EAP1150) (300 Pali and Burmese manuscripts) · [BDRC](https://www.bdrc.io) (the full Fragile Palm Leaves collection, being digitised) |
-| Central Thailand (Khom) | [SR](#siam-rath-1927-sr) | [British Library: Thai, Lao and Cambodian manuscripts](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) · [EAP1123, Thai and Mon manuscripts](https://eap.bl.uk/collection/EAP1123-6) (Mon, Khom, Thai scripts) · [Penn Libraries, OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) (Khom manuscripts) |
-| Lanna, Northern Thailand (Tham Lanna) | not yet | [Digital Library of Northern Thai Manuscripts](https://iiif.crossasia.org/s/lanna) (over 5,800; e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) |
-| Laos (Tham Lao) | not yet | [Digital Library of Lao Manuscripts](https://iiif.crossasia.org/s/dllm) · [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) (among them commentaries on the Dhammacakka) · [DREAMSEA and HMML](https://www.hmmlcloud.org/dreamsea/) (Luang Prabang monasteries; Pali, Lao and Lue; Tham Lao and Tham Lue) |
-| Cambodia (Khmer) | not yet | [Khmer Manuscript Heritage Project](https://khmer-manuscripts.bdrc.io) (FEMC, BDRC); the printed Buddhist Institute edition, scans: [5000-years.org](https://5000-years.org/kh/albums/1387) |
-| Shan, Tai Lue, Tai Khün | not yet | [SEnMai, Bodleian Library](https://senmai.bodleian.ox.ac.uk) (Shan manuscripts in UK and Southeast Asian collections) |
+| Tradition (script) | Our edition of it | Collection | Where the scans are | What it holds |
+|---|---|---|---|---|
+| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | Pali Manuscripts, John Rylands Library, University of Manchester | [Manchester Digital Collections](https://www.digitalcollections.manchester.ac.uk/collections/pali) | 21 manuscripts, almost all from Sri Lanka |
+| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | Paramaththa | [AISLS: Paramaththa](https://www.aisls.org/paramaththa/) | hundreds of manuscripts from Sri Lankan vihāras, Pali and Sinhala sections |
+| Sri Lanka (Sinhala) | [BJT](#buddha-jayanti-bjt) | British Library Sinhalese Manuscripts Pilot Digitisation Project | [AISLS: the project](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) | among them the Dīgha and Majjhima Nikāya |
+| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | U Pho Thi Library, Thaton | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | a monastic library of Lower Myanmar |
+| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | Bagaya Monastery collection (National Library of Myanmar) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | a monastery of Upper Myanmar |
+| Myanmar (Burmese) | [VRI](#chaṭṭha-saṅgāyana-vri) | Fragile Palm Leaves collection | [British Library, EAP1150](https://eap.bl.uk/project/EAP1150) · [BDRC](https://www.bdrc.io) (the full collection, being digitised) | 300 Pali and Burmese manuscripts in Burmese script (EAP); the same collection on BDRC |
+| Central Thailand (Khom) | [SR](#siam-rath-1927-sr) | Thai, Lao and Cambodian manuscripts, British Library | [British Library, Asian and African studies blog](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) | the list of what is digitised |
+| Central Thailand and Mon (Khom, Mon, Thai) | [SR](#siam-rath-1927-sr) | EAP1123: Thai and Mon manuscripts | [British Library, EAP1123](https://eap.bl.uk/collection/EAP1123-6) | Mon, Khom and Thai scripts |
+| Central Thailand (Khom) | [SR](#siam-rath-1927-sr) | Thai manuscripts, Penn Libraries | [OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) | Khom-script manuscripts (an example item) |
+| Lanna, Northern Thailand (Tham Lanna) | not yet | Digital Library of Northern Thai Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/lanna) (e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) | over 5,800 manuscripts from Northern Thai monasteries; the portal joins several collections (Preservation of Northern Thai Manuscripts Project, Harald Hundius collection and others), each manuscript with its monastery |
+| Laos (Tham Lao) | not yet | Digital Library of Lao Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/dllm) | manuscripts from monasteries across Laos |
+| Laos (Tham Lao) | not yet | EAP1398: Lao manuscripts, British Library | [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) | among them commentaries on the Dhammacakka |
+| Laos, Luang Prabang (Tham Lao, Tham Lue) | not yet | DREAMSEA, Luang Prabang monasteries | [HMML Reading Room](https://www.hmmlcloud.org/dreamsea/) | Pali, Lao and Lue |
+| Cambodia (Khmer) | not yet | Khmer Manuscript Heritage Project (FEMC) | [BDRC](https://khmer-manuscripts.bdrc.io) | manuscripts from Cambodian monasteries |
+| Cambodia (Khmer) | not yet | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) | scans of the 110 printed volumes, Pali with Khmer translation |
+| Shan (Shan, Tai Lue, Tai Khün) | not yet | SEnMai: Shan manuscripts | [Bodleian Libraries](https://senmai.bodleian.ox.ac.uk) | Shan manuscripts in UK and Southeast Asian collections |
 
 Some of these sites check for robots before they open; in a browser they open as usual.
 
