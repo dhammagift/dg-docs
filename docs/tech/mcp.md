@@ -4,6 +4,9 @@ description: "Connect Claude, Cursor or another AI to the Pali Canon: the assist
 
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
 # MCP server for AI agents
 
 Dhamma.gift has an [MCP](https://modelcontextprotocol.io) server: an AI assistant (Claude, ChatGPT-style
@@ -11,9 +14,87 @@ clients, Cursor and others) can search the Pali Canon here, read suttas and comp
 own, and answer with quotes and links to the reader. It uses the same search engine and the same texts
 as the site.
 
-**Address:** `https://api.dhamma.gift/mcp` (Streamable HTTP, no login, read-only). It is listed in the
-[official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as
-`gift.dhamma/pali-canon`. The endpoint is also described in the [API docs](https://dhamma.gift/api-docs/).
+## 1. Copy the address
+
+<div className="dg-ai-address">
+
+```text
+https://api.dhamma.gift/mcp
+```
+
+</div>
+
+Streamable HTTP, no login, read-only. Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also described in the [API docs](https://dhamma.gift/api-docs/).
+
+## 2. Add it to your app
+
+Menus as of December 2026; the apps rename them from time to time.
+
+<div className="dg-ai-tabs">
+
+<Tabs groupId="ai-app">
+<TabItem value="claude" label="Claude" default>
+
+1. Open [claude.ai](https://claude.ai) in a browser and sign in.
+2. In the left sidebar: **Customize → Connectors** (older layout: your name → **Settings → Connectors**).
+3. **Add custom connector**. Name: **Dhamma.Gift**, URL: the address above.
+4. No sign-in is needed; leave the rest empty. **Add**.
+5. Start a **new chat**, click **+** and check that **Dhamma.Gift** is on.
+
+Added once on the web, it also works in the Claude apps for phone and desktop. The free plan allows one
+custom connector. In **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
+
+</TabItem>
+<TabItem value="chatgpt" label="ChatGPT">
+
+1. Open [chatgpt.com](https://chatgpt.com) in a browser and sign in.
+2. **Settings → Plugins** (or [chatgpt.com/plugins](https://chatgpt.com/plugins)), then **Browse directory**.
+3. **Add** (top right) → **Custom MCP server**. Name: **Dhamma.Gift**.
+4. Connection: **Server URL**, the address above. Authentication: **No authentication**.
+5. Confirm and add it.
+6. Start a **new chat** and choose **Dhamma.Gift** in the **+** menu.
+
+</TabItem>
+<TabItem value="gemini" label="Gemini">
+
+The Gemini website and phone app cannot use outside tools yet. On a computer:
+
+- **Gemini CLI:** `gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
+- **Antigravity:** in `~/.gemini/config/mcp_config.json`, inside `"mcpServers"`, add
+  `"dhamma-gift": { "serverUrl": "https://api.dhamma.gift/mcp" }`, then quit Antigravity and open it again.
+
+</TabItem>
+<TabItem value="grok" label="Grok">
+
+1. Open [grok.com/connectors](https://grok.com/connectors) and sign in.
+2. **New Connector → Custom**.
+3. The address above, no authentication. Save.
+4. Start a **new chat** with the connector on.
+
+Custom connectors may need a paid Grok plan.
+
+</TabItem>
+<TabItem value="other" label="Other">
+
+Any app that takes a remote MCP server (Streamable HTTP): the address above, no authentication.
+Cursor and others: add a remote (HTTP) MCP server with this address.
+
+</TabItem>
+</Tabs>
+
+</div>
+
+## 3. Ask
+
+In plain words, in any language. For example:
+
+- *Using Dhamma.Gift, how do the Suttas themselves define dukkha? Quote the Pali with links.*
+- *Using Dhamma.Gift, find the simile of the turtle and quote the Pali with an English translation.*
+- *Using Dhamma.Gift, compare the editions of SN 56.11: where do they differ?*
+
+The assistant gets the texts from Dhamma.Gift: the Pali (Mahāsaṅgīti and five other editions), translations
+in many languages, search by words, phrases and regular expressions. What it can do there, tool by tool: [below](#tools).
+An assistant can still misread a text: check what it says against the lines it links.
 
 ## Tools
 
@@ -28,15 +109,6 @@ as the site.
 `get_text`, `compare_editions` and `compare_translations` also return `compare_link`: the text in the reader's
 Compare view, every edition beside the translation (e.g. `https://dhamma.gift/sn56.11?mode=multi`).
 
-## Connecting
-
-Step by step for Claude, ChatGPT, Gemini and Grok: [Dhamma.Gift in your AI app](/ai).
-
-- **Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → URL `https://api.dhamma.gift/mcp`.
-- **Claude Code:** `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
-- **Other clients:** add a remote (HTTP) MCP server with the same URL.
-
-Then ask in plain words, for example: *"Find all suttas about the turtle, quote the Pali and the Russian translation with links."*
 
 ## How it behaves
 

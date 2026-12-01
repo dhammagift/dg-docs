@@ -4,15 +4,96 @@ description: "Подключите Claude, Cursor или другой ИИ к П
 
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
 # MCP-сервер для ИИ-агентов
 
 У Dhamma.gift есть [MCP](https://modelcontextprotocol.io)-сервер: ИИ-ассистент (Claude, клиенты в стиле
 ChatGPT, Cursor и другие) сам ищет по Палийскому канону, читает сутты и сравнивает переводы, а в ответе
 даёт цитаты и ссылки на ридер. Используется тот же поисковый движок и те же тексты, что на сайте.
 
-**Адрес:** `https://api.dhamma.gift/mcp` (Streamable HTTP, без входа, только чтение). Сервер есть в
-[официальном реестре MCP](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) под именем
-`gift.dhamma/pali-canon`. Он также описан в [документации API](https://dhamma.gift/api-docs/).
+## 1. Скопируйте адрес
+
+<div className="dg-ai-address">
+
+```text
+https://api.dhamma.gift/mcp
+```
+
+</div>
+
+Streamable HTTP, без входа, только чтение. Сервер есть в [официальном реестре MCP](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) под именем `gift.dhamma/pali-canon`; он также описан в [документации API](https://dhamma.gift/api-docs/).
+
+## 2. Добавьте его в своё приложение
+
+Меню — по состоянию на декабрь 2026 года; приложения время от времени их переименовывают.
+
+<div className="dg-ai-tabs">
+
+<Tabs groupId="ai-app">
+<TabItem value="claude" label="Claude" default>
+
+1. Откройте [claude.ai](https://claude.ai) в браузере и войдите.
+2. В левой панели: **Customize → Connectors** (в старом виде: ваше имя → **Settings → Connectors**).
+3. **Add custom connector**. Name: **Dhamma.Gift**, URL: адрес выше.
+4. Вход не нужен, остальное оставьте пустым. **Add**.
+5. Начните **новый чат**, нажмите **+** и проверьте, что **Dhamma.Gift** включён.
+
+Добавленный один раз на сайте, он работает и в приложениях Claude для телефона и компьютера. На бесплатном
+тарифе можно добавить один такой коннектор. В **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
+
+</TabItem>
+<TabItem value="chatgpt" label="ChatGPT">
+
+1. Откройте [chatgpt.com](https://chatgpt.com) в браузере и войдите.
+2. **Settings → Plugins** (или сразу [chatgpt.com/plugins](https://chatgpt.com/plugins)), затем **Browse directory**.
+3. **Add** (вверху справа) → **Custom MCP server**. Name: **Dhamma.Gift**.
+4. Connection: **Server URL**, адрес выше. Authentication: **No authentication**.
+5. Подтвердите и добавьте.
+6. Начните **новый чат** и выберите **Dhamma.Gift** в меню **+**.
+
+</TabItem>
+<TabItem value="gemini" label="Gemini">
+
+Сайт и приложение Gemini пока не умеют подключать внешние инструменты. На компьютере:
+
+- **Gemini CLI:** `gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
+- **Antigravity:** в файле `~/.gemini/config/mcp_config.json` внутри `"mcpServers"` добавьте
+  `"dhamma-gift": { "serverUrl": "https://api.dhamma.gift/mcp" }`, затем закройте Antigravity и откройте снова.
+
+</TabItem>
+<TabItem value="grok" label="Grok">
+
+1. Откройте [grok.com/connectors](https://grok.com/connectors) и войдите.
+2. **New Connector → Custom**.
+3. Адрес выше, без аутентификации. Сохраните.
+4. Начните **новый чат** с включённым коннектором.
+
+Для своих коннекторов может понадобиться платный тариф Grok.
+
+</TabItem>
+<TabItem value="other" label="Другие">
+
+Любое приложение, которое подключает удалённый MCP-сервер (Streamable HTTP): адрес выше, без аутентификации.
+Cursor и другие: добавьте удалённый (HTTP) MCP-сервер с этим адресом.
+
+</TabItem>
+</Tabs>
+
+</div>
+
+## 3. Спросите
+
+Обычными словами, на любом языке. Например:
+
+- *С помощью Dhamma.Gift: как сами сутты определяют dukkha? Процитируй пали со ссылками.*
+- *С помощью Dhamma.Gift найди сравнение с черепахой и процитируй пали с русским переводом.*
+- *С помощью Dhamma.Gift сравни издания SN 56.11: где они расходятся?*
+
+Тексты ассистент берёт с Dhamma.Gift: пали (Махасангити и ещё пять изданий), переводы на многие языки, поиск
+по словам, фразам и регулярным выражениям. Что он там умеет, по инструментам: [ниже](#инструменты).
+Ассистент всё равно может прочитать текст неверно: сверяйте его слова со строками по ссылкам.
 
 ## Инструменты
 
@@ -27,15 +108,6 @@ ChatGPT, Cursor и другие) сам ищет по Палийскому ка�
 `get_text`, `compare_editions` и `compare_translations` возвращают ещё и `compare_link`: текст в режиме
 сравнения ридера, все издания рядом с переводом (например, `https://dhamma.gift/sn56.11?mode=multi`).
 
-## Подключение
-
-По шагам для Claude, ChatGPT, Gemini и Grok: [Dhamma.Gift в вашем ИИ](/ai).
-
-- **Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → URL `https://api.dhamma.gift/mcp`.
-- **Claude Code:** `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
-- **Другие клиенты:** добавьте удалённый (HTTP) MCP-сервер с тем же адресом.
-
-Дальше спрашивайте обычными словами, например: *«Найди все сутты про черепаху, процитируй пали и русский перевод со ссылками».*
 
 ## Как это работает
 
