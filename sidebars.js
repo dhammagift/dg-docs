@@ -53,6 +53,7 @@ const sidebars = {
                 'user/browser-extension',
                 'user/telegram-bot',
                 'user/podcasts',
+                'user/ai',
                 'user/pwa',
                 {
                   // /apps is a page of the main app, not of this docs build: same escape as the API link below.
@@ -134,6 +135,7 @@ const sidebars = {
                 'user/browser-extension',
                 'user/telegram-bot',
                 'user/podcasts',
+                'user/ai',
                 'user/pwa',
                 {
                   // /apps is a page of the main app, not of this docs build: same escape as the API link below.

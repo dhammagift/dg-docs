@@ -30,6 +30,8 @@ Compare view, every edition beside the translation (e.g. `https://dhamma.gift/sn
 
 ## Connecting
 
+Step by step for Claude, ChatGPT, Gemini and Grok: [Dhamma.Gift in your AI app](/ai).
+
 - **Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → URL `https://api.dhamma.gift/mcp`.
 - **Claude Code:** `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 - **Other clients:** add a remote (HTTP) MCP server with the same URL.

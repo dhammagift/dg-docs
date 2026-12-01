@@ -29,6 +29,8 @@ ChatGPT, Cursor и другие) сам ищет по Палийскому ка�
 
 ## Подключение
 
+По шагам для Claude, ChatGPT, Gemini и Grok: [Dhamma.Gift в вашем ИИ](/ai).
+
 - **Claude (claude.ai / Desktop):** Settings → Connectors → Add custom connector → URL `https://api.dhamma.gift/mcp`.
 - **Claude Code:** `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 - **Другие клиенты:** добавьте удалённый (HTTP) MCP-сервер с тем же адресом.
