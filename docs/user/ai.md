@@ -17,13 +17,19 @@ No account on Dhamma.Gift, no key, free.
 
 ## 1. Copy the address
 
+<div className="dg-ai-address">
+
 ```text
 https://api.dhamma.gift/mcp
 ```
 
+</div>
+
 ## 2. Add it to your app
 
 Menus as of December 2026; the apps rename them from time to time.
+
+<div className="dg-ai-tabs">
 
 <Tabs groupId="ai-app">
 <TabItem value="claude" label="Claude" default>
@@ -74,6 +80,8 @@ Cursor, Claude Code and others: see [MCP server](/tech/mcp).
 
 </TabItem>
 </Tabs>
+
+</div>
 
 ## 3. Ask
 

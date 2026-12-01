@@ -17,13 +17,19 @@ Dhamma.Gift, без ключа, бесплатно.
 
 ## 1. Скопируйте адрес
 
+<div className="dg-ai-address">
+
 ```text
 https://api.dhamma.gift/mcp
 ```
 
+</div>
+
 ## 2. Добавьте его в своё приложение
 
 Меню — по состоянию на декабрь 2026 года; приложения время от времени их переименовывают.
+
+<div className="dg-ai-tabs">
 
 <Tabs groupId="ai-app">
 <TabItem value="claude" label="Claude" default>
@@ -74,6 +80,8 @@ Cursor, Claude Code и другие: см. [MCP-сервер](/tech/mcp).
 
 </TabItem>
 </Tabs>
+
+</div>
 
 ## 3. Спросите
 
