@@ -156,10 +156,20 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | Ланна, северный Таиланд (тхам ланна) | пока нет | Digital Library of Northern Thai Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/lanna) (e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) | более 5800 рукописей северотайских монастырей; портал объединяет несколько собраний (Preservation of Northern Thai Manuscripts Project, собрание Харальда Хундиуса и другие), у каждой рукописи указан монастырь |
 | Лаос (тхам лао) | пока нет | Digital Library of Lao Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/dllm) | рукописи монастырей по всему Лаосу |
 | Лаос (тхам лао) | пока нет | EAP1398: Lao manuscripts, British Library | [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) | в том числе комментарии к Дхаммачакке |
-| Лаос, Луангпрабанг (тхам лао, тхам лы) | пока нет | DREAMSEA, Luang Prabang monasteries | [HMML Reading Room](https://www.hmmlcloud.org/dreamsea/) | пали, лаосский и лы |
+| Лаос, Луангпрабанг (тхам лао, тхам лы) | пока нет | DREAMSEA: Luang Prabang monasteries | [DREAMSEA](https://dreamsea.co) · [vHMML Reading Room](https://www.vhmml.org/readingRoom/) | пали, лаосский и лы |
 | Камбоджа (кхмерское) | пока нет | Khmer Manuscript Heritage Project (FEMC) | [BDRC](https://khmer-manuscripts.bdrc.io) | рукописи камбоджийских монастырей |
-| Камбоджа (кхмерское) | пока нет | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) | сканы 110 печатных томов, пали с кхмерским переводом |
+| Камбоджа (кхмерское) | пока нет | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) (scans) · [siliconwat/khmer-tipitaka-transcription](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription) (typed text, CC0) | 110 печатных томов, пали с кхмерским переводом |
 | Шан (шанское, тай лы, тай кхын) | пока нет | SEnMai: Shan manuscripts | [Bodleian Libraries](https://senmai.bodleian.ox.ac.uk) | шанские рукописи в собраниях Великобритании и Юго-Восточной Азии |
+
+**Сводные каталоги**
+
+| Каталог | Ссылка | Что охватывает |
+|---|---|---|
+| Buddhist Digital Resource Center (BDRC) | [library.bdrc.io](https://library.bdrc.io) | держит несколько собраний из таблицы (Fragile Palm Leaves, кхмерский фонд FEMC) и много других буддийских рукописей |
+| CrossAsia, Berlin State Library | [iiif.crossasia.org](https://iiif.crossasia.org) | библиотеки рукописей Ланны и Лаоса, с поиском по названию |
+| Endangered Archives Programme, British Library | [eap.bl.uk](https://eap.bl.uk) | проекты по всей Юго-Восточной Азии (EAP1123, EAP1150, EAP1398 и другие) |
+| vHMML Reading Room, Hill Museum & Manuscript Library | [vhmml.org](https://www.vhmml.org/readingRoom/) | DREAMSEA и другие собрания |
+| ECHO, Max Planck Institute for the History of Science (archived) | [Fragile Palm Leaves](https://echo.mpiwg-berlin.mpg.de/content/buddhism/fplf) | экспериментальный неполный каталог бирманских рукописей Fragile Palm Leaves, больше не обновляется. В печати: Peter Nyunt, *A Descriptive Catalogue of Burmese Manuscripts in the Fragile Palm Leaves Collection*, ed. Claudio Cicuzza (2014-2015) |
 
 Некоторые из этих сайтов сначала проверяют, не робот ли вы; в браузере открываются как обычно.
 

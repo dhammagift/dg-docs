@@ -155,10 +155,20 @@ The printed editions compared here are editors' digests of manuscripts, sometime
 | Lanna, Northern Thailand (Tham Lanna) | not yet | Digital Library of Northern Thai Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/lanna) (e.g. [a collection with the Dhammacakkappavattana, Wat Phra That Chang Kham, Nan](https://iiif.crossasia.org/s/lanna/manifests/555054)) | over 5,800 manuscripts from Northern Thai monasteries; the portal joins several collections (Preservation of Northern Thai Manuscripts Project, Harald Hundius collection and others), each manuscript with its monastery |
 | Laos (Tham Lao) | not yet | Digital Library of Lao Manuscripts | [CrossAsia](https://iiif.crossasia.org/s/dllm) | manuscripts from monasteries across Laos |
 | Laos (Tham Lao) | not yet | EAP1398: Lao manuscripts, British Library | [British Library, EAP1398](https://eap.bl.uk/archive-file/EAP1398-2-868) | among them commentaries on the Dhammacakka |
-| Laos, Luang Prabang (Tham Lao, Tham Lue) | not yet | DREAMSEA, Luang Prabang monasteries | [HMML Reading Room](https://www.hmmlcloud.org/dreamsea/) | Pali, Lao and Lue |
+| Laos, Luang Prabang (Tham Lao, Tham Lue) | not yet | DREAMSEA: Luang Prabang monasteries | [DREAMSEA](https://dreamsea.co) · [vHMML Reading Room](https://www.vhmml.org/readingRoom/) | Pali, Lao and Lue |
 | Cambodia (Khmer) | not yet | Khmer Manuscript Heritage Project (FEMC) | [BDRC](https://khmer-manuscripts.bdrc.io) | manuscripts from Cambodian monasteries |
-| Cambodia (Khmer) | not yet | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) | scans of the 110 printed volumes, Pali with Khmer translation |
+| Cambodia (Khmer) | not yet | Buddhist Institute Tipiṭaka, Phnom Penh 1929-1969 (a printed edition, not manuscripts) | [5000-years.org](https://5000-years.org/kh/albums/1387) (scans) · [siliconwat/khmer-tipitaka-transcription](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription) (typed text, CC0) | the 110 printed volumes, Pali with Khmer translation |
 | Shan (Shan, Tai Lue, Tai Khün) | not yet | SEnMai: Shan manuscripts | [Bodleian Libraries](https://senmai.bodleian.ox.ac.uk) | Shan manuscripts in UK and Southeast Asian collections |
+
+**Catalogues across collections**
+
+| Catalogue | Link | What it covers |
+|---|---|---|
+| Buddhist Digital Resource Center (BDRC) | [library.bdrc.io](https://library.bdrc.io) | hosts several of the collections above (Fragile Palm Leaves, the Khmer FEMC collection) and many more Buddhist manuscripts |
+| CrossAsia, Berlin State Library | [iiif.crossasia.org](https://iiif.crossasia.org) | the Lanna and Lao manuscript libraries, with search by title |
+| Endangered Archives Programme, British Library | [eap.bl.uk](https://eap.bl.uk) | projects across Southeast Asia (EAP1123, EAP1150, EAP1398 and others) |
+| vHMML Reading Room, Hill Museum & Manuscript Library | [vhmml.org](https://www.vhmml.org/readingRoom/) | DREAMSEA and other collections |
+| ECHO, Max Planck Institute for the History of Science (archived) | [Fragile Palm Leaves](https://echo.mpiwg-berlin.mpg.de/content/buddhism/fplf) | an experimental, incomplete catalogue of the Burmese Fragile Palm Leaves manuscripts; no longer updated. In print: Peter Nyunt, *A Descriptive Catalogue of Burmese Manuscripts in the Fragile Palm Leaves Collection*, ed. Claudio Cicuzza (2014-2015) |
 
 Some of these sites check for robots before they open; in a browser they open as usual.
 
