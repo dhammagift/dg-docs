@@ -29,6 +29,8 @@ Cursor или другому ИИ-ассистенту, и ассистент с
 Вместе с сервером ассистент получает короткую инструкцию: учение сверяется с суттами и Винаей (AN 4.180),
 термин значит то, чем его определяют сами сутты, каждая цитируемая строка — со ссылкой.
 
+<div className="dg-ai-card">
+
 ## 1. Скопируйте адрес
 
 <div className="dg-ai-address">
@@ -48,7 +50,7 @@ Streamable HTTP, без входа, только чтение. Сервер ес
 <div className="dg-ai-tabs">
 
 <Tabs groupId="ai-app">
-<TabItem value="claude" label="Claude" default>
+<TabItem value="claude" label="Claude" attributes={{className: 'dg-app-claude'}} default>
 
 1. Откройте [claude.ai](https://claude.ai) в браузере и войдите.
 2. В левой панели: **Customize → Connectors** (в старом виде: ваше имя → **Settings → Connectors**).
@@ -60,7 +62,7 @@ Streamable HTTP, без входа, только чтение. Сервер ес
 тарифе можно добавить один такой коннектор. В **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 
 </TabItem>
-<TabItem value="chatgpt" label="ChatGPT">
+<TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
 
 1. Откройте [chatgpt.com](https://chatgpt.com) в браузере и войдите.
 2. **Settings → Plugins** (или сразу [chatgpt.com/plugins](https://chatgpt.com/plugins)), затем **Browse directory**.
@@ -70,7 +72,7 @@ Streamable HTTP, без входа, только чтение. Сервер ес
 6. Начните **новый чат** и выберите **Dhamma.Gift** в меню **+**.
 
 </TabItem>
-<TabItem value="gemini" label="Gemini">
+<TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
 Сайт и приложение Gemini пока не умеют подключать внешние инструменты. На компьютере:
 
@@ -79,7 +81,7 @@ Streamable HTTP, без входа, только чтение. Сервер ес
   `"dhamma-gift": { "serverUrl": "https://api.dhamma.gift/mcp" }`, затем закройте Antigravity и откройте снова.
 
 </TabItem>
-<TabItem value="grok" label="Grok">
+<TabItem value="grok" label="Grok" attributes={{className: 'dg-app-grok'}}>
 
 1. Откройте [grok.com/connectors](https://grok.com/connectors) и войдите.
 2. **New Connector → Custom**.
@@ -89,7 +91,7 @@ Streamable HTTP, без входа, только чтение. Сервер ес
 Для своих коннекторов может понадобиться платный тариф Grok.
 
 </TabItem>
-<TabItem value="other" label="Другие">
+<TabItem value="other" label="Другие" attributes={{className: 'dg-app-other'}}>
 
 Любое приложение, которое подключает удалённый MCP-сервер (Streamable HTTP): адрес выше, без аутентификации.
 Cursor и другие: добавьте удалённый (HTTP) MCP-сервер с этим адресом.
@@ -110,6 +112,8 @@ Cursor и другие: добавьте удалённый (HTTP) MCP-серв�
 - *С помощью Dhamma.Gift: когда ближайшие дни упосатхи в Бангкоке?*
 
 Что он там умеет, по инструментам: [ниже](#инструменты). Ассистент всё равно может прочитать текст неверно: сверяйте его слова со строками по ссылкам.
+
+</div>
 
 ## Инструменты
 

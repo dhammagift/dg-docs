@@ -689,3 +689,45 @@ a.dg-glossary__chip:hover {
 .dg-ai-address pre { font-size: 1.05rem; }
 .dg-ai-address button { opacity: 1 !important; }
 .dg-ai-tabs .tabs { flex-wrap: wrap; }
+
+/* MCP + /ai connect steps: a card, the apps as coloured buttons (owner 2026-12-02: like TPR's page) */
+.dg-ai-card {
+  border-left: 5px solid #a0703a;
+  background: var(--ifm-color-emphasis-100);
+  border-radius: 12px;
+  padding: 1rem 1.25rem 0.25rem;
+  margin-bottom: 2rem;
+}
+.dg-ai-card h2 { margin-top: 0.75rem; font-size: 1.35rem; }
+.dg-ai-tabs .tabs {
+  overflow: visible;
+  padding: 6px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-bottom: 1rem;
+}
+.dg-ai-tabs .tabs__item {
+  justify-content: center;
+  border: none;
+  border-radius: 10px;
+  padding: 0.85rem 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+.dg-ai-tabs .tabs__item:hover { transform: translateY(-1px); box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25); color: #fff; }
+.dg-ai-tabs .tabs__item--active { outline: 3px solid var(--ifm-color-primary); outline-offset: 3px; }
+.dg-ai-tabs .dg-app-claude { background: #d97757; }
+.dg-ai-tabs .dg-app-chatgpt { background: #000; }
+.dg-ai-tabs .dg-app-gemini { background: #4285f4; }
+.dg-ai-tabs .dg-app-grok { background: #5b5f66; }
+.dg-ai-tabs .dg-app-other { background: #8a8f98; }
+[data-theme='dark'] .dg-ai-tabs .dg-app-chatgpt:not(.tabs__item--active) { outline: 1px solid #555; }
+@media (max-width: 600px) { .dg-ai-tabs .tabs { grid-template-columns: 1fr 1fr; } .dg-ai-tabs .dg-app-other { grid-column: 1 / -1; } }
+.dg-ai-address [class*='buttonGroup'] { position: static; justify-content: flex-start; padding: 0 1rem 0.75rem; }
+.dg-ai-address button { width: auto !important; padding: 0 10px; gap: 6px; display: flex; align-items: center; }
+.dg-ai-address button::after { content: 'Copy'; font-weight: 600; }
+html[lang='ru'] .dg-ai-address button::after { content: 'Копировать'; }
