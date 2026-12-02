@@ -269,8 +269,9 @@ Dhamma.gift использует
   © Wisdom Publications, [CC BY-NC-ND 3.0](https://creativecommons.org/licenses/by-nc-nd/3.0/); DN 1, 2 и 15
   © Buddhist Publication Society, для бесплатного распространения. Текст дословный, только разнесён по строкам.
   [BODHI-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/BODHI-LICENSE.md).
-- **Питер Харви**: SN 56.11, с [Access to Insight](https://www.accesstoinsight.org/tipitaka/sn/sn56/sn56.011.harv.html),
-  на его условиях: бесплатно, производные отмечены как производные, текст лицензии приложен.
+- **Питер Харви**: SN 56.11, его исправленная версия 2017 года (впервые опубликована на Access to Insight), публикуется
+  с разрешения автора (1 декабря 2026). Текст дословный, только разнесён по строкам; его введение и примечания лежат рядом
+  отдельным документом.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
 
 ### Всё остальное — бесплатно и только для некоммерческого использования
