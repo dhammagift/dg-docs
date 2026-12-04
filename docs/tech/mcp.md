@@ -29,6 +29,19 @@ same search engine as the site:
 With the server comes a short instruction for the assistant: a teaching is checked against the Suttas and
 the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
 
+:::caution[Test mode: answers checked against the Suttas]
+
+We are testing a mode in which the assistant checks its answers against the Suttas. It is in development
+and does not work yet on the address below: only on the test address `https://test.dhamma.gift/mcp`,
+where it may change or break.
+
+In this mode the assistant takes each term as the Suttas themselves define it, so its answers may differ
+from familiar explanations and translations: for example, the Suttas define dukkha as bodily pain, not
+"suffering". Where an answer differs, the assistant says so and shows the passage, so you can check it
+yourself. The criteria: [Principles by the Suttas](/sutta).
+
+:::
+
 ## 1. Copy the address
 
 <div className="dg-ai-address">
