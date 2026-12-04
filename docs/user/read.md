@@ -40,7 +40,7 @@ e.g. [dhamma.gift/D ii 47](https://dhamma.gift/D%20ii%2047) opens DN 14 at that 
 | ![Question mark](/img/help/icons/question.svg) | This help | **Alt+H** |
 | ![Bell](/img/help/icons/bell.svg) | Subscribe to this text's collection; when the text is already in your subscriptions, mark it read | |
 | ![List](/img/help/icons/list-ul-solid-full.svg) **Title** | Contents of the text | **Alt+W** |
-| **‹ dn21 · dn23 ›** | Previous / next text | **Ctrl+←** / **Ctrl+→** |
+| **‹ dn21 · dn23 ›** | Previous / next text | **Alt+←** / **Alt+→** |
 
 Every shortcut is on the [Hotkeys](/hotkeys) page.
 
@@ -190,7 +190,7 @@ keyboard doesn't have them.
 | Alt+2 | Open the [TOC Navigator](/toc) (the contents icon in the search box opens it at this text) |
 | Alt+Z | Show/hide the Pali or the translation (the Pāḷi / En pill at the bottom right) |
 | Alt+− / Alt+= / Alt+0 | Smaller / larger / default text size |
-| Ctrl+← / Ctrl+→ | Previous / next sutta |
+| Alt+← / Alt+→ | Previous / next sutta |
 | Click a line | Select it for the voice player (see [Voice / TTS](/tts)) |
 | Click ✦ at the start/end of a line | Open the context menu (see above) |
 | Right-click / long-press ✦ | Copy just the link |

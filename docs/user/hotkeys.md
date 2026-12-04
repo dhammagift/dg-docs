@@ -45,7 +45,7 @@ way.
 
 | Shortcut | What it does |
 |---|---|
-| **Ctrl+→** / **Ctrl+←** | Next / previous text |
+| **Alt+→** / **Alt+←** | Next / previous text |
 | **Alt+Shift+1** … **Alt+Shift+4** | Reader modes: Reading, Compare, For Memorization, Devanagari |
 | **Alt+Z** | Languages in turn: Pali and translation → Pali only → translation only |
 | **Alt+C** | One or two columns |
@@ -87,6 +87,6 @@ Work while the player is open, without Alt/Ctrl:
 | **R** | Default speed |
 
 :::note
-In a text field, **Ctrl+←/→** and **/** keep their usual meaning (moving by words, typing a slash) —
-only the Alt shortcuts are taken over there.
+In a text field, **/** types a slash and **Alt+←/→** does not switch texts (on a Mac it moves by words there);
+the other Alt shortcuts work there too. **Ctrl+←/→** always moves by words and selects with Shift, it never switches texts.
 :::
