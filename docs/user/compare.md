@@ -58,6 +58,7 @@ Try it: [sn56.11](https://dhamma.gift/sn56.11?mode=multi&editions=th,bjt,my,mso,
 |---|---|---|
 | ✅ | no Pātimokkha: the Mahāmakuṭa Pātimokkha is shown (column **Mahāmakuṭa**), its preliminaries whole in the first line | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | Mahāmakuṭa Pātimokkha: OCR misreadings corrected against the Vibhaṅga rules and VRI (`piṇghapātaṃ` → `piṇḍapātaṃ`, `paṭinissajajeyya` → `paṭinissajjeyya` …), 51 lines | [pli-tv-bu-pm:194.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | `rāgo` for `dukkhā vedanā`: the opposite of pleasant feeling is given as passion, not painful feeling | [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Buddha Jayanti (BJT)
 
@@ -67,6 +68,7 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 |---|---|---|
 | 📨 | words glued by a quotation mark, 4 places |  |
 | ➖ | two suttas where MS has one | [sn37.5:1.1](https://dhamma.gift/sn37.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn37.15:1.1](https://dhamma.gift/sn37.15?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | `sukhavedanīyaṁ` twice for `sukhavedanīyaṁ … dukkhavedanīyaṁ`: the question loses its sense | [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an9.13:13.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Chaṭṭha Saṅgāyana (VRI)
 
@@ -75,6 +77,7 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 | ✅ | Pātimokkha rule names and section titles ran into the text | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | almost a whole book in its first line | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | `uddissamānena` for `uddissamāne na` (apart in the Vibhaṅga: "does not listen carefully"); the same in MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | `hitāya sukhāya` for `ahitāya dukkhāya`: the opposite sense, "I will not drink what will be for my long welfare and pleasant". The same in MS05 and MS. BJT and SR read `ahitāya dukkhāya`, and so translate Bhikkhu Bodhi, Ṭhānissaro, SV | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Mahāsaṅgīti 2005, printed (MS05)
 
