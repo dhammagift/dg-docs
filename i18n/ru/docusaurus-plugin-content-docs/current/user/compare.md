@@ -78,7 +78,7 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ✅ | названия правил Патимоккхи и разделов склеивались с текстом | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ❗ | почти вся книга в первой строке | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ➖ | `uddissamānena` вместо `uddissamāne na` (в Vibhaṅga раздельно: «не слушает внимательно»); так же в MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ➖ | `hitāya sukhāya` вместо `ahitāya dukkhāya`: смысл наоборот, «не стану пить то, что будет мне на долгое благо и приятное». Так же MS05 и MS. В BJT и SR `ahitāya dukkhāya`, так переводят Бхиккху Бодхи, Таниссаро, SV | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ➖ | `hitāya sukhāya` вместо `ahitāya dukkhāya`. В BJT и SR: «не стану пить то, что будет мне надолго во вред и боль»; так переводят Бхиккху Бодхи, Таниссаро, SV. В VRI, MS05 и MS: «не стану пить, и это будет мне надолго на благо и приятное», благо относится к отказу; если же `yaṁ` отнести к напитку, выходит «не стану пить то, что мне на благо» | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Mahāsaṅgīti 2005, печатная (MS05)
 

@@ -77,7 +77,7 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 | ✅ | Pātimokkha rule names and section titles ran into the text | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | almost a whole book in its first line | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | `uddissamānena` for `uddissamāne na` (apart in the Vibhaṅga: "does not listen carefully"); the same in MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | `hitāya sukhāya` for `ahitāya dukkhāya`: the opposite sense, "I will not drink what will be for my long welfare and pleasant". The same in MS05 and MS. BJT and SR read `ahitāya dukkhāya`, and so translate Bhikkhu Bodhi, Ṭhānissaro, SV | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | `hitāya sukhāya` for `ahitāya dukkhāya`. BJT and SR: "I will not drink what would be for my long harm and pain"; so translate Bhikkhu Bodhi, Ṭhānissaro, SV. VRI, MS05 and MS: "I will not drink it, and that will be for my long welfare and pleasant", the welfare being in not drinking; if `yaṁ` is taken as the drink, it reads "I will not drink what is for my welfare" | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Mahāsaṅgīti 2005, printed (MS05)
 
