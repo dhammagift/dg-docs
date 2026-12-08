@@ -113,6 +113,7 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ❗ | three views told in almost the same formulas: the block of the second stands in place of the first | [mn60:7.1](https://dhamma.gift/mn60?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | no end lines or headings; the Jātaka verses only; no Netti or Peṭakopadesa |  |
 | ✅ | the Dhammakaya input lost the text from SN 12.66 §20 to SN 12.68 §4: read from the printed edition (Feer 1888, pp. 109-116), 138 lines | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn12.67:1.1](https://dhamma.gift/sn12.67?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | end lines PTS does print (Apadāna, saṃyutta ends, Kathāvatthu, Parivāra) and a verse line ending in `samattā` stand in their own lines: 577 lines | [snp4.12:4.4](https://dhamma.gift/snp4.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap100:8.1](https://dhamma.gift/tha-ap100?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### All editions
 
@@ -122,7 +123,7 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ✅ | a chain of headings printed as one line split into its MS headings: 3079 lines in 96 texts (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | the closing ti of a quotation, printed by PTS as a word of its own, put back on its line: 3026 lines in 1570 texts (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | a line that also held the next, empty line cut at the point where both match (mostly a section title at the end: Buddha Jayanti `[sāriputta sīhanādo]`, Thai Paṭṭhāna `kusalattikahetudukaṃ`): 716 lines (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ❗ | 1145 places left where a word stands in another line (in 777 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
+| ❗ | 1050 places left where a word stands in another line (in 250 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
 
 In detail, with every place: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
 

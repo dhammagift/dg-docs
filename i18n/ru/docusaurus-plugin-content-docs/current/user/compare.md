@@ -114,6 +114,7 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ❗ | три воззрения изложены почти одинаковыми формулами: блок второго стоит на месте первого | [mn60:7.1](https://dhamma.gift/mn60?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ➖ | нет строк-концовок и заголовков; Джатака только стихи; нет Нетти и Петакопадесы |  |
 | ✅ | во вводе Dhammakaya выпал текст с SN 12.66 §20 до SN 12.68 §4: прочитан с печатного издания (Feer 1888, с. 109-116), 138 строк | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn12.67:1.1](https://dhamma.gift/sn12.67?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ✅ | концовки, которые PTS печатает (Ападана, концы самъютт, Катхаваттху, Паривара), и строка стиха на `samattā` стоят в своих строках: 577 строк | [snp4.12:4.4](https://dhamma.gift/snp4.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [tha-ap100:8.1](https://dhamma.gift/tha-ap100?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Все издания
 
@@ -123,7 +124,7 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ✅ | цепочка заголовков, напечатанная одной строкой, разнесена по строкам MS: 3079 строк в 96 текстах (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ✅ | закрывающее цитату ti, которое PTS печатает отдельным словом, возвращено в свою строку: 3026 строк в 1570 текстах (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ✅ | строка, которая держала и следующую пустую, разрезана там, где обе совпадают (чаще всего заголовок в конце раздела: Buddha Jayanti `[sāriputta sīhanādo]`, тайская Паттхана `kusalattikahetudukaṃ`): 716 строк (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ❗ | осталось 1145 мест, где слово стоит не в своей строке (ещё 777 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, проход раз в неделю |  |
+| ❗ | осталось 1050 мест, где слово стоит не в своей строке (ещё 250 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, проход раз в неделю |  |
 
 Подробнее, со всеми местами: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
 
