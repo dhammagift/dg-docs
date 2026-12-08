@@ -58,7 +58,6 @@ Try it: [sn56.11](https://dhamma.gift/sn56.11?mode=multi&editions=th,bjt,my,mso,
 |---|---|---|
 | ✅ | no Pātimokkha: the Mahāmakuṭa Pātimokkha is shown (column **Mahāmakuṭa**), its preliminaries whole in the first line | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | Mahāmakuṭa Pātimokkha: OCR misreadings corrected against the Vibhaṅga rules and VRI (`piṇghapātaṃ` → `piṇḍapātaṃ`, `paṭinissajajeyya` → `paṭinissajjeyya` …), 51 lines | [pli-tv-bu-pm:194.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | `rāgo` for `dukkhā vedanā`: the opposite of pleasant feeling is given as passion, not painful feeling | [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Buddha Jayanti (BJT)
 
@@ -68,7 +67,6 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 |---|---|---|
 | 📨 | words glued by a quotation mark, 4 places |  |
 | ➖ | two suttas where MS has one | [sn37.5:1.1](https://dhamma.gift/sn37.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn37.15:1.1](https://dhamma.gift/sn37.15?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | `sukhavedanīyaṁ` twice for `sukhavedanīyaṁ … dukkhavedanīyaṁ`: the question loses its sense | [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an9.13:13.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Chaṭṭha Saṅgāyana (VRI)
 
@@ -77,7 +75,6 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 | ✅ | Pātimokkha rule names and section titles ran into the text | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | almost a whole book in its first line | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | `uddissamānena` for `uddissamāne na` (apart in the Vibhaṅga: "does not listen carefully"); the same in MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | `hitāya sukhāya` for `ahitāya dukkhāya`. BJT, SR and PTS: "I will not drink what would be for my long harm and pain" (PTS in a footnote: the Burmese manuscript B reads `hitāya sukhāya`); so translate Bhikkhu Bodhi, Ṭhānissaro, SV. VRI, MS05 and MS: "I will not drink it, and that will be for my long welfare and pleasant", the welfare being in not drinking; if `yaṁ` is taken as the drink, it reads "I will not drink what is for my welfare" | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Mahāsaṅgīti 2005, printed (MS05)
 
@@ -126,6 +123,29 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ❗ | 1050 places left where a word stands in another line (in 250 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
 
 In detail, with every place: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Differences of sense and stanza order
+
+Places where the editions differ not in spelling but in sense, or print stanzas in another order. They are no alignment errors: this is how it is printed. We keep the text as the edition prints it and show the difference here; in the comparison columns it shows among the differences.
+
+### Sense
+
+| where | edition | reads | the other editions |
+|---|---|---|---|
+| [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `hitāya sukhāya` ("I will not drink what is for my long welfare and pleasant"; coherent only if the welfare is in not drinking) | BJT, SR, PTS: `ahitāya dukkhāya` ("…harm and pain"); PTS footnote: the Burmese manuscript B reads the same as VRI. Translations (Bodhi, Ṭhānissaro, SV) follow BJT |
+| [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `bahujanadukkhāya` ("for the pain of many") | BJT, SR, PTS: `bahujanāsukhāya` ("not for the pleasure of many"); the same at 1.4 |
+| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `sukhavedanīyaṁ` twice: "may what is felt as pleasant be felt as pleasant", the question loses its sense | the others: `sukhavedanīyaṁ … dukkhavedanīyaṁ`; the same at 13.1 |
+| [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `rāgo`: the opposite of pleasant feeling given as passion | the others: `dukkhā vedanā`, painful feeling |
+| [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT, SR | `sabbaganthappamocanaṁ` ("release from all ties") | VRI, MS, PTS: `sabbadukkhappamocanaṁ` ("from all pain"); at iti8:4.4 SR alone |
+| [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: "what [the world] considers pain" | the others: `idaṁ sukhanti`: "what the world considers pleasant, the noble see as pain" |
+| [an6.45:12.2](https://dhamma.gift/an6.45?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `evaṁdukkhaṁ` ("so painful") | the others: `evaṅkaṭukaṁ` ("so bitter"); the pair kaṭuka / dukkha also at mn14:17.5 (SR `dukkhāya`) and thi-ap6:3.1 (PTS `dukkhaṁ`) |
+| [an4.44:3.3](https://dhamma.gift/an4.44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dukkhette vuttabījaṁva` ("like seed sown in a bad field") | the others: `sukhette pūtibījaṁva` ("like rotten seed in a good field") |
+
+### Stanza order
+
+| where | edition | order | in MS |
+|---|---|---|---|
+| [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) etc. | SR (18 places), BJT (7) | the stanza `svāgataṃ vata me āsi …` before `kilesā jhāpitā mayhaṃ …` | after it; VRI as MS |
 
 ## Editions we plan to add
 

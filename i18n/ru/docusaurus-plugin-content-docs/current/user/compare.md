@@ -59,7 +59,6 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 |---|---|---|
 | ✅ | нет Патимоккхи: показана Патимоккха Махамакута (колонка **Mahāmakuṭa**), её вступление целиком в первой строке | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ✅ | Pātimokkha Mahāmakuṭa: ошибки распознавания (OCR) исправлены по правилам Vibhaṅga и VRI (`piṇghapātaṃ` → `piṇḍapātaṃ`, `paṭinissajajeyya` → `paṭinissajjeyya` …), 51 строка | [pli-tv-bu-pm:194.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ➖ | `rāgo` вместо `dukkhā vedanā`: противоположностью приятного ощущения названа страсть, а не болезненное ощущение | [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Buddha Jayanti (BJT)
 
@@ -69,7 +68,6 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 |---|---|---|
 | 📨 | слова склеены кавычкой, 4 места |  |
 | ➖ | две сутты там, где в MS одна | [sn37.5:1.1](https://dhamma.gift/sn37.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn37.15:1.1](https://dhamma.gift/sn37.15?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ➖ | `sukhavedanīyaṁ` дважды вместо `sukhavedanīyaṁ … dukkhavedanīyaṁ`: вопрос теряет смысл | [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [an9.13:13.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Chaṭṭha Saṅgāyana (VRI)
 
@@ -78,7 +76,6 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ✅ | названия правил Патимоккхи и разделов склеивались с текстом | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ❗ | почти вся книга в первой строке | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ➖ | `uddissamānena` вместо `uddissamāne na` (в Vibhaṅga раздельно: «не слушает внимательно»); так же в MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ➖ | `hitāya sukhāya` вместо `ahitāya dukkhāya`. В BJT, SR и PTS: «не стану пить то, что будет мне надолго во вред и боль» (PTS в сноске: так читает бирманская рукопись B, `hitāya sukhāya`); так переводят Бхиккху Бодхи, Таниссаро, SV. В VRI, MS05 и MS: «не стану пить, и это будет мне надолго на благо и приятное», благо относится к отказу; если же `yaṁ` отнести к напитку, выходит «не стану пить то, что мне на благо» | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Mahāsaṅgīti 2005, печатная (MS05)
 
@@ -127,6 +124,29 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ❗ | осталось 1050 мест, где слово стоит не в своей строке (ещё 250 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, проход раз в неделю |  |
 
 Подробнее, со всеми местами: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Расхождения по смыслу и порядку строф
+
+Места, где издания расходятся не в написании, а в смысле, или печатают строфы в другом порядке. Это не ошибки выравнивания: так напечатано. Мы оставляем текст как в издании и показываем расхождение здесь; в колонках сравнения его видно в отличиях.
+
+### Смысл
+
+| где | издание | читает | другие издания |
+|---|---|---|---|
+| [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | VRI, MS05, MS | `hitāya sukhāya` («не стану пить то, что мне надолго на благо и приятное»; связно, только если благо отнести к отказу пить) | BJT, SR, PTS: `ahitāya dukkhāya` («…во вред и боль»); PTS в сноске: так же читает бирманская рукопись B. Переводы (Бодхи, Таниссаро, SV) по BJT |
+| [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | VRI, MS05, MS | `bahujanadukkhāya` («на боль многим») | BJT, SR, PTS: `bahujanāsukhāya` («не на приятное многим»); так же 1.4 |
+| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `sukhavedanīyaṁ` дважды: «то, что ощущается приятно, пусть ощущается приятно», вопрос теряет смысл | остальные: `sukhavedanīyaṁ … dukkhavedanīyaṁ`; так же 13.1 |
+| [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `rāgo`: противоположность приятного ощущения названа страстью | остальные: `dukkhā vedanā`, болезненное ощущение |
+| [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT, SR | `sabbaganthappamocanaṁ` («освобождение от всех уз») | VRI, MS, PTS: `sabbadukkhappamocanaṁ` («от всей боли»); в iti8:4.4 так же только SR |
+| [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: «то, что [мир] считает болью» | остальные: `idaṁ sukhanti`: «то, что мир считает приятным, благородные видят как боль» |
+| [an6.45:12.2](https://dhamma.gift/an6.45?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `evaṁdukkhaṁ` («настолько болезненное») | остальные: `evaṅkaṭukaṁ` («настолько едкое»); пара kaṭuka / dukkha ещё в mn14:17.5 (SR `dukkhāya`) и thi-ap6:3.1 (PTS `dukkhaṁ`) |
+| [an4.44:3.3](https://dhamma.gift/an4.44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `dukkhette vuttabījaṁva` («как семя, посеянное на плохом поле») | остальные: `sukhette pūtibījaṁva` («как гнилое семя на хорошем поле») |
+
+### Порядок строф
+
+| где | издание | порядок | у MS |
+|---|---|---|---|
+| [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) и др. | SR (18 мест), BJT (7) | строфа `svāgataṃ vata me āsi …` перед `kilesā jhāpitā mayhaṃ …` | после; VRI как MS |
 
 ## Какие издания мы планируем добавить
 
