@@ -20,13 +20,13 @@ import ExtensionMock from '@site/src/components/ExtensionMock';
   <a href="https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/"><img src="/assets/img/buttons/firefox-cta.png" alt="Firefox Add-ons" style={{maxWidth: '170px'}} /></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj"><img src="/assets/img/buttons/edge-cta.png" alt="Microsoft Edge Add-ons" style={{maxWidth: '170px'}} /></a>
   <a href="https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd"><img src="/assets/img/buttons/opera-cta.png" alt="Opera: установка из Chrome Web Store" style={{maxWidth: '170px'}} /></a>
-  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/appstore-cta.png" alt="Safari на macOS: Mac App Store" style={{maxWidth: '170px'}} /></a>
+  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/safari-cta.png" alt="Safari на Mac: Mac App Store" style={{maxWidth: '170px'}} /></a>
 </div>
 
 Отдельной страницы в каталоге Opera нет: в Opera расширение ставится из
 Chrome Web Store (кнопка Opera выше ведёт туда).
 
-Safari на macOS: **Dict.Dhamma.Gift Extension** в Mac App Store (кнопка App Store выше); там статья открывается
+Safari на macOS: **Dict.Dhamma.Gift Extension** в Mac App Store (кнопка Safari выше); там статья открывается
 во всплывающем окне или в новом окне.
 
 Скрипт для Tampermonkey, для других браузеров: [инструкция по установке](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md).

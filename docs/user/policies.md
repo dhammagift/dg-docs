@@ -267,8 +267,8 @@ Details, file by file:
   © Buddhist Publication Society, for free distribution. The text is verbatim, only cut onto the lines.
   [BODHI-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/BODHI-LICENSE.md).
 - **Peter Harvey**: SN 56.11, his amended version of 2017 (first published on Access to Insight), published with the
-  author's permission (1 December 2026). The text is verbatim, only cut onto the lines; his introduction and notes are in
-  the document beside it.
+  author's permission (1 December 2026). The text is verbatim, only cut onto the lines; his introduction, notes and
+  abbreviations are on [his page](https://dhamma.gift/assets/texts/harvey.html), each note linked to its line.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
 
 ### Everything else — free, non-commercial use only
