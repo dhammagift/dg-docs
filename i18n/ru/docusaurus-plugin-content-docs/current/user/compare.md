@@ -110,6 +110,8 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ✅ | начало фразы было оторвано перед пропущенным отрывком, 38 мест | [dn22:18.27](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ❗ | три воззрения изложены почти одинаковыми формулами: блок второго стоит на месте первого | [mn60:7.1](https://dhamma.gift/mn60?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ➖ | нет строк-концовок и заголовков; Джатака только стихи; нет Нетти и Петакопадесы |  |
+| ✅ | во вводе Dhammakaya выпал текст с SN 12.66 §20 до SN 12.68 §4: прочитан с печатного издания (Feer 1888, с. 109-116), 138 строк | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn12.67:1.1](https://dhamma.gift/sn12.67?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ✅ | концовки, которые PTS печатает (Ападана, концы самъютт, Катхаваттху, Паривара), и строка стиха на `samattā` стоят в своих строках: 577 строк | [snp4.12:4.4](https://dhamma.gift/snp4.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [tha-ap100:8.1](https://dhamma.gift/tha-ap100?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Все издания
 
@@ -119,9 +121,32 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ✅ | цепочка заголовков, напечатанная одной строкой, разнесена по строкам MS: 3079 строк в 96 текстах (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ✅ | закрывающее цитату ti, которое PTS печатает отдельным словом, возвращено в свою строку: 3026 строк в 1570 текстах (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ✅ | строка, которая держала и следующую пустую, разрезана там, где обе совпадают (чаще всего заголовок в конце раздела: Buddha Jayanti `[sāriputta sīhanādo]`, тайская Паттхана `kusalattikahetudukaṃ`): 716 строк (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
-| ❗ | осталось 1145 мест, где слово стоит не в своей строке (ещё 777 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, проход раз в неделю |  |
+| ❗ | осталось 1050 мест, где слово стоит не в своей строке (ещё 250 мест издание печатает отрывок дважды, это не ошибка); разбираем по плану, проход раз в неделю |  |
 
 Подробнее, со всеми местами: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Расхождения по смыслу и порядку строф
+
+Места, где издания расходятся не в написании, а в смысле, или печатают строфы в другом порядке. Это не ошибки выравнивания: так напечатано. Мы оставляем текст как в издании и показываем расхождение здесь; в колонках сравнения его видно в отличиях.
+
+### Смысл
+
+| где | издание | читает | другие издания |
+|---|---|---|---|
+| [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | VRI, MS05, MS | `hitāya sukhāya` («не стану пить то, что мне надолго на благо и приятное»; связно, только если благо отнести к отказу пить) | BJT, SR, PTS: `ahitāya dukkhāya` («…во вред и боль»); PTS в сноске: так же читает бирманская рукопись B. Переводы (Бодхи, Таниссаро, SV) по BJT |
+| [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | VRI, MS05, MS | `bahujanadukkhāya` («на боль многим») | BJT, SR, PTS: `bahujanāsukhāya` («не на приятное многим»); так же 1.4 |
+| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `sukhavedanīyaṁ` дважды: «то, что ощущается приятно, пусть ощущается приятно», вопрос теряет смысл | остальные: `sukhavedanīyaṁ … dukkhavedanīyaṁ`; так же 13.1 |
+| [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `rāgo`: противоположность приятного ощущения названа страстью | остальные: `dukkhā vedanā`, болезненное ощущение |
+| [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT, SR | `sabbaganthappamocanaṁ` («освобождение от всех уз») | VRI, MS, PTS: `sabbadukkhappamocanaṁ` («от всей боли»); в iti8:4.4 так же только SR |
+| [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: «то, что [мир] считает болью» | остальные: `idaṁ sukhanti`: «то, что мир считает приятным, благородные видят как боль» |
+| [an6.45:12.2](https://dhamma.gift/an6.45?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `evaṁdukkhaṁ` («настолько болезненное») | остальные: `evaṅkaṭukaṁ` («настолько едкое»); пара kaṭuka / dukkha ещё в mn14:17.5 (SR `dukkhāya`) и thi-ap6:3.1 (PTS `dukkhaṁ`) |
+| [an4.44:3.3](https://dhamma.gift/an4.44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `dukkhette vuttabījaṁva` («как семя, посеянное на плохом поле») | остальные: `sukhette pūtibījaṁva` («как гнилое семя на хорошем поле») |
+
+### Порядок строф
+
+| где | издание | порядок | у MS |
+|---|---|---|---|
+| [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) и др. | SR (18 мест), BJT (7) | строфа `svāgataṃ vata me āsi …` перед `kilesā jhāpitā mayhaṃ …` | после; VRI как MS |
 
 ## Какие издания мы планируем добавить
 

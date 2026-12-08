@@ -109,6 +109,8 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ✅ | the start of a sentence torn off before a passage PTS does not print, 38 places | [dn22:18.27](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | three views told in almost the same formulas: the block of the second stands in place of the first | [mn60:7.1](https://dhamma.gift/mn60?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | no end lines or headings; the Jātaka verses only; no Netti or Peṭakopadesa |  |
+| ✅ | the Dhammakaya input lost the text from SN 12.66 §20 to SN 12.68 §4: read from the printed edition (Feer 1888, pp. 109-116), 138 lines | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn12.67:1.1](https://dhamma.gift/sn12.67?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | end lines PTS does print (Apadāna, saṃyutta ends, Kathāvatthu, Parivāra) and a verse line ending in `samattā` stand in their own lines: 577 lines | [snp4.12:4.4](https://dhamma.gift/snp4.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap100:8.1](https://dhamma.gift/tha-ap100?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### All editions
 
@@ -118,9 +120,32 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ✅ | a chain of headings printed as one line split into its MS headings: 3079 lines in 96 texts (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | the closing ti of a quotation, printed by PTS as a word of its own, put back on its line: 3026 lines in 1570 texts (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | a line that also held the next, empty line cut at the point where both match (mostly a section title at the end: Buddha Jayanti `[sāriputta sīhanādo]`, Thai Paṭṭhāna `kusalattikahetudukaṃ`): 716 lines (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ❗ | 1145 places left where a word stands in another line (in 777 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
+| ❗ | 1050 places left where a word stands in another line (in 250 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
 
 In detail, with every place: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
+
+## Differences of sense and stanza order
+
+Places where the editions differ not in spelling but in sense, or print stanzas in another order. They are no alignment errors: this is how it is printed. We keep the text as the edition prints it and show the difference here; in the comparison columns it shows among the differences.
+
+### Sense
+
+| where | edition | reads | the other editions |
+|---|---|---|---|
+| [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `hitāya sukhāya` ("I will not drink what is for my long welfare and pleasant"; coherent only if the welfare is in not drinking) | BJT, SR, PTS: `ahitāya dukkhāya` ("…harm and pain"); PTS footnote: the Burmese manuscript B reads the same as VRI. Translations (Bodhi, Ṭhānissaro, SV) follow BJT |
+| [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `bahujanadukkhāya` ("for the pain of many") | BJT, SR, PTS: `bahujanāsukhāya` ("not for the pleasure of many"); the same at 1.4 |
+| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `sukhavedanīyaṁ` twice: "may what is felt as pleasant be felt as pleasant", the question loses its sense | the others: `sukhavedanīyaṁ … dukkhavedanīyaṁ`; the same at 13.1 |
+| [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `rāgo`: the opposite of pleasant feeling given as passion | the others: `dukkhā vedanā`, painful feeling |
+| [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT, SR | `sabbaganthappamocanaṁ` ("release from all ties") | VRI, MS, PTS: `sabbadukkhappamocanaṁ` ("from all pain"); at iti8:4.4 SR alone |
+| [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: "what [the world] considers pain" | the others: `idaṁ sukhanti`: "what the world considers pleasant, the noble see as pain" |
+| [an6.45:12.2](https://dhamma.gift/an6.45?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `evaṁdukkhaṁ` ("so painful") | the others: `evaṅkaṭukaṁ` ("so bitter"); the pair kaṭuka / dukkha also at mn14:17.5 (SR `dukkhāya`) and thi-ap6:3.1 (PTS `dukkhaṁ`) |
+| [an4.44:3.3](https://dhamma.gift/an4.44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dukkhette vuttabījaṁva` ("like seed sown in a bad field") | the others: `sukhette pūtibījaṁva` ("like rotten seed in a good field") |
+
+### Stanza order
+
+| where | edition | order | in MS |
+|---|---|---|---|
+| [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) etc. | SR (18 places), BJT (7) | the stanza `svāgataṃ vata me āsi …` before `kilesā jhāpitā mayhaṃ …` | after it; VRI as MS |
 
 ## Editions we plan to add
 
