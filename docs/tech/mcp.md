@@ -42,6 +42,8 @@ yourself. The criteria: [Principles by the Suttas](/sutta).
 
 :::
 
+<div className="dg-ai-card">
+
 ## 1. Copy the address
 
 <div className="dg-ai-address">
@@ -61,7 +63,7 @@ Menus as of December 2026; the apps rename them from time to time.
 <div className="dg-ai-tabs">
 
 <Tabs groupId="ai-app">
-<TabItem value="claude" label="Claude" default>
+<TabItem value="claude" label="Claude" attributes={{className: 'dg-app-claude'}} default>
 
 1. Open [claude.ai](https://claude.ai) in a browser and sign in.
 2. In the left sidebar: **Customize → Connectors** (older layout: your name → **Settings → Connectors**).
@@ -73,7 +75,7 @@ Added once on the web, it also works in the Claude apps for phone and desktop. T
 custom connector. In **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 
 </TabItem>
-<TabItem value="chatgpt" label="ChatGPT">
+<TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
 
 1. Open [chatgpt.com](https://chatgpt.com) in a browser and sign in.
 2. **Settings → Plugins** (or [chatgpt.com/plugins](https://chatgpt.com/plugins)), then **Browse directory**.
@@ -83,7 +85,7 @@ custom connector. In **Claude Code**: `claude mcp add --transport http dhamma-gi
 6. Start a **new chat** and choose **Dhamma.Gift** in the **+** menu.
 
 </TabItem>
-<TabItem value="gemini" label="Gemini">
+<TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
 The Gemini website and phone app cannot use outside tools yet. On a computer:
 
@@ -92,7 +94,7 @@ The Gemini website and phone app cannot use outside tools yet. On a computer:
   `"dhamma-gift": { "serverUrl": "https://api.dhamma.gift/mcp" }`, then quit Antigravity and open it again.
 
 </TabItem>
-<TabItem value="grok" label="Grok">
+<TabItem value="grok" label="Grok" attributes={{className: 'dg-app-grok'}}>
 
 1. Open [grok.com/connectors](https://grok.com/connectors) and sign in.
 2. **New Connector → Custom**.
@@ -102,7 +104,7 @@ The Gemini website and phone app cannot use outside tools yet. On a computer:
 Custom connectors may need a paid Grok plan.
 
 </TabItem>
-<TabItem value="other" label="Other">
+<TabItem value="other" label="Other" attributes={{className: 'dg-app-other'}}>
 
 Any app that takes a remote MCP server (Streamable HTTP): the address above, no authentication.
 Cursor and others: add a remote (HTTP) MCP server with this address.
@@ -123,6 +125,8 @@ In plain words, in any language. For example:
 - *Using Dhamma.Gift, when are the next Uposatha days in Bangkok?*
 
 What it can do there, tool by tool: [below](#tools). An assistant can still misread a text: check what it says against the lines it links.
+
+</div>
 
 ## Tools
 

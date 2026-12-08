@@ -16,6 +16,8 @@ import TabItem from '@theme/TabItem';
 строка в строку с переводами и ставит к каждой цитате ссылку на её строку в ридере. Без регистрации на
 Dhamma.Gift, без ключа, бесплатно.
 
+<div className="dg-ai-card">
+
 ## 1. Скопируйте адрес
 
 <div className="dg-ai-address">
@@ -33,7 +35,7 @@ https://api.dhamma.gift/mcp
 <div className="dg-ai-tabs">
 
 <Tabs groupId="ai-app">
-<TabItem value="claude" label="Claude" default>
+<TabItem value="claude" label="Claude" attributes={{className: 'dg-app-claude'}} default>
 
 1. Откройте [claude.ai](https://claude.ai) в браузере и войдите.
 2. В левой панели: **Customize → Connectors** (в старом виде: ваше имя → **Settings → Connectors**).
@@ -45,7 +47,7 @@ https://api.dhamma.gift/mcp
 тарифе можно добавить один такой коннектор. В **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 
 </TabItem>
-<TabItem value="chatgpt" label="ChatGPT">
+<TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
 
 1. Откройте [chatgpt.com](https://chatgpt.com) в браузере и войдите.
 2. **Settings → Plugins** (или сразу [chatgpt.com/plugins](https://chatgpt.com/plugins)), затем **Browse directory**.
@@ -55,7 +57,7 @@ https://api.dhamma.gift/mcp
 6. Начните **новый чат** и выберите **Dhamma.Gift** в меню **+**.
 
 </TabItem>
-<TabItem value="gemini" label="Gemini">
+<TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
 Сайт и приложение Gemini пока не умеют подключать внешние инструменты. На компьютере:
 
@@ -64,7 +66,7 @@ https://api.dhamma.gift/mcp
   `"dhamma-gift": { "serverUrl": "https://api.dhamma.gift/mcp" }`, затем закройте Antigravity и откройте снова.
 
 </TabItem>
-<TabItem value="grok" label="Grok">
+<TabItem value="grok" label="Grok" attributes={{className: 'dg-app-grok'}}>
 
 1. Откройте [grok.com/connectors](https://grok.com/connectors) и войдите.
 2. **New Connector → Custom**.
@@ -74,7 +76,7 @@ https://api.dhamma.gift/mcp
 Для своих коннекторов может понадобиться платный тариф Grok.
 
 </TabItem>
-<TabItem value="other" label="Другие">
+<TabItem value="other" label="Другие" attributes={{className: 'dg-app-other'}}>
 
 Любое приложение, которое подключает удалённый MCP-сервер (Streamable HTTP): адрес выше, без аутентификации.
 Cursor, Claude Code и другие: см. [MCP-сервер](/tech/mcp).
@@ -91,6 +93,8 @@ Cursor, Claude Code и другие: см. [MCP-сервер](/tech/mcp).
 - *С помощью Dhamma.Gift: как сами сутты определяют dukkha? Процитируй пали со ссылками.*
 - *С помощью Dhamma.Gift найди сравнение с черепахой и процитируй пали с русским переводом.*
 - *С помощью Dhamma.Gift сравни издания SN 56.11: где они расходятся?*
+</div>
+
 
 Тексты ассистент берёт с Dhamma.Gift: пали (Махасангити и ещё пять изданий), переводы на многие языки, поиск
 по словам, фразам и регулярным выражениям. Что он там умеет, по инструментам: [MCP-сервер](/tech/mcp).
