@@ -135,7 +135,6 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 |---|---|---|---|
 | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | VRI, MS05, MS | `hitāya sukhāya` («не стану пить то, что мне надолго на благо и приятное»; связно, только если благо отнести к отказу пить) | BJT, SR, PTS: `ahitāya dukkhāya` («…во вред и боль»); PTS в сноске: так же читает бирманская рукопись B. Переводы (Бодхи, Таниссаро, SV) по BJT |
 | [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | VRI, MS05, MS | `bahujanadukkhāya` («на боль многим») | BJT, SR, PTS: `bahujanāsukhāya` («не на приятное многим»); так же 1.4 |
-| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `sukhavedanīyaṁ` дважды: «то, что ощущается приятно, пусть ощущается приятно», вопрос теряет смысл | остальные: `sukhavedanīyaṁ … dukkhavedanīyaṁ`; так же 13.1 |
 | [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `rāgo`: противоположность приятного ощущения названа страстью | остальные: `dukkhā vedanā`, болезненное ощущение |
 | [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT, SR | `sabbaganthappamocanaṁ` («освобождение от всех уз») | VRI, MS, PTS: `sabbadukkhappamocanaṁ` («от всей боли»); в iti8:4.4 так же только SR |
 | [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: «то, что [мир] считает болью» | остальные: `idaṁ sukhanti`: «то, что мир считает приятным, благородные видят как боль» |
@@ -147,6 +146,24 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | где | издание | порядок | у MS |
 |---|---|---|---|
 | [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) и др. | SR (18 мест), BJT (7) | строфа `svāgataṃ vata me āsi …` перед `kilesā jhāpitā mayhaṃ …` | после; VRI как MS |
+
+### Опечатки в слове dukkha
+
+Опечатка, которая даёт другое настоящее слово, меняет смысл строки. Текст оставлен как в издании; читаем по остальным.
+
+| где | издание | напечатано | у остальных изданий |
+|---|---|---|---|
+| [mn36:9.5](https://dhamma.gift/mn36?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `dakkhā vedanā` («умелое ощущение») | `dukkhā vedanā` |
+| [ja524:12.3](https://dhamma.gift/ja524?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | SR | `dakkho hi luddehi…` («умело») | `dukkho` |
+| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `sukhavedanīyaṁ` вместо `dukkhavedanīyaṁ`, вопрос теряет смысл; так же 13.1 | `dukkhavedanīyaṁ` |
+| [thag16.2:6.4](https://dhamma.gift/thag16.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `so mukkhā na hi muccati` | `so dukkhā` |
+| [thig2.9:2.1](https://dhamma.gift/thig2.9?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | BJT | `dikkhadhammehi` | `dukkhadhammehi` |
+| [thig16.1:63.1](https://dhamma.gift/thig16.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | PTS | `sukkhaṃ` («сухое») | `dukkhaṁ` |
+| [an4.49:1.4](https://dhamma.gift/an4.49?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | PTS | `adukkhe … dukkhan ti`: пара перевёрнута | `dukkhe … sukhanti` |
+| [sn35.29:1.6](https://dhamma.gift/sn35.29?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | PTS | `sukkhaṃ vā bukkhaṃ vā` | `sukhaṁ vā dukkhaṁ vā` |
+| [mn139:4.6](https://dhamma.gift/mn139?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) | PTS | `anatthadukkhaṃ` | `anatthasaṁhitaṁ` |
+
+Без смысла, но не другое слово: BJT `dukekhana` (ja536:55.2), `dukakhahetu` (thi-ap17:24.2); PTS `dukkaṃ` (mn101:3.5, sn20.9:4.10, tha-ap430:23.3), `dukka-` (sn56.39:1.2, sn56.42:3.3), `dukkass' antakaro` (tha-ap487:10.2), `dukkhaṃ dukkhaṃ` дважды (sn35.73:11.1).
 
 ## Какие издания мы планируем добавить
 

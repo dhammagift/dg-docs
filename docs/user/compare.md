@@ -134,7 +134,6 @@ Places where the editions differ not in spelling but in sense, or print stanzas 
 |---|---|---|---|
 | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `hitāya sukhāya` ("I will not drink what is for my long welfare and pleasant"; coherent only if the welfare is in not drinking) | BJT, SR, PTS: `ahitāya dukkhāya` ("…harm and pain"); PTS footnote: the Burmese manuscript B reads the same as VRI. Translations (Bodhi, Ṭhānissaro, SV) follow BJT |
 | [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `bahujanadukkhāya` ("for the pain of many") | BJT, SR, PTS: `bahujanāsukhāya` ("not for the pleasure of many"); the same at 1.4 |
-| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `sukhavedanīyaṁ` twice: "may what is felt as pleasant be felt as pleasant", the question loses its sense | the others: `sukhavedanīyaṁ … dukkhavedanīyaṁ`; the same at 13.1 |
 | [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `rāgo`: the opposite of pleasant feeling given as passion | the others: `dukkhā vedanā`, painful feeling |
 | [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT, SR | `sabbaganthappamocanaṁ` ("release from all ties") | VRI, MS, PTS: `sabbadukkhappamocanaṁ` ("from all pain"); at iti8:4.4 SR alone |
 | [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: "what [the world] considers pain" | the others: `idaṁ sukhanti`: "what the world considers pleasant, the noble see as pain" |
@@ -146,6 +145,24 @@ Places where the editions differ not in spelling but in sense, or print stanzas 
 | where | edition | order | in MS |
 |---|---|---|---|
 | [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) etc. | SR (18 places), BJT (7) | the stanza `svāgataṃ vata me āsi …` before `kilesā jhāpitā mayhaṃ …` | after it; VRI as MS |
+
+### Misprints in the word dukkha
+
+A misprint that makes another real word changes the sense of the line. The text stays as the edition prints it; we read by the other editions.
+
+| where | edition | printed | the other editions |
+|---|---|---|---|
+| [mn36:9.5](https://dhamma.gift/mn36?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dakkhā vedanā` ("skilful feeling") | `dukkhā vedanā` |
+| [ja524:12.3](https://dhamma.gift/ja524?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dakkho hi luddehi…` ("skilful") | `dukkho` |
+| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `sukhavedanīyaṁ` for `dukkhavedanīyaṁ`, the question loses its sense; the same at 13.1 | `dukkhavedanīyaṁ` |
+| [thag16.2:6.4](https://dhamma.gift/thag16.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `so mukkhā na hi muccati` | `so dukkhā` |
+| [thig2.9:2.1](https://dhamma.gift/thig2.9?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `dikkhadhammehi` | `dukkhadhammehi` |
+| [thig16.1:63.1](https://dhamma.gift/thig16.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `sukkhaṃ` ("dry") | `dukkhaṁ` |
+| [an4.49:1.4](https://dhamma.gift/an4.49?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `adukkhe … dukkhan ti`: the pair turned round | `dukkhe … sukhanti` |
+| [sn35.29:1.6](https://dhamma.gift/sn35.29?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `sukkhaṃ vā bukkhaṃ vā` | `sukhaṁ vā dukkhaṁ vā` |
+| [mn139:4.6](https://dhamma.gift/mn139?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `anatthadukkhaṃ` | `anatthasaṁhitaṁ` |
+
+Not a word, but no other word either: BJT `dukekhana` (ja536:55.2), `dukakhahetu` (thi-ap17:24.2); PTS `dukkaṃ` (mn101:3.5, sn20.9:4.10, tha-ap430:23.3), `dukka-` (sn56.39:1.2, sn56.42:3.3), `dukkass' antakaro` (tha-ap487:10.2), `dukkhaṃ dukkhaṃ` twice (sn35.73:11.1).
 
 ## Editions we plan to add
 
