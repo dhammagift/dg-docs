@@ -77,7 +77,7 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 | ✅ | Pātimokkha rule names and section titles ran into the text | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | almost a whole book in its first line | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | `uddissamānena` for `uddissamāne na` (apart in the Vibhaṅga: "does not listen carefully"); the same in MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | `hitāya sukhāya` for `ahitāya dukkhāya`. BJT and SR: "I will not drink what would be for my long harm and pain"; so translate Bhikkhu Bodhi, Ṭhānissaro, SV. VRI, MS05 and MS: "I will not drink it, and that will be for my long welfare and pleasant", the welfare being in not drinking; if `yaṁ` is taken as the drink, it reads "I will not drink what is for my welfare" | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | `hitāya sukhāya` for `ahitāya dukkhāya`. BJT, SR and PTS: "I will not drink what would be for my long harm and pain" (PTS in a footnote: the Burmese manuscript B reads `hitāya sukhāya`); so translate Bhikkhu Bodhi, Ṭhānissaro, SV. VRI, MS05 and MS: "I will not drink it, and that will be for my long welfare and pleasant", the welfare being in not drinking; if `yaṁ` is taken as the drink, it reads "I will not drink what is for my welfare" | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Mahāsaṅgīti 2005, printed (MS05)
 
@@ -112,6 +112,7 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ✅ | the start of a sentence torn off before a passage PTS does not print, 38 places | [dn22:18.27](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | three views told in almost the same formulas: the block of the second stands in place of the first | [mn60:7.1](https://dhamma.gift/mn60?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | no end lines or headings; the Jātaka verses only; no Netti or Peṭakopadesa |  |
+| ✅ | the Dhammakaya input lost the text from SN 12.66 §20 to SN 12.68 §4: read from the printed edition (Feer 1888, pp. 109-116), 138 lines | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn12.67:1.1](https://dhamma.gift/sn12.67?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### All editions
 
