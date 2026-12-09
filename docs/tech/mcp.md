@@ -41,7 +41,7 @@ https://api.dhamma.gift/mcp
 
 </div>
 
-Streamable HTTP, no login, read-only. Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also described in the [API docs](https://dhamma.gift/api-docs/).
+Streamable HTTP, no login, read-only. Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also in the catalogs [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) and [mcp.so](https://mcp.so/), source and setup on [GitHub](https://github.com/dhammagift/dg-mcp); described in the [API docs](https://dhamma.gift/api-docs/).
 
 ## 2. Add it to your app
 

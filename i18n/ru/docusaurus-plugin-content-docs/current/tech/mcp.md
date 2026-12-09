@@ -41,7 +41,7 @@ https://api.dhamma.gift/mcp
 
 </div>
 
-Streamable HTTP, без входа, только чтение. Сервер есть в [официальном реестре MCP](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) под именем `gift.dhamma/pali-canon`; он также описан в [документации API](https://dhamma.gift/api-docs/).
+Streamable HTTP, без входа, только чтение. Сервер есть в [официальном реестре MCP](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) под именем `gift.dhamma/pali-canon`, а также в каталогах [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) и [mcp.so](https://mcp.so/), описание и установка — на [GitHub](https://github.com/dhammagift/dg-mcp); он также описан в [документации API](https://dhamma.gift/api-docs/).
 
 ## 2. Добавьте его в своё приложение
 
