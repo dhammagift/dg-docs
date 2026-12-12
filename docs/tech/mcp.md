@@ -11,23 +11,7 @@ import TabItem from '@theme/TabItem';
 
 Dhamma.Gift has an [MCP](https://modelcontextprotocol.io) server: connect it to Claude, ChatGPT, Gemini, Grok,
 Cursor or another AI assistant, and the assistant works with the Pali Canon itself, on the same texts and the
-same search engine as the site:
-
-- **Six Pali editions, line by line**: the Mahāsaṅgīti beside Siam Rath (Thailand), Buddha Jayanti
-  (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar), the printed Mahāsaṅgīti of 2005 and PTS, for the whole canon,
-  with the differing words marked and each edition's license.
-- **Translations aligned with the Pali**, segment by segment, in many languages; Dhamma.Gift's own Russian
-  translation from the Pali, Ṭhānissaro Bhikkhu's English and others.
-- **A dictionary by the Suttas**: where the Suttas and the Vinaya themselves define a term (the Pali line
-  and its place), its other uses, the similes built on it; the Digital Pali Dictionary; 20+ Sanskrit
-  dictionaries (Monier-Williams, Edgerton's Buddhist Hybrid Sanskrit and others).
-- **Search** by words, phrases and regular expressions over the Suttas and the Vinaya, the suttas that
-  define a term first; `kata.*dukkha`, `vucc.*dukkha` find the canon's own definitions.
-- **Uposatha days** by the Suttas (by the real moon) for any place, as in the Uposatha calendar.
-- **A link to the line** for every quote, and a link to the Compare view with all the editions.
-
-With the server comes a short instruction for the assistant: a teaching is checked against the Suttas and
-the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
+same search engine as the site.
 
 <div className="dg-ai-card">
 
@@ -114,6 +98,24 @@ In plain words, in any language. For example:
 What it can do there, tool by tool: [below](#tools). An assistant can still misread a text: check what it says against the lines it links.
 
 </div>
+
+## What the assistant gets
+
+- **Six Pali editions, line by line**: the Mahāsaṅgīti beside Siam Rath (Thailand), Buddha Jayanti
+  (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar), the printed Mahāsaṅgīti of 2005 and PTS, for the whole canon,
+  with the differing words marked and each edition's license.
+- **Translations aligned with the Pali**, segment by segment, in many languages; Dhamma.Gift's own Russian
+  translation from the Pali, Ṭhānissaro Bhikkhu's English and others.
+- **A dictionary by the Suttas**: where the Suttas and the Vinaya themselves define a term (the Pali line
+  and its place), its other uses, the similes built on it; the Digital Pali Dictionary; 20+ Sanskrit
+  dictionaries (Monier-Williams, Edgerton's Buddhist Hybrid Sanskrit and others).
+- **Search** by words, phrases and regular expressions over the Suttas and the Vinaya, the suttas that
+  define a term first; `kata.*dukkha`, `vucc.*dukkha` find the canon's own definitions.
+- **Uposatha days** by the Suttas (by the real moon) for any place, as in the Uposatha calendar.
+- **A link to the line** for every quote, and a link to the Compare view with all the editions.
+
+With the server comes a short instruction for the assistant: a teaching is checked against the Suttas and
+the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
 
 ## Tools
 
