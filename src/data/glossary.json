@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "source": {
     "sheetId": "1s7n7ogJhdtSIweVO9aad63_k7lWrZgyPRUFg34AobMg",
     "gid": "0",
@@ -5995,6 +5995,14 @@
             "an6.43:16.1",
             "an6.43:17.1"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "uppalaṁ vā padumaṁ vā puṇḍarīkaṁ vā udake jātaṁ udake saṁvaḍḍhaṁ udakā accuggamma tiṭṭhati anupalittaṁ udakena",
+          "refs": [
+            "an4.36:4.3",
+            "an4.36:4.4"
+          ]
         }
       ]
     },
@@ -7088,6 +7096,13 @@
           "text": "sārathi (dhammāhaṁ sārathiṁ brūmi, sammādiṭṭhipurejavaṁ)",
           "refs": [
             "sn1.46:3.3"
+          ]
+        },
+        {
+          "kind": "no formula",
+          "text": "dhaja (dhammo hi isinaṁ dhajo)",
+          "refs": [
+            "an4.48:5.3"
           ]
         },
         {
@@ -16479,6 +16494,16 @@
           "an8.39:7.5"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "mahāsamudde na sukaraṁ udakassa pamāṇaṁ gahetuṁ (asaṅkhyeyyo appameyyo mahāpuññakkhandho)",
+          "refs": [
+            "an4.51:6.1",
+            "an4.51:6.2"
+          ]
+        }
+      ],
       "forms": [
         "puññameva",
         "puññanti",
@@ -22419,6 +22444,14 @@
             "an3.101:2.1",
             "an3.101:2.2",
             "an3.101:2.3"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "candimasūriyānaṁ upakkilesā (abbhā / mahikā / dhūmaraja / rāhu) → samaṇabrāhmaṇānaṁ upakkilesā",
+          "refs": [
+            "an4.50:1.1",
+            "an4.50:5.1"
           ]
         }
       ],
