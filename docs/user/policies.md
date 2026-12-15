@@ -38,6 +38,12 @@ The apps work online and offline. Throughout this policy an iOS app behaves exac
 - [Safari Extension for macOS](https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865) (Mac App Store: "Dict.Dhamma.Gift Extension"). The
   app that installs it only opens Safari's settings; it collects nothing.
 
+**MCP Server and API**
+- The [MCP server](https://dhamma.gift/docs/tech/mcp/) at `https://api.dhamma.gift/mcp`, through which AI assistants
+  (Claude, ChatGPT, Gemini and others) read the texts, and the public API need no account or key and set no cookies.
+  We do not store the questions an assistant sends or the texts it receives. The server logs (see Data Retention)
+  hold the IP address, time, address requested and client name, not the content of MCP requests.
+
 ### Cloud Synchronization (Optional)
 
 This is an **opt-in feature** available on the website and within the PWA and the
