@@ -36,14 +36,23 @@ Menus as of December 2026; the apps rename them from time to time.
 <Tabs groupId="ai-app">
 <TabItem value="claude" label="Claude" attributes={{className: 'dg-app-claude'}} default>
 
+1. Open [**Dhamma.Gift in Claude**](https://claude.ai/directory/connectors/dhamma-gift) and sign in if it asks.
+2. Press **Connect**. No account or key is needed.
+3. Start a **new chat**, click **+** and check that **Dhamma.Gift** is on.
+
+<details>
+<summary>If that page does not open: add it by hand</summary>
+
 1. Open [claude.ai](https://claude.ai) in a browser and sign in.
 2. In the left sidebar: **Customize → Connectors** (older layout: your name → **Settings → Connectors**).
 3. **Add custom connector**. Name: **Dhamma.Gift**, URL: the address above.
 4. No sign-in is needed; leave the rest empty. **Add**.
-5. Start a **new chat**, click **+** and check that **Dhamma.Gift** is on.
 
-Added once on the web, it also works in the Claude apps for phone and desktop. The free plan allows one
-custom connector. In **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
+The free plan allows one custom connector.
+
+</details>
+
+Added once on the web, it also works in the Claude apps for phone and desktop. In **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 
 </TabItem>
 <TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
