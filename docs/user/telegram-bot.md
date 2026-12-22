@@ -8,7 +8,7 @@ sidebar_position: 16
 import SiteLink from '@site/src/components/SiteLink';
 
 import InlineSutta from '@site/static/img/telegram/inline-sutta.png';
-import MessageSutta from '@site/static/img/telegram/message-sutta.png';
+import MessageSutta from '@site/static/img/telegram/message-sutta-en.png';
 import InlineUposatha from '@site/static/img/telegram/inline-uposatha.png';
 import MessageUposatha from '@site/static/img/telegram/message-uposatha.png';
 import InlineMeaning from '@site/static/img/telegram/inline-meaning.webp';
@@ -65,7 +65,7 @@ Dhamma.gift as a Mini App with the query already searched.
 A picked result lands in the chat as a message of the bot: the text, the links
 and, under the message, the buttons.
 
-<img src={MessageSutta} alt="The sent message: sn56.11 with the links Dhamma.gift and Dictionary, and the buttons Lang En/Ru, Dictionary, Read at Dhamma.gift En" style={{maxWidth: '100%', borderRadius: 10}} />
+<img src={MessageSutta} alt="The sent message: sn56.11 with the links Dhamma.gift and Dictionary, and the buttons Lang En/Ru, Dictionary, Compare 6 Pali Editions, Read at Dhamma.gift En" style={{maxWidth: '100%', borderRadius: 10}} />
 
 - `🔎 Dhamma.gift` in the message and the `Read at 🔎 Dhamma.gift En` button
   lead to the same place: a text number (`sn56.11`) opens the text itself in
