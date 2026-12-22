@@ -16,7 +16,7 @@ import ReaderQuickSettingsDict from '@site/static/img/help/reader-quick-settings
 <img src={ReaderLogo} className="dg-page-logo" alt="Dhamma.Gift logo: a conch shell over an open book" style={{width: 124}} />
 
 Open any sutta directly by its id (`dn22`, `mn139`, `sn56.11`, `an4.180`) —
-no search needed. The Pali comes line by line with its translations, Thanissaro
+no [search](/search-guide) needed. The Pali comes line by line with its translations, Thanissaro
 Bhikkhu's English among them, and in six editions of the Canon with the
 differences highlighted in one click ([Compare](/compare)). Try it live below (this is the real reader, not a demo
 clone — click around, switch modes, change the font):
@@ -129,7 +129,7 @@ line link, no menu.
 
 ## Pali script
 
-**Alt+L** cycles through four common scripts: Latin (ISO) → Brahmi → Devanagari →
+**Alt+L** cycles through four common scripts: Latin (IAST) → Brahmi → Devanagari →
 Thai. The full list — around 160 scripts (Burmese, Khmer, Sinhala, and
 anything else [Aksharamukha](https://www.aksharamukha.com/) can convert
 to) — is in the dropdown on the [Settings](/settings) page.
@@ -137,8 +137,9 @@ to) — is in the dropdown on the [Settings](/settings) page.
 ## Text size
 
 The burger menu (☰) has **−** and **+** buttons for the text size, from
-70 % to 250 %. **Alt+−** and **Alt+=** do the same, **Alt+0** goes back
-to 100 %. The line you are reading stays where it was on the screen.
+70 % to 250 %. **Alt+−** and **Alt+=** do the same (down to 20 %, as in
+[Settings](/settings)), **Alt+0** goes back to 100 %. The line you are
+reading stays where it was on the screen.
 
 The starting size follows the device: 100 % on a computer, 110 % on a phone,
 120 % on a tablet. In the [Dhamma.Gift app](/dhamma-gift-app) a two-finger
@@ -228,7 +229,7 @@ The other icons of this row are described [above](#the-icons-above-the-text).
   [Translation Editor](/translator)), DharmaMitra, 4NT, Sutta Name Search
   and the Pali English Dictionary. To share the text, copy the link from
   the address bar or use Share in the apps.
-- Under every text: links to **Principles · Rationale · Glossary ·
+- Under every text: links to **[Principles](/principles) · [Rationale](/rationale) · [Glossary](/glossary) ·
   6 Pali editions** (the last one opens [Compare](/compare)).
 - **MP3:** — under some texts, MP3 files of the whole text: the Pali and
   the translation (the translator is named in the link's tooltip).

@@ -33,7 +33,7 @@ Type `@dgift_bot` in the message box of any chat and then a Pali word
 `satipaṭṭhāna`). Telegram answers with:
 
 - `✏️ Send: <text>` — the main result: that text with links to the site and the
-  dictionary;
+  [dictionary](/dictionary);
 - dictionary words that match what you typed — pick one, and the message uses the
   proper spelling with diacritics.
 
@@ -69,19 +69,19 @@ and, under the message, the buttons.
 
 - `🔎 Dhamma.gift` in the message and the `Read at 🔎 Dhamma.gift En` button
   lead to the same place: a text number (`sn56.11`) opens the text itself in
-  the reader, a word opens the site's search;
+  the [reader](/read), a word opens the site's [search](/search-guide);
 - `📜 Compare 6 Pali Editions` — only for a text number: the text in all six
-  Pali editions side by side with the translations (the site's Compare view);
+  Pali editions side by side with the translations (the site's [Compare](/compare) view);
 - `📘 Dictionary` — the word in the dictionaries (`dict.dhamma.gift`); its short
   meaning from the mini dictionary is already in the message, above the links.
 
 An extra word does not break the link: `mn10 metta` still opens `mn10`.
 
 The same search and reader are the Mini Apps behind `/extra`:
-[search](http://t.me/dhammagift_bot/find),
-[reading](http://t.me/dhammagift_bot/read),
-[dictionary](http://t.me/dhammagift_bot/dict) and
-[Memo](http://t.me/dhammagift_bot/memo).
+[search](https://t.me/dhammagift_bot/find),
+[reading](https://t.me/dhammagift_bot/read),
+[dictionary](https://t.me/dhammagift_bot/dict) and
+[Memo](https://t.me/dhammagift_bot/memo).
 
 ## Uposatha days
 
@@ -124,7 +124,7 @@ is searched as a word. On top of that, the bot has commands and settings.
 | --- | --- |
 | `/start` | the welcome message, with a button that switches the interface language |
 | `/language` | choose the interface language (English / Русский) |
-| `/extra` | links to the Mini Apps: search, reading, dictionary, and the 🛞 Memo button (in the bot's own chat) |
+| `/extra` | links to the Mini Apps: search, reading, dictionary, and the 🛞 [Memo](/memo) button (in the bot's own chat) |
 | `/docs` | the link to this documentation |
 | `/uposatha` | Uposatha days for the next 30 days |
 

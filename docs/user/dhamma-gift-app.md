@@ -18,16 +18,16 @@ import MsStore from '@site/static/img/buttons/msstore-cta.png';
 </div>
 
 The Dhamma.Gift app for iPhone, iPad and Android: search and read the Pāli
-Canon — Suttas and Vinaya in Pāli with Russian and English translations —
-with or without an internet connection. Free, no ads, no tracking, no
+Canon — Suttas and Vinaya in Pāli with translations in 25 languages, English
+and Russian among them — with or without an internet connection. Free, no ads, no tracking, no
 account needed.
 
 ## Offline library
 
 Download the library once and everything works in airplane mode: search,
-the table of contents, the texts with their translations, and the
-dictionary. You choose what goes on the device: Settings → Offline library
-→ **Choose…**. The Mahāsaṅgīti is required (it holds the contents and
+the [table of contents](/toc), the texts with their translations, and the
+dictionary. You choose what goes on the device: [Settings](/settings) →
+[Offline library](../tech/offline-db.md) → **Choose…**. The Mahāsaṅgīti is required (it holds the contents and
 search); the other Pali editions and the translation languages are up to
 you, and the texts you leave out open online. Voices can be downloaded too,
 so reading aloud also works offline ([Voice](/tts)). The download keeps
@@ -41,11 +41,11 @@ changes the choice or deletes the library (**Remove all**) any time.
 Full-text search over the whole canon, right on the device: infix matches
 (`kacchapa` finds `mahākacchapānaṁ`), diacritics optional, filters by
 collection and translator, and a match context that opens straight in the
-reader ([Search](/search-guide)). In the reader: a text beside its
+reader ([Search](/search-guide)). In the [reader](/read): a text beside its
 translation, reading modes, Pāli in other scripts. Tap a Pāli word — the
 [dictionary](/dictionary) opens, offline too. Tap a paragraph — it is read
 aloud ([Voice](/tts)). The app opens where you left off: the last search, a
-text, the contents or Memo (Settings → On start, open).
+text, the contents or [Memo](/memo) (Settings → On start, open).
 
 ## Built into the phone
 
@@ -89,7 +89,7 @@ of the app.
 
 ## Your data
 
-Favorites, history, notes and settings stay on the device. Signing in is
+Favorites, history, subscriptions and settings stay on the device. Signing in is
 optional and only syncs them between your devices ([Login](/login)).
 
 ## Other ways to install

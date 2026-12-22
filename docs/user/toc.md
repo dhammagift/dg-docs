@@ -62,6 +62,6 @@ list:
 
 <img src={TocKhuddakaTooltip} alt="Tooltip listing which Khuddaka Nikāya books show by default" style={{maxWidth: 'min(420px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
 
-The remaining books (Jātaka and others) turn on from the **Quick
-Settings** panel → "Where to search" — see [Search](/search-guide) — the
+The remaining books (Jātaka and others) turn on from the **[Quick
+Settings](/settings)** panel → "Where to search" — see [Search](/search-guide) — the
 same toggle also controls what's visible here, in the TOC.

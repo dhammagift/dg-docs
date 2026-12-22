@@ -13,9 +13,9 @@ Fast access to favorites, history, key suttas, and memorization — from
 **anywhere** on the site, without leaving the page you're on.
 
 :::tip[How to open it]
-The compass icon (in the reader's toolbar, in the row of icons under a text,
+The compass icon (in the [reader](/read)'s toolbar, in the row of icons under a text,
 at the top of the home page on a wide screen), the **Favorites, history,
-subscriptions** tile on the home screen, or the **Alt+P**
+subscriptions** tile on the [home screen](/multitool), or the **Alt+P**
 (or **Alt+Y** — both work regardless of your keyboard layout) shortcut.
 :::
 
@@ -31,7 +31,7 @@ Each tab can be opened directly from here, with one click:
 
 <AppFrame src="/?action=true" title="Quick Window" height={550} />
 
-At the top, above the tabs, is a search box — you can search without
+At the top, above the tabs, is a [search](/search-guide) box — you can search without
 closing this window or leaving the page you're on. Right-click (or
 long-press on a phone) on the search button opens the results in a new
 tab instead of replacing the current page.
@@ -55,8 +55,8 @@ tab instead of replacing the current page.
   example MN), to a search (also with the bell on the search results page), or to random texts from the parts of the
   canon you choose, and get one text a day: in order, by match count (for
   a search) or at random. The reminder comes once a day when the browser
-  or the app opens, or on a schedule (schedules work in the app: times of
-  day, every day, weekdays, the Uposatha days or days you pick). For
+  or the app opens, or on a schedule (schedules work in the [app](/dhamma-gift-app): times of
+  day, every day, weekdays, the [Uposatha days](/uposatha) or days you pick). For
   each subscription you can open the next text, pause it or edit it. If
   you are signed in, subscriptions and read marks sync to the Cloud.
 - **4AS** — a curated set of key suttas for studying the Four

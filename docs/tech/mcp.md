@@ -116,28 +116,25 @@ What it can do there, tool by tool: [below](#tools). An assistant can still misr
 - **Translations aligned with the Pali**, segment by segment, in many languages; Dhamma.Gift's own Russian
   translation from the Pali, Ṭhānissaro Bhikkhu's English and others.
 - **A dictionary by the Suttas**: where the Suttas and the Vinaya themselves define a term (the Pali line
-  and its place), its other uses, the similes built on it; the Digital Pali Dictionary; 20+ Sanskrit
+  and its place), its other uses, the similes built on it; the Digital Pali Dictionary; 30+ Sanskrit
   dictionaries (Monier-Williams, Edgerton's Buddhist Hybrid Sanskrit and others).
-- **Search** by words, phrases and regular expressions over the Suttas and the Vinaya, the suttas that
+- **[Search](/search-guide)** by words, phrases and regular expressions over the Suttas and the Vinaya, the suttas that
   define a term first; `kata.*dukkha`, `vucc.*dukkha` find the canon's own definitions.
-- **Uposatha days** by the Suttas (by the real moon) for any place, as in the Uposatha calendar.
+- **Uposatha days** by the Suttas (by the real moon) for any place, as in the [Uposatha calendar](/uposatha).
 - **A link to the line** for every quote, and a link to the Compare view with all the editions.
 
-With the server comes a short instruction for the assistant, and the full working rules come from the `get_instructions`
-tool: a teaching is checked against the Suttas and the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
+With the server comes a short instruction for the assistant: a teaching is checked against the Suttas and the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
 
 ## Tools
 
 | Tool | What it does |
 |---|---|
-| `get_instructions` | The project's working rules for answering by the Suttas, each tied to a section of [Principles by the Suttas](/sutta), and the rules for these tools; with `section`, that section in full (`lang`: en, ru). The server asks the assistant to call it first. |
 | `search` | Keyword, substring or regular-expression search over the Suttas and the Vinaya (the Abhidhamma on request, `scope`). Returns a list of the matching suttas (id, title, number of matches, number of similes, reader link): suttas that define the term first, then those named after it, then by how often it occurs. `include_segments` adds the matched Pali lines, `include_translations` with `langs` adds translations. |
 | `get_text` | A sutta by id (`mn1`, `dn22`, `sn56.11`): the Pali, and translations when `langs` is given; `editions` adds the whole text in the other editions, line by line; `around` (a line id, e.g. `mn141:16.2`) with `window` (lines before and after, default 3) returns only the passage around it. |
 | `compare_editions` | The canon's editions compared line by line: the Mahāsaṅgīti beside Siam Rath (Thailand), Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar), the printed Mahāsaṅgīti of 2005 and the PTS editions, for the whole canon (the gaps of each edition: [Compare](/compare)). A sutta, a line or a range: first a summary per edition (name, license, lines present, missing, differing), then the lines that differ, word by word. Case, punctuation and ṁ/ṃ do not count. |
 | `compare_translations` | One segment (e.g. `mn129:21.3`) in the Pali, every edition and every available translation side by side. |
 | `list_structure` | What exists: collections, books with sutta counts, translation languages and translators; with a prefix (`mn`, `sn56`) the list of suttas under it. |
-| `dictionary` | A word in the [Dictionary](/dictionary): `dg` — where the Suttas and the Vinaya define the term (the definition line and its segment ids), broader and Vinaya uses, similes and metaphors on it, and what a word stands for when it is the image of a simile (vammika → the body, MN 23); `dpd` — the Digital Pali Dictionary's meanings for the form; `sanskrit` — 20+ dictionaries of the Cologne Digital Sanskrit Lexicon (give the Sanskrit form in IAST: duḥkha, tṛṣṇā). With `dg`, also the known objections on the term; where the glossary has no entry, candidate definitions from the canon found by pattern. |
-| `objections` | The project's base of common objections about the Dhamma: the claim, the answer by the Suttas (with segments) and, kept apart, an everyday or linguistic explanation that is not from the Suttas; by the claim's words (`query`, Pali, English or Russian) or `topic`; `status` says whether the entry has been reviewed. |
+| `dictionary` | A word in the [Dictionary](/dictionary): `dg` — where the Suttas and the Vinaya define the term (the definition line and its segment ids), broader and Vinaya uses, similes and metaphors on it, and what a word stands for when it is the image of a simile (vammika → the body, MN 23); `dpd` — the Digital Pali Dictionary's meanings for the form; `sanskrit` — 30+ dictionaries of the Cologne Digital Sanskrit Lexicon (give the Sanskrit form in IAST: duḥkha, tṛṣṇā). With `dg`, where the [glossary](/glossary) has no entry, also candidate definitions from the canon found by pattern. |
 | `uposatha` | The Uposatha days by the Suttas (the 8th and the 14th/15th of each half-month, by the real moon) for the next N days at a place (`lat`, `lon`, time zone; default Bodh Gaya): the begin at the eve's sunset, dawn, noon and the end, with a link to the calendar. |
 
 `get_text`, `compare_editions` and `compare_translations` also return `compare_link`: the text in the reader's

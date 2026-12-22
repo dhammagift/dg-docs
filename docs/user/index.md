@@ -161,9 +161,9 @@ build audio meditations:
 
 ## Offline library
 
-Download the text library once, in Settings (**Offline library** →
-**Choose…**); the app offers it at first launch. Then search and reading work without internet: on the site,
-in the PWA and in the apps. It does not work in a private browser window.
+Download the text library once, in [Settings](/settings) (**Offline library** →
+**Choose…**); the [app](/dhamma-gift-app) offers it at first launch. Then search and reading work without internet: on the site,
+in the [PWA](/pwa) and in the apps. It does not work in a private browser window.
 On the site and in the PWA, a text you have opened once also opens again
 offline, without the library.
 See [Offline library](../tech/offline-db.md).
@@ -217,10 +217,10 @@ counted: [Uposatha Days by the Suttas](/uposatha).
 
 Type into any chat or group [@Dhammagift_bot](https://t.me/dhammagift_bot)
 (or its short name [@Dgift_bot](https://t.me/dgift_bot)), start typing a
-Pali word or a text number, and the bot shows matches with links to
+Pali word or a text number, and the [bot](/telegram-bot) shows matches with links to
 Read/Search and the Dictionary. There are also dedicated Mini Apps:
-[search](http://t.me/dhammagift_bot/find), [reading](http://t.me/dhammagift_bot/read)
-and the [dictionary](http://t.me/dhammagift_bot/dict).
+[search](https://t.me/dhammagift_bot/find), [reading](https://t.me/dhammagift_bot/read)
+and the [dictionary](https://t.me/dhammagift_bot/dict).
 
 ## Browser extensions
 
@@ -231,9 +231,11 @@ Sutta search and the Pali dictionary by the Suttas and the Vinaya on any website
   <a href="https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/"><img src="/assets/img/buttons/firefox-cta.png" alt="Firefox Add-ons" style={{maxWidth: '180px'}} /></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj"><img src="/assets/img/buttons/edge-cta.png" alt="Microsoft Edge Store" style={{maxWidth: '180px'}} /></a>
   <a href="https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd"><img src="/assets/img/buttons/opera-cta.png" alt="Opera: install from the Chrome Web Store" style={{maxWidth: '180px'}} /></a>
+  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/safari-cta.png" alt="Safari on Mac: Mac App Store" style={{maxWidth: '180px'}} /></a>
 </div>
 
-In Opera, install the extension from the Chrome Web Store.
+In Opera, install the extension from the Chrome Web Store. More:
+[Browser extension](/browser-extension).
 
 Tampermonkey script: [installation instructions](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md).
 The popup-dictionary plugin can be embedded on any site — [details here](https://github.com/dhammagift/dictPlugin?tab=readme-ov-file#dictplugin).

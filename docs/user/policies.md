@@ -18,20 +18,20 @@ Pali texts does not require users to reveal their personal identity.
 ### Products Covered
 
 **Telegram Services**
-- Telegram Bots: [@Dhammagift_bot](https://t.me/dhammagift_bot) (main bot
+- [Telegram Bots](/telegram-bot): [@Dhammagift_bot](https://t.me/dhammagift_bot) (main bot
   for sutta search and Pali dictionary lookups), [@Dgift_bot](https://t.me/dgift_bot)
   (shortname alias).
-- Telegram Mini Apps: [Search](http://t.me/dhammagift_bot/find),
-  [Reader](http://t.me/dhammagift_bot/read), [Dictionary](http://t.me/dhammagift_bot/dict), [Memo](http://t.me/dhammagift_bot/memo).
+- Telegram Mini Apps: [Search](https://t.me/dhammagift_bot/find),
+  [Reader](https://t.me/dhammagift_bot/read), [Dictionary](https://t.me/dhammagift_bot/dict), [Memo](https://t.me/dhammagift_bot/memo).
 
-**Apps** (each one: PWA, Android, iOS and Windows)
-- **Dhamma.Gift** — <SiteLink to="/">PWA</SiteLink> · <SiteLink to="/apps?app=dg">Android</SiteLink> · [iOS](https://apps.apple.com/app/dhamma-gift/id6813706217) · [Windows](https://apps.microsoft.com/detail/9NK892G5P5GT)
-- **Dict.Dhamma.Gift** — [PWA](https://dict.dhamma.gift) · <SiteLink to="/apps?app=dict">Android</SiteLink> · [iOS](https://apps.apple.com/app/dict-dhamma-gift/id6816639947) · [Windows](https://apps.microsoft.com/detail/9P3B7HLRXXGC)
-- **Uposatha** (Uposatha calendar; "Uposatha by the Suttas" on the App Store and Microsoft Store) — <SiteLink to="/uposatha-calendar">PWA</SiteLink> · <SiteLink to="/apps?app=uposatha">Android</SiteLink> · [iOS](https://apps.apple.com/app/uposatha-by-the-suttas/id6816601259) · [Windows](https://apps.microsoft.com/detail/9NMD1L6H52ZN)
+**Apps** (each one: [PWA](/pwa), Android, iOS and Windows)
+- **[Dhamma.Gift](/dhamma-gift-app)** — <SiteLink to="/">PWA</SiteLink> · <SiteLink to="/apps?app=dg">Android</SiteLink> · [iOS](https://apps.apple.com/app/dhamma-gift/id6813706217) · [Windows](https://apps.microsoft.com/detail/9NK892G5P5GT)
+- **[Dict.Dhamma.Gift](/dictionary)** — [PWA](https://dict.dhamma.gift) · <SiteLink to="/apps?app=dict">Android</SiteLink> · [iOS](https://apps.apple.com/app/dict-dhamma-gift/id6816639947) · [Windows](https://apps.microsoft.com/detail/9P3B7HLRXXGC)
+- **[Uposatha](/uposatha)** (Uposatha calendar; "Uposatha by the Suttas" on the App Store and Microsoft Store) — <SiteLink to="/uposatha-calendar">PWA</SiteLink> · <SiteLink to="/apps?app=uposatha">Android</SiteLink> · [iOS](https://apps.apple.com/app/uposatha-by-the-suttas/id6816601259) · [Windows](https://apps.microsoft.com/detail/9NMD1L6H52ZN)
 
 The apps work online and offline. Throughout this policy an iOS app behaves exactly as the Android one does.
 
-**Browser Extensions**
+**[Browser Extensions](/browser-extension)**
 - [Chrome Extension](https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd)
 - [Firefox Add-on](https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/)
 - [Microsoft Edge Add-on](https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj)
@@ -47,7 +47,7 @@ The apps work online and offline. Throughout this policy an iOS app behaves exac
 ### Cloud Synchronization (Optional)
 
 This is an **opt-in feature** available on the website and within the PWA and the
-Android and iOS applications, used solely to synchronize your history,
+Android and iOS applications, used solely to [synchronize](/login) your history,
 favorites, reading progress, subscriptions, and settings across multiple devices.
 
 - **Infrastructure** — data is stored in **Google Firebase** (a third-party
@@ -65,7 +65,7 @@ favorites, reading progress, subscriptions, and settings across multiple devices
     Email", this is a private relay address created by Apple) and use them
     solely for session identification.
 - **Data storage** — only your bookmarks (favorites, including quotes saved for memorization in Meditate & Memorize), search history,
-  reading progress in texts, Daily Reading subscriptions with their read marks, and your settings (including the text on the Memo page) are saved. This data is accessible only to you
+  reading progress in texts, Daily Reading subscriptions with their read marks, and your settings (including the text on the [Memo](/memo) page) are saved. This data is accessible only to you
   upon successful authentication.
 - **Data deletion** — you may permanently delete all your cloud data at
   any time using the "Delete account & cloud data" button in the Sync menu.
@@ -75,7 +75,7 @@ favorites, reading progress, subscriptions, and settings across multiple devices
 Our products process only the minimal technical data required for core
 functionality:
 
-- **Search** — only search queries, text references, or selected
+- **[Search](/search-guide)** — only search queries, text references, or selected
   dictionary terms are transmitted. Like every request, they appear in the
   web server's access logs with your IP address for 14 days.
 - **Synchronization** — when enabled, we keep a list of your signed-in
@@ -133,7 +133,7 @@ Our own services:
 
 - <SiteLink to="/">dhamma.gift</SiteLink> / [dict.dhamma.gift](https://dict.dhamma.gift/)
   — for search and reader functionality.
-- **api.dhamma.gift** (and its reserve api2.dhamma.gift) — the DG voices:
+- **api.dhamma.gift** (and its reserve api2.dhamma.gift) — the [DG voices](/tts):
   it receives the text being read aloud, and for the AI search the query
   text. It also serves the MCP server and the API.
 - **files.dhamma.gift** — MP3 files of the texts.
@@ -166,7 +166,7 @@ External services:
   your browser open DharmaMitra with the selected word or text, so they also
   see your IP address. Their service, under their own privacy policy.
 - **Google Fonts** (fonts.googleapis.com, fonts.gstatic.com) — fonts on
-  some pages, such as Settings and Hatthipada. Your browser loads them, so Google sees
+  some pages, such as [Settings](/settings) and Hatthipada. Your browser loads them, so Google sees
   your IP address.
 - **cdnjs.cloudflare.com** — a charting script loaded on the Hatthipada
   page.
@@ -197,7 +197,7 @@ marketing or advertising purposes.
   Search queries appear only in the server logs (see below).
 - **With synchronization** — history, favorites, reading progress, subscriptions, and settings are stored
   in the Google Cloud database until deleted by the user.
-- **Offline library** — the texts you choose (the required Mahāsaṅgīti is about
+- **[Offline library](../tech/offline-db.md)** — the texts you choose (the required Mahāsaṅgīti is about
   110 MB to download and 290 MB on the device; everything, about 350 MB and
   1 GB) are downloaded from dhamma.gift and kept on
   your device only. On the website and in the PWA the download starts only

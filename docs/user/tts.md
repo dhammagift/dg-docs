@@ -27,7 +27,7 @@ Try it: the line below is already selected — press ▶ at the bottom of the fr
 4. Open a link to a line (for example `/an5.209:1.1`): the line is highlighted and ▶ is already there.
 5. Press **Alt+R** (**Option+R** on Mac).
 
-On the search results page **Alt+R** reads the quotes found, in the same
+On the [search results](/search-guide) page **Alt+R** reads the quotes found, in the same
 player: each sutta's name first, then its quotes, and the row being read is
 highlighted.
 
@@ -92,7 +92,7 @@ can also be downloaded to your device and then reads without internet.
 
 In **Voice settings → DG Voice**, each voice in the list has a ⬇ icon
 with its download size. Once downloaded, the voice reads on your device
-with no network, on the reader and on the Memo page. The 🗑 icon deletes it.
+with no network, on the [reader](/read) and on the Memo page. The 🗑 icon deletes it.
 The English and Russian voices download a shared pronunciation module with
 the first of them. While a DG voice is reading online, the player itself
 offers **Listen offline · Download** with the voice's size; × hides the offer.
@@ -102,7 +102,7 @@ The **Cūḷa DG** and **Yojanāni DG** voices are made from recordings of real 
 in these voices and their models are reserved.
 
 **Permitted only:** downloading these voices and listening to texts with them on the Dhamma.Gift website
-and in the Dhamma.Gift apps.
+and in the [Dhamma.Gift apps](/dhamma-gift-app).
 
 **Prohibited without prior written permission from Dhamma.Gift:**
 - any use of these voices or their models outside the Dhamma.Gift website and apps, personal and
@@ -218,5 +218,5 @@ Pāḷi for 347 rules and Russian for 34.
 ## MP3 for the Memo page
 
 On the Memo page the ⬇ button saves the text as one MP3 in the voice you
-chose: with the DG voice the pauses between lines can be of any length
+chose: with the DG voice the pauses between lines can be up to 1 hour
 (Google's are limited to 10 seconds).

@@ -6,14 +6,14 @@ description: "Our free TTS for Pali, English and Russian: the same neural voices
 
 # Voice API (TTS)
 
-The Dhamma.Gift voice is a text-to-speech service: the same one that reads in the site's player and
-the dictionary. It can be called from a browser or a server, no key, no login.
+The Dhamma.Gift voice is a text-to-speech service: the same one that reads in the site's [player](/tts) and
+the [dictionary](/dictionary). It can be called from a browser or a server, no key, no login.
 
 :::warning[Terms of use]
 - `pratham`, `priyamvada`, `alan`, `kathleen`, `irina`, `puriso` may be used freely, within the limits below
   and each voice's own licence.
 - `dg`, `dgru`, `dgen` (Cūḷa DG, Yojanāni DG) are made from recordings of real people's voices. All rights
-  reserved. They may be used only on the Dhamma.Gift website and in the Dhamma.Gift apps. Any other use
+  reserved. They may be used only on the Dhamma.Gift website and in the [Dhamma.Gift apps](/dhamma-gift-app). Any other use
   through this API — personal and non-commercial included — requires prior written permission from
   Dhamma.Gift.
 :::
@@ -28,7 +28,7 @@ the dictionary. It can be called from a browser or a server, no key, no login.
 |---|---|
 | `text` | the text, up to 2000 characters. Pāḷi in IAST (`Evaṁ me sutaṁ`), a translation in English or Russian |
 | `voice` | the voice (below); `pratham` by default |
-| `rate` | speed, 0.25–3; `1` is the voice's own pace (the site reads Pāḷi at 0.875) |
+| `rate` | speed, 0.25–3; `1` is the voice's own pace (the site reads Pāḷi at 0.875, shown in its player as 0.7×) |
 
 The answer is `{"audioContent": "<base64 MP3>"}` — the same shape as Google's Text-to-Speech, so a
 player written for Google plays it as is. MP3, mono, 22 kHz, ~40 kbit/s; repeated requests come from a
@@ -66,8 +66,8 @@ How Pāḷi is read: every letter is sounded, punctuation becomes pauses, `…pe
 
 ## A whole text as one MP3
 
-`POST /api/tts/memo` — the lines read one after another with pauses of any length between them (Google
-stops at 10 seconds); this is what the Memo page saves.
+`POST /api/tts/memo` — the lines read one after another with pauses of up to 1 hour between them (Google
+stops at 10 seconds); this is what the [Memo](/memo) page saves.
 
 | Field | Meaning |
 |---|---|

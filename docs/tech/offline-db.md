@@ -1,14 +1,14 @@
 ---
 title: "Offline Library"
-description: "The whole Canon on your device: one file with every text and a search index, so the site and the apps search and read with no internet."
+description: "The Canon on your device: packs with the texts and a search index, so the site and the apps search and read with no internet."
 
 ---
 
 # The offline database (offline library)
 
 The site works without a network on top of the offline library: gzipped SQLite databases with the texts
-and a trigram FTS index, published as packs (the Mahāsaṅgīti, the other editions, translations) that the
-reader chooses. The website (as a PWA) and the current Android and iOS apps download the packs; the older
+and a trigram FTS index, published as packs (the Mahāsaṅgīti, the [other editions](/compare), translations) that the
+reader chooses. The website (as a [PWA](/pwa)) and the current Android and iOS [apps](/dhamma-gift-app) download the packs; the older
 one-piece `dg.db.gz` stays for older app versions.
 
 ## Where everything lives
@@ -16,14 +16,14 @@ one-piece `dg.db.gz` stays for older app versions.
 | What | Path | Served as |
 |---|---|---|
 | Corpus sources: the Pali texts of six editions (Thai, BJT, Myanmar, the printed Mahāsaṅgīti MS05, its digital MS, PTS) and the translations | `siteroot/data/suttacentral.net`, `siteroot/data/dhammagift` (symlinks) | — |
-| Server database (built) | `dg.db` | used by `dg-fastify.js`: search, reader, API, MCP |
+| Server database (built) | `dg.db` | used by `dg-fastify.js`: [search](/search-guide), [reader](/read), API, [MCP](./mcp.md) |
 | **Offline library: packs** | `siteroot/mobile-data/packs/<id>.<hash>.db.gz` | `/mobile-data/packs/*` |
 | Their manifest | `siteroot/mobile-data/packs-manifest.json` | `/mobile-data/packs-manifest.json` |
 | One-piece library (older apps, frozen) | `siteroot/mobile-data/dg.db.gz` | `/mobile-data/dg.db.gz` |
 | Its manifest | `siteroot/mobile-data/db-manifest.json` | `/mobile-data/db-manifest.json` |
 | Web offline layer | `public/offline/*` (`app.js`, `db-worker.js`, `core-bundle.js`, `offline-status.js`, `offline-library-settings.js`, `platform.js`) | `/offline/*` |
 | Shell cache (service worker) | `public/service-worker.js` | `/sw.js` |
-| Dictionary (DPD, ~27 MB) | `public/overrides/js/standalone-dpd/*` | `/assets/js/standalone-dpd/*` |
+| [Dictionary](/dictionary) (DPD, ~27 MB) | `public/overrides/js/standalone-dpd/*` | `/assets/js/standalone-dpd/*` |
 
 The artifacts are never committed (hundreds of MB, rebuildable). `siteroot/mobile-data/` is a real
 directory on every host: test and production each have their own.
@@ -41,9 +41,9 @@ content over `texts`), `vocab`, `meta`.
 ## Packs
 
 The library is cut into packs, each a ready SQLite file with its own FTS index: `root-ms` (the
-Mahāsaṅgīti with the contents and search, required), the other editions `ed-th`, `ed-bjt`, `ed-my`,
+Mahāsaṅgīti with the [contents](/toc) and search, required), the other editions `ed-th`, `ed-bjt`, `ed-my`,
 `ed-mso`, `ed-pts`, and the translations `tr-en`, `tr-ru`, `tr-de`, `tr-th` and `tr-small` (the other
-languages). The reader picks them in Settings → Offline library → **Choose…**. On the device a pack is
+languages). The reader picks them in [Settings](/settings) → Offline library → **Choose…**. On the device a pack is
 stored as its own file and opened beside the main one with `ATTACH`; removing a pack deletes its file.
 `root-ms` is about 111 MB to download and 290 MB on the device; all packs, about 354 MB and 1 GB.
 `packs-manifest.json` lists every pack with its size, `sha256` and `build_id`.
@@ -91,6 +91,9 @@ deliberate step.
 
 ## How a client uses it
 
+The steps are described for the one-piece file. With packs they are the same for each chosen pack: the
+manifest is `packs-manifest.json`, and a pack is stored as `/dg-mobile.pack.<id>.<build>.db`.
+
 1. `distBase = window.DG_DIST_BASE || '/mobile-data'` (`public/offline/platform.js`).
 2. Fetch `db-manifest.json`. The room needed (the database plus its archive) is checked before any
    download starts. A private (incognito) window is refused with a plain message: the storage probe
@@ -120,14 +123,14 @@ without it can be served by the owner over a `BroadcastChannel`.
 
 ### In the apps
 
-The apps fetch the same `dg.db.gz` with their own native downloaders, so a download survives the app
+The apps fetch the same packs (older versions: `dg.db.gz`) with their own native downloaders, so a download survives the app
 going to the background or the screen locking:
 
 - **Android**: `DgDownloadService`, a foreground service with progress in a notification. The worker
   then imports the file from the app's storage, the same way as above.
-- **iOS**: `DgDownloadPlugin.swift` (a background `URLSession`). The library is kept as a plain
-  `dg.db` in the App Group container and read with native SQLite (`DgSharedLibrary.swift`), because
-  the Share Extension, a separate process, searches the same file. The worker sends its queries
+- **iOS**: `DgDownloadPlugin.swift` (a background `URLSession`). The library is kept as plain
+  SQLite files in the App Group container and read with native SQLite (`DgSharedLibrary.swift`), because
+  the Share Extension, a separate process, searches the same files. The worker sends its queries
   there instead of to OPFS.
 
 ## Verifying

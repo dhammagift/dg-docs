@@ -62,11 +62,11 @@ anywhere.
   `localStorage.theme` — the same key this Help site itself uses for its
   own light/dark toggle, so switching it here or on this page keeps both
   in sync live, same-origin.)
-- **On start, open** — in the app and the installed site: **Last place**
-  (search, contents, a text or Memo, wherever you left off) or **Home**.
+- **On start, open** — in the [app](/dhamma-gift-app) and the [installed site](/pwa): **Last place**
+  (search, [contents](/toc), a text or [Memo](/memo), wherever you left off) or **Home**.
 - **Cloud** — sync bookmarks, history, subscriptions and settings across
   devices, see [Login](/login).
-- **Button descriptions** — a short line under each home-screen button's
+- **Button descriptions** — a short line under each [home-screen](/multitool) button's
   name; turned off, the description stays as a hover tooltip only.
 
 ## Reading
@@ -124,7 +124,7 @@ anywhere.
 **PTS**: the reader shows the Pali in the editions you pick; a line an
 edition lacks comes from the Mahāsaṅgīti (MS). Several editions are shown
 line by line or one column each. Works for the Suttas and the Vinaya, and
-offline once downloaded in the Offline library. Search always uses the
+offline once downloaded in the [Offline library](../tech/offline-db.md). Search always uses the
 Mahāsaṅgīti with the variant readings of all editions. See
 [Pali editions](/read#pali-editions) and [Compare](/compare).
 
