@@ -108,7 +108,7 @@ reader, without slicing or repeats.
 ## Links
 
 - Tips & Tricks for memorization: [English](https://docs.google.com/document/d/1JWHEFqcaNhYwYneWBnTp9rkgWecDB4IIHX1l3AxSiWM/edit?tab=t.0#heading=h.j8yrupzfcw9i) · [Russian](https://docs.google.com/document/d/12A4jNFrSQywZubM7bL2pgQK0fOtr6LEBJMjGb7nTNlw/edit?tab=t.0#heading=h.j8yrupzfcw9i)
-- [Open any sutta this way](https://dhamma.gift/memorize/)
+- Any sutta this way: add `?mode=memorize` to its address, e.g. [sn56.11](https://dhamma.gift/sn56.11?mode=memorize)
 - Pātimokkha: [Bhikkhu](https://dhamma.gift/pli-tv-bu-pm) · [Bhikkhunī](https://dhamma.gift/pli-tv-bi-pm)
 - Pātimokkha on other sites: [Dhamma.ru](https://dhamma.gift/ru/assets/materials/prat.html)
 - Selfcheck: [Bhikkhu](https://dhamma.gift/assets/rr.html) · [Bhikkhunī](https://dhamma.gift/assets/rrbi.html)

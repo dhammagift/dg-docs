@@ -20,13 +20,13 @@ dictionary entry right there, without leaving the page.
   <a href="https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/"><img src="/assets/img/buttons/firefox-cta.png" alt="Firefox Add-ons" style={{maxWidth: '170px'}} /></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj"><img src="/assets/img/buttons/edge-cta.png" alt="Microsoft Edge Add-ons" style={{maxWidth: '170px'}} /></a>
   <a href="https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd"><img src="/assets/img/buttons/opera-cta.png" alt="Opera: install from the Chrome Web Store" style={{maxWidth: '170px'}} /></a>
-  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/appstore-cta.png" alt="Safari for macOS: Mac App Store" style={{maxWidth: '170px'}} /></a>
+  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/safari-cta.png" alt="Safari on Mac: Mac App Store" style={{maxWidth: '170px'}} /></a>
 </div>
 
 Opera has no listing of its own: install the extension from the Chrome
 Web Store (the Opera button above leads there).
 
-Safari on macOS: **Dict.Dhamma.Gift Extension** in the Mac App Store (the App Store button above); there the entry
+Safari on macOS: **Dict.Dhamma.Gift Extension** in the Mac App Store (the Safari button above); there the entry
 opens in a popup or a new window.
 
 Tampermonkey script, for other browsers: [installation instructions](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md).

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-14",
   "source": {
     "sheetId": "1s7n7ogJhdtSIweVO9aad63_k7lWrZgyPRUFg34AobMg",
     "gid": "0",
@@ -13,6 +13,15 @@
       "pali": "abhijjhā",
       "ru": "алчность",
       "en": "covetousness",
+      "metaphors": [
+        {
+          "kind": "no formula",
+          "text": "kaṭuviya (abhijjhā kho, bhikkhu, kaṭuviyaṁ)",
+          "refs": [
+            "an3.128:5.1"
+          ]
+        }
+      ],
       "forms": [
         "abhijjha",
         "abhijjhaṁ",
@@ -1190,6 +1199,14 @@
             "an7.55:7.4",
             "an7.55:8.6"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "purisaparasso javasampanno (pañcannaṁ orambhāgiyānaṁ saṁyojanānaṁ parikkhayā opapātiko hoti)",
+          "refs": [
+            "an3.141:4.2",
+            "an3.141:4.3"
+          ]
         }
       ],
       "forms": [
@@ -1448,6 +1465,16 @@
           "pli-tv-bu-vb-pj1:5.7.17"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "yodhājīvo dūre pātī (sabbaṁ rūpaṁ: ‘netaṁ mama, nesohamasmi, na meso attā’ti)",
+          "refs": [
+            "an3.133:1.1",
+            "an3.133:2.2"
+          ]
+        }
+      ],
       "forms": [
         "anatta",
         "anattani",
@@ -2535,7 +2562,17 @@
         "patterns": [
           "sn38.2:1.2"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "bhadro purisājānīyo javasampanno (āsavānaṁ khayā anāsavaṁ cetovimuttiṁ paññāvimuttiṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja viharati)",
+          "refs": [
+            "an3.142:4.3",
+            "an3.142:4.4"
+          ]
+        }
+      ]
     },
     {
       "id": "arakkhasampada",
@@ -2790,6 +2827,32 @@
           "an3.61:14.1"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "rañño bhadro assājānīyo javasampanno (‘idaṁ dukkhan’ti yathābhūtaṁ pajānāti)",
+          "refs": [
+            "an3.96:1.1",
+            "an3.96:4.2"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "yodhājīvo akkhaṇavedhī",
+          "refs": [
+            "an3.133:1.1",
+            "an3.133:3.2"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "purisakhaḷuṅko javasampanno (idamassa javasmiṁ vadāmi)",
+          "refs": [
+            "an3.140:4.2",
+            "an3.140:4.3"
+          ]
+        }
+      ],
       "forms": [
         "ariyasaccanti",
         "ariyasaccassa",
@@ -3020,7 +3083,17 @@
           "an3.25:1.2",
           "an3.25:1.4"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "duṭṭhāruko kaṭṭhena vā kaṭhalāya vā ghaṭṭito bhiyyoso mattāya āsavaṁ deti",
+          "refs": [
+            "an3.25:1.7",
+            "an3.25:1.8"
+          ]
+        }
+      ]
     },
     {
       "id": "aruparaga",
@@ -4315,7 +4388,17 @@
           "an3.30:1.2",
           "an3.30:1.4"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "kumbho nikujjo tatra udakaṁ āsittaṁ vivaṭṭati, no saṇṭhāti",
+          "refs": [
+            "an3.30:1.9",
+            "an3.30:1.10"
+          ]
+        }
+      ]
     },
     {
       "id": "avarana",
@@ -4445,6 +4528,14 @@
           "text": "kūṭāgārassa gopānasiyo sabbā tā kūṭasamosaraṇā",
           "refs": [
             "sn20.1:1.4"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "yodhājīvo mahato kāyassa padāletā (mahantaṁ avijjākkhandhaṁ padāleti)",
+          "refs": [
+            "an3.133:1.1",
+            "an3.133:4.2"
           ]
         }
       ],
@@ -4936,6 +5027,16 @@
           "sn12.19:3.1"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "naḷāgārā vā tiṇāgārā vā aggi mutto kūṭāgārānipi ḍahati (bhayāni bālato uppajjanti, no paṇḍitato)",
+          "refs": [
+            "an3.1:2.4",
+            "an3.1:2.5"
+          ]
+        }
+      ],
       "forms": [
         "bāla",
         "bālampi",
@@ -5894,6 +5995,14 @@
             "an6.43:16.1",
             "an6.43:17.1"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "uppalaṁ vā padumaṁ vā puṇḍarīkaṁ vā udake jātaṁ udake saṁvaḍḍhaṁ udakā accuggamma tiṭṭhati anupalittaṁ udakena",
+          "refs": [
+            "an4.36:4.3",
+            "an4.36:4.4"
+          ]
         }
       ]
     },
@@ -5926,6 +6035,15 @@
           "sn46.51:2.1"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "no formula",
+          "text": "āmagandha (byāpādo āmagandho)",
+          "refs": [
+            "an3.128:5.2"
+          ]
+        }
+      ],
       "forms": [
         "byāpāda",
         "byāpādassa",
@@ -6455,6 +6573,28 @@
           "pli-tv-bu-vb-pj3:3.8"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "kūṭāgāre ducchanne / succhanne kūṭampi arakkhitaṁ / rakkhitaṁ hoti (citte arakkhite / rakkhite)",
+          "refs": [
+            "an3.109:2.1",
+            "an3.109:3.1",
+            "an3.109:5.1",
+            "an3.109:6.1"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "kūṭāgāre ducchanne / succhanne kūṭampi byāpannaṁ / abyāpannaṁ hoti (citte byāpanne / abyāpanne)",
+          "refs": [
+            "an3.110:1.4",
+            "an3.110:1.5",
+            "an3.110:2.3",
+            "an3.110:2.4"
+          ]
+        }
+      ],
       "forms": [
         "citta",
         "cittameva",
@@ -6956,6 +7096,13 @@
           "text": "sārathi (dhammāhaṁ sārathiṁ brūmi, sammādiṭṭhipurejavaṁ)",
           "refs": [
             "sn1.46:3.3"
+          ]
+        },
+        {
+          "kind": "no formula",
+          "text": "dhaja (dhammo hi isinaṁ dhajo)",
+          "refs": [
+            "an4.48:5.3"
           ]
         },
         {
@@ -9308,6 +9455,17 @@
           "refs": [
             "sn53.1-12:2.1"
           ]
+        },
+        {
+          "kind": "no formula",
+          "text": "dibbaṁ uccāsayanamahāsayanaṁ / dibbo caṅkamo / dibbaṁ ṭhānaṁ / dibbaṁ āsanaṁ (jhāna)",
+          "refs": [
+            "an3.63:6.1",
+            "an3.63:6.9",
+            "an3.63:6.10",
+            "an3.63:6.11",
+            "an3.63:6.13"
+          ]
         }
       ],
       "forms": [
@@ -10220,6 +10378,22 @@
             "an3.100:4.1",
             "an3.100:4.7",
             "an3.100:5.1"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "bījāni akhaṇḍāni apūtīni sukhette nikkhittāni (lobhapakataṁ kammaṁ tattha vipaccati)",
+          "refs": [
+            "an3.34:5.1",
+            "an3.34:5.4"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "bījāni puriso agginā ḍaheyya (alobhapakataṁ kammaṁ pahīnaṁ hoti)",
+          "refs": [
+            "an3.34:11.2",
+            "an3.34:11.6"
           ]
         }
       ],
@@ -12302,6 +12476,16 @@
           "pli-tv-bu-vb-pj4:1.2.22"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "nadīmukhe khippaṁ uḍḍeyya bahūnaṁ macchānaṁ ahitāya (makkhali moghapuriso manussakhippaṁ)",
+          "refs": [
+            "an3.137:3.1",
+            "an3.137:3.2"
+          ]
+        }
+      ],
       "forms": [
         "moghapurisa",
         "moghapurisassa",
@@ -16310,6 +16494,16 @@
           "an8.39:7.5"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "mahāsamudde na sukaraṁ udakassa pamāṇaṁ gahetuṁ (asaṅkhyeyyo appameyyo mahāpuññakkhandho)",
+          "refs": [
+            "an4.51:6.1",
+            "an4.51:6.2"
+          ]
+        }
+      ],
       "forms": [
         "puññameva",
         "puññanti",
@@ -16393,7 +16587,17 @@
         "patterns": [
           "an3.30:3.1"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "kumbho ukkujjo tatra udakaṁ āsittaṁ saṇṭhāti no vivaṭṭati",
+          "refs": [
+            "an3.30:3.6",
+            "an3.30:3.7"
+          ]
+        }
+      ]
     },
     {
       "id": "raga",
@@ -17711,6 +17915,17 @@
           "pli-tv-bu-vb-pj4:4.1.7"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "suvaṇṇakāro jātarūpaṁ kālena kālaṁ abhidhamati / udakena paripphoseti / ajjhupekkhati (samādhinimitta / paggahanimitta / upekkhānimitta)",
+          "refs": [
+            "an3.102:2.1",
+            "an3.102:2.5",
+            "an3.102:3.1"
+          ]
+        }
+      ],
       "forms": [
         "samādhi",
         "samādhimhi",
@@ -20328,6 +20543,14 @@
             "dn4:21.8",
             "dn4:22.5"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "rañño bhadro assājānīyo vaṇṇasampanno (bhikkhu sīlavā)",
+          "refs": [
+            "an3.96:1.1",
+            "an3.96:2.2"
+          ]
         }
       ],
       "forms": [
@@ -20469,6 +20692,14 @@
             "an11.4:5.1",
             "an11.5:4.1"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "apaṇṇako maṇi uddhaṁ khitto yena yeneva patiṭṭhāti suppatiṭṭhitaṁyeva patiṭṭhāti (sīla-, citta-, diṭṭhisampadāhetu saggaṁ)",
+          "refs": [
+            "an3.118:8.6",
+            "an3.118:8.7"
+          ]
         }
       ],
       "forms": [
@@ -20509,6 +20740,14 @@
             "an11.3:2.1",
             "an11.4:3.1",
             "an11.5:2.1"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "apaṇṇako maṇi uddhaṁ khitto yena yeneva patiṭṭhāti suppatiṭṭhitaṁyeva patiṭṭhāti (sīla-, citta-, diṭṭhivipattihetu apāyaṁ)",
+          "refs": [
+            "an3.118:4.6",
+            "an3.118:4.7"
           ]
         }
       ],
@@ -21642,6 +21881,14 @@
           "refs": [
             "dn27:9.6"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "rājā cakkavattī dhammiko dhammarājā (tathāgato dhammiko dhammarājā)",
+          "refs": [
+            "an3.14:1.1",
+            "an3.14:3.1"
+          ]
         }
       ],
       "forms": [
@@ -21906,7 +22153,17 @@
         "patterns": [
           "an3.30:2.1"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "purisassa ucchaṅge nānākhajjakāni ākiṇṇāni",
+          "refs": [
+            "an3.30:2.6",
+            "an3.30:2.9"
+          ]
+        }
+      ]
     },
     {
       "id": "udakalekhupamo-puggalo",
@@ -22178,6 +22435,26 @@
           "mn7:3.1"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "jātarūpassa oḷārikā / majjhimasahagatā / sukhumasahagatā upakkilesā, paṁsudhovako dhovati sandhovati niddhovati",
+          "refs": [
+            "an3.101:1.1",
+            "an3.101:2.1",
+            "an3.101:2.2",
+            "an3.101:2.3"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "candimasūriyānaṁ upakkilesā (abbhā / mahikā / dhūmaraja / rāhu) → samaṇabrāhmaṇānaṁ upakkilesā",
+          "refs": [
+            "an4.50:1.1",
+            "an4.50:5.1"
+          ]
+        }
+      ],
       "forms": [
         "upakkilesa",
         "upakkilesaṁ",
@@ -22472,6 +22749,16 @@
           "(+5)"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "yāni kānici tantāvutānaṁ vatthānaṁ, kesakambalo tesaṁ paṭikiṭṭho akkhāyati (makkhalivādo)",
+          "refs": [
+            "an3.137:1.1",
+            "an3.137:1.3"
+          ]
+        }
+      ],
       "forms": [
         "vāda",
         "vādamhi",
@@ -22590,7 +22877,17 @@
         "patterns": [
           "an3.25:3.1"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "vajirassa natthi kiñci abhejjaṁ maṇi vā pāsāṇo vā",
+          "refs": [
+            "an3.25:3.3",
+            "an3.25:3.4"
+          ]
+        }
+      ]
     },
     {
       "id": "valahakakayika",
@@ -23228,7 +23525,17 @@
         "patterns": [
           "an3.25:2.1"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "cakkhumā puriso rattandhakāratimisāyaṁ vijjantarikāya rūpāni passeyya",
+          "refs": [
+            "an3.25:2.3",
+            "an3.25:2.4"
+          ]
+        }
+      ]
     },
     {
       "id": "vimamsasamadhi",
@@ -23806,6 +24113,14 @@
             "sn7.11:6.1",
             "snp1.4:8.1"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "rañño bhadro assājānīyo balasampanno (bhikkhu āraddhavīriyo)",
+          "refs": [
+            "an3.96:1.1",
+            "an3.96:3.2"
+          ]
         }
       ],
       "forms": [
@@ -23965,6 +24280,23 @@
           "an9.41:8.5"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "no formula",
+          "text": "makkhikā (pāpakā akusalā vitakkā makkhikā)",
+          "refs": [
+            "an3.128:5.3"
+          ]
+        },
+        {
+          "kind": "no formula",
+          "text": "makkhikā (makkhikānupatissanti, saṅkappā rāganissitā)",
+          "refs": [
+            "an3.128:6.3",
+            "an3.128:6.4"
+          ]
+        }
+      ],
       "forms": [
         "vitakka",
         "vitakkassa",

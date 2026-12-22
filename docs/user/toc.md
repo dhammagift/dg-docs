@@ -43,7 +43,8 @@ also open it from anywhere on the site — **Alt+2**.
   Pātimokkhas.
 
 - **Short URLs** — `/toc/<id>` opens the TOC scrolled straight to a given
-  section (e.g. `/toc/mn`, `/toc/sn25`).
+  section (e.g. `/toc/mn`, `/toc/sn25`). A text's id (`/toc/mn10`, the contents icon in the reader's
+  search box) opens its book with the chapters folded and the text's chapter or vagga highlighted.
 
 :::tip[The translator filter is a saved setting]
 Once you uncheck something, it stays unchecked on your next visit — easy

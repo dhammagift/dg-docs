@@ -37,14 +37,23 @@ https://api.dhamma.gift/mcp
 <Tabs groupId="ai-app">
 <TabItem value="claude" label="Claude" attributes={{className: 'dg-app-claude'}} default>
 
+1. Откройте [**Dhamma.Gift в Claude**](https://claude.ai/directory/connectors/dhamma-gift) и войдите, если попросит.
+2. Нажмите **Connect**. Ни аккаунт, ни ключ не нужны.
+3. Начните **новый чат**, нажмите **+** и проверьте, что **Dhamma.Gift** включён.
+
+<details>
+<summary>Если страница не открылась: добавить вручную</summary>
+
 1. Откройте [claude.ai](https://claude.ai) в браузере и войдите.
 2. В левой панели: **Customize → Connectors** (в старом виде: ваше имя → **Settings → Connectors**).
 3. **Add custom connector**. Name: **Dhamma.Gift**, URL: адрес выше.
 4. Вход не нужен, остальное оставьте пустым. **Add**.
-5. Начните **новый чат**, нажмите **+** и проверьте, что **Dhamma.Gift** включён.
 
-Добавленный один раз на сайте, он работает и в приложениях Claude для телефона и компьютера. На бесплатном
-тарифе можно добавить один такой коннектор. В **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
+На бесплатном тарифе можно добавить один такой коннектор.
+
+</details>
+
+Добавленный один раз на сайте, он работает и в приложениях Claude для телефона и компьютера. В **Claude Code**: `claude mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 
 </TabItem>
 <TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
@@ -59,7 +68,7 @@ https://api.dhamma.gift/mcp
 </TabItem>
 <TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
-Сайт и приложение Gemini пока не умеют подключать внешние инструменты. На компьютере:
+На **сайте Gemini** (gemini.google.com; в США, 18+, только на английском, личный аккаунт Google, включена история): **Settings → Connected Apps → Custom apps → Add a custom app**, введите адрес выше, **Next**. Подключённое там работает и в приложении Gemini на телефоне; чтобы Gemini точно его использовал, наберите `@` и выберите его. На компьютере также:
 
 - **Gemini CLI:** `gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 - **Antigravity:** в файле `~/.gemini/config/mcp_config.json` внутри `"mcpServers"` добавьте

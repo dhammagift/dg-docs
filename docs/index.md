@@ -1,6 +1,6 @@
 ---
-title: "Dhamma.Gift Help"
-description: "How to use Dhamma.Gift: search the Suttas and Vinaya, read the Pali line by line with translations, listen, learn by heart; the principles of our translations."
+title: "Pali Canon Search, 6 Editions, Voice"
+description: "Search the Suttas and Vinaya, compare six Pali editions in one click, read the Pali line by line with translations, listen and learn by heart."
 slug: /
 sidebar_position: 0
 sidebar_label: Home

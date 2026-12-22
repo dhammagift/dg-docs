@@ -105,7 +105,7 @@ import MemoBubble from '@site/static/img/help/memo-firstletter-bubble.png';
 ## Ссылки
 
 - Советы и хитрости заучивания: [English](https://docs.google.com/document/d/1JWHEFqcaNhYwYneWBnTp9rkgWecDB4IIHX1l3AxSiWM/edit?tab=t.0#heading=h.j8yrupzfcw9i) · [Русский](https://docs.google.com/document/d/12A4jNFrSQywZubM7bL2pgQK0fOtr6LEBJMjGb7nTNlw/edit?tab=t.0#heading=h.j8yrupzfcw9i)
-- [Открыть любую сутту в этом режиме](https://dhamma.gift/memorize/)
+- Любая сутта в этом режиме: добавьте `?mode=memorize` к адресу, например [sn56.11](https://dhamma.gift/sn56.11?mode=memorize&lang=ru)
 - Pātimokkha: [бхиккху](https://dhamma.gift/pli-tv-bu-pm) · [бхиккхуни](https://dhamma.gift/pli-tv-bi-pm)
 - Pātimokkha на других сайтах: [Dhamma.ru](https://dhamma.gift/ru/assets/materials/prat.html)
 - Самопроверка: [бхиккху](https://dhamma.gift/assets/rr.html) · [бхиккхуни](https://dhamma.gift/assets/rrbi.html)

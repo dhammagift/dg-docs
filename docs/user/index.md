@@ -99,7 +99,7 @@ s.dhamma.gift (the Thai, BJT and CST editions side by side). See
 - **Keyboard shortcuts** for fast navigation. See
   [Keyboard shortcuts](/hotkeys).
 - **External links** — the menu above the text (and again at its end)
-  opens the same passage on 4NT (s.4nt.org), Digital Pali Reader,
+  opens the same passage on 4NT (s.dhamma.gift), Buddhadust, Digital Pali Reader,
   Tipitaka.lk, SuttaCentral and The Buddha's Words.
 
 <div style={{clear: 'both'}} />

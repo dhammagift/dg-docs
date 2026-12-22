@@ -22,7 +22,7 @@ Pali texts does not require users to reveal their personal identity.
   for sutta search and Pali dictionary lookups), [@Dgift_bot](https://t.me/dgift_bot)
   (shortname alias).
 - Telegram Mini Apps: [Search](http://t.me/dhammagift_bot/find),
-  [Reader](http://t.me/dhammagift_bot/read), [Dictionary](http://t.me/dhammagift_bot/dict).
+  [Reader](http://t.me/dhammagift_bot/read), [Dictionary](http://t.me/dhammagift_bot/dict), [Memo](http://t.me/dhammagift_bot/memo).
 
 **Apps** (each one: PWA, Android, iOS and Windows)
 - **Dhamma.Gift** — <SiteLink to="/">PWA</SiteLink> · <SiteLink to="/apps?app=dg">Android</SiteLink> · [iOS](https://apps.apple.com/app/dhamma-gift/id6813706217) · [Windows](https://apps.microsoft.com/detail/9NK892G5P5GT)
@@ -197,17 +197,19 @@ marketing or advertising purposes.
   Search queries appear only in the server logs (see below).
 - **With synchronization** — history, favorites, reading progress, subscriptions, and settings are stored
   in the Google Cloud database until deleted by the user.
-- **Offline library** — the full text database (about 260 MB to download,
-  about 680 MB on the device) is downloaded from dhamma.gift and kept on
+- **Offline library** — the texts you choose (the required Mahāsaṅgīti is about
+  110 MB to download and 290 MB on the device; everything, about 350 MB and
+  1 GB) are downloaded from dhamma.gift and kept on
   your device only. On the website and in the PWA the download starts only
   with your consent. The Android and iOS apps always ask before the
   download, on Wi-Fi too, and name its size; if you say no, the app
   remembers and does not ask again, and you can still download it in
   Settings → Offline library. It contains texts
   only and no data about you. In offline mode, searching and reading texts
-  run on the device without requests to our server. Database updates are
-  offered at most once every two weeks. You can remove the database with the
-  "Delete" button in the offline library settings.
+  run on the device without requests to our server. Updates are offered
+  when a new build is published, at most once a week. You can remove what you
+  downloaded in Settings → Offline library → **Change…** (**Remove**, **Remove
+  all**).
 - **Logs** — server logs (requests with IP addresses, search queries included) are kept for 14 days, then deleted.
 
 ### Updates to This Policy
@@ -219,7 +221,7 @@ policy.
 For inquiries regarding your privacy, please contact us at
 [agiftofdhamma@gmail.com](mailto:agiftofdhamma@gmail.com).
 
-*Last updated: November 2026.*
+*Last updated: December 2026.*
 
 ## Terms
 
@@ -273,8 +275,8 @@ Details, file by file:
   © Buddhist Publication Society, for free distribution. The text is verbatim, only cut onto the lines.
   [BODHI-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/BODHI-LICENSE.md).
 - **Peter Harvey**: SN 56.11, his amended version of 2017 (first published on Access to Insight), published with the
-  author's permission (1 December 2026). The text is verbatim, only cut onto the lines; his introduction and notes are in
-  the document beside it.
+  author's permission (1 December 2026). The text is verbatim, only cut onto the lines; his introduction, notes and
+  abbreviations are on [his page](https://dhamma.gift/assets/texts/harvey.html), each note linked to its line.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
 
 ### Everything else — free, non-commercial use only

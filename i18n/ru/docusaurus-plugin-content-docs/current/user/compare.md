@@ -186,12 +186,12 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 
 | Традиция (письмо) | Наше издание этой традиции | Собрание | Где сканы | Что там |
 |---|---|---|---|---|
-| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai, Lao and Cambodian manuscripts, British Library | [British Library, Asian and African studies blog](https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) | список оцифрованного |
+| Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai, Lao and Cambodian manuscripts, British Library | [British Library, Asian and African studies blog](https://web.archive.org/web/20231201022508/https://britishlibrary.typepad.co.uk/asian-and-african/thai.html) | список оцифрованного |
 | Центральный Таиланд и моны (кхом, мон, тайское) | [SR](#siam-rath-1927-sr) | EAP1123: Thai and Mon manuscripts | [British Library, EAP1123](https://eap.bl.uk/collection/EAP1123-6) | письма мон, кхом и тайское |
 | Центральный Таиланд (кхом) | [SR](#siam-rath-1927-sr) | Thai manuscripts, Penn Libraries | [OPenn](https://openn.library.upenn.edu/Data/0002/html/mscoll390_item2981.html) | рукописи письмом кхом (пример) |
 | Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | Pali Manuscripts, John Rylands Library, University of Manchester | [Manchester Digital Collections](https://www.digitalcollections.manchester.ac.uk/collections/pali) | 21 рукопись, почти все из Шри-Ланки |
 | Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | Paramaththa | [AISLS: Paramaththa](https://www.aisls.org/paramaththa/) | сотни рукописей из ланкийских вихар, разделы пали и сингальский |
-| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | British Library Sinhalese Manuscripts Pilot Digitisation Project | [AISLS: the project](https://aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/index.html) | в том числе Дигха и Маджхима-никаи |
+| Шри-Ланка (сингальское) | [BJT](#buddha-jayanti-bjt) | British Library Sinhalese Manuscripts Pilot Digitisation Project | [AISLS: the project](https://www.aisls.org/british-library-sinhalese-manuscripts-pilot-digitisation-project/) | в том числе Дигха и Маджхима-никаи |
 | Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | U Pho Thi Library, Thaton | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | монастырская библиотека Нижней Мьянмы |
 | Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | Bagaya Monastery collection (National Library of Myanmar) | [Myanmar Manuscript Digital Library](https://mmdl.utoronto.ca) | монастырь Верхней Мьянмы |
 | Мьянма (бирманское) | [VRI](#chaṭṭha-saṅgāyana-vri) | Fragile Palm Leaves collection | [British Library, EAP1150](https://eap.bl.uk/project/EAP1150) · [BDRC](https://www.bdrc.io) (the full collection, being digitised) | 300 палийских и бирманских рукописей бирманским письмом (EAP); то же собрание на BDRC |

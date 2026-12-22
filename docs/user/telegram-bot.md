@@ -70,6 +70,8 @@ and, under the message, the buttons.
 - `🔎 Dhamma.gift` in the message and the `Read at 🔎 Dhamma.gift En` button
   lead to the same place: a text number (`sn56.11`) opens the text itself in
   the reader, a word opens the site's search;
+- `📜 Compare 6 Pali Editions` — only for a text number: the text in all six
+  Pali editions side by side with the translations (the site's Compare view);
 - `📘 Dictionary` — the word in the dictionaries (`dict.dhamma.gift`); its short
   meaning from the mini dictionary is already in the message, above the links.
 

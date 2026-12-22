@@ -100,7 +100,7 @@ tipitaka.theravada.su и s.dhamma.gift (тайское издание, BJT и CS
 - **Горячие клавиши** для быстрой навигации. См.
   [Горячие клавиши](/hotkeys).
 - **Внешние ссылки** — меню над текстом (и ещё раз в его конце)
-  открывает то же место на 4NT (s.4nt.org), Digital Pali Reader,
+  открывает то же место на 4NT (s.dhamma.gift), Buddhadust, Digital Pali Reader,
   Tipitaka.lk, SuttaCentral и The Buddha's Words.
 
 <div style={{clear: 'both'}} />

@@ -104,6 +104,8 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      // og:image for every page (twitter:card already says summary_large_image; SEO audit 2026-12-22)
+      image: 'https://dhamma.gift/assets/img/og-dhamma-gift-v3.png',
       colorMode: {
         // Same localStorage key ('theme') as the main app (search/index.html) —
         // switching theme here or in an embedded AppFrame stays in sync same-origin.

@@ -32,8 +32,8 @@ where you are — here are all of them, together:
 <img src={QuickSettingsFull} alt="The Quick Settings panel on the search results page — every group at once" style={{maxWidth: 'min(340px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
 
 - **Where to search** — the same 4 Nikāyas / Khuddaka Nikāya / Vinaya
-  toggles as "Default search scope" below on this page, but this one
-  only changes the scope for the current query. Under it, **With variant
+  toggles as "Default search scope" below on this page: it is one setting,
+  so a change here stays for the next searches too. Under it, **With variant
   readings** — the same as "Search with variant readings" below.
 - **Dictionary** — En / Ru (the language of the meanings) and which dictionary mode to use (see
   [Dictionary](/dictionary)).
@@ -92,9 +92,8 @@ anywhere.
 ## Search
 
 - **Default search scope** — the same 4 Nikāyas / Khuddaka Nikāya /
-  Vinaya checkbox list as in Quick Settings, but this is the default used
-  for new queries (you can still change the scope for one particular
-  search).
+  Vinaya checkbox list as in Quick Settings: one setting, kept until you
+  change it here or there.
 - **Search with variant readings** — also finds words as the other editions
   read them (Siam Rath, Buddha Jayanti, Chaṭṭha Saṅgāyana, PTS); turn it off
   to search the Mahāsaṅgīti text only, which is faster.
@@ -104,7 +103,9 @@ anywhere.
   number rather than buttons — the same setting as "Context lines" in
   Quick Settings.
 - **Multiple words, any order** — visible in the UI, but honestly labeled
-  "not yet implemented server-side" — the toggle is disabled.
+  "not yet implemented server-side" — the toggle is disabled. Words at any
+  distance are already found with Quick Settings → **Several words** → In a
+  paragraph / Whole text.
 
 ## Dictionary
 

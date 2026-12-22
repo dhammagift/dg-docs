@@ -244,7 +244,7 @@ relevant line:
   { label: 'AN 8.8', desc: '"Whatever is well said is the word of the Buddha" — read together with Mahāpadesa and Kālāma, not as license for anything.', src: '/an8.8:6.7?lang=en&hide=id' },
   { label: 'MN 22', desc: 'Learning the Dhamma for debate rather than understanding is learning it wrongly.', src: '/mn22:10.10?lang=en&hide=id' },
   { label: 'AN 5.209', desc: 'Five dangers of reciting the Dhamma in a drawn-out singing voice.', src: '/an5.209:1.1?lang=en&hide=id' },
-  { label: 'AN 1.132–139', desc: 'Presenting what the Realized One did not say as said, and the reverse: for the harm of many.', src: '/an1.132:1.1?lang=en&hide=id' },
+  { label: 'AN 1.132–139', desc: 'Presenting what the Realized One did not say as said, and the reverse: for the harm of many.', src: '/an1.132-139:1.1?lang=en&hide=id' },
   { label: 'MN 18', desc: 'The Buddha on Mahākaccāna\'s analysis: "I would explain it in just the same way."', src: '/mn18:21.2?lang=en&hide=id' },
   { label: 'MN 44', desc: 'The same on the nun Dhammadinnā\'s analysis.', src: '/mn44:30.5?lang=en&hide=id' },
   { label: 'MN 141', desc: 'The Buddha endorses beforehand Sāriputta\'s analysis of the four truths.', src: '/mn141:5.7?lang=en&hide=id' },

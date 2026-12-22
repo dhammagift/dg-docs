@@ -16,7 +16,7 @@ together make up one product:
 | [`dg-docs`](https://github.com/dhammagift/dg-docs) | This docs portal (Docusaurus, EN and RU) |
 | [`dg-apps`](https://github.com/dhammagift/dg-apps) | The apps: Dhamma.Gift, Uposatha and the Dictionary (Capacitor, Android and iOS). The DG app builds its UI from a `dg-node` checkout, nothing is copied by hand |
 | [`pali-tts`](https://github.com/dhammagift/pali-tts) | The voice service behind `api.dhamma.gift/api/tts`, and the Pāḷi pronunciation rules |
-| [`dg`](https://github.com/dhammagift/dg) | The legacy PHP site — the source of assets (`assets/`), 4nt, the TTS player (`read/`) and old pages (`config/`, `login/`, `memo/`) that `dg-node` links to via symlinks |
+| [`dg-php`](https://github.com/dhammagift/dg-php) (formerly `dg`) | The legacy PHP site — the source of assets (`assets/`), 4nt, the TTS player (`read/`) and old pages (`config/`, `login/`, `memo/`) that `dg-node` links to via symlinks |
 | [`offline-data`](https://github.com/dhammagift/offline-data) | The project's own translations (best ru/en translation, second opinion, AI translation) |
 | [`suttacentral/sc-data`](https://github.com/suttacentral/sc-data) | The external SuttaCentral repository — Pali texts and translations in Bilara format (not ours, public) |
 | [`dgift_bot`](https://github.com/dhammagift/dgift_bot) | The Telegram bot (Python) |
@@ -59,7 +59,7 @@ That is the whole thing. `setup.sh` does, in one pass:
    [`dg-docs`](https://github.com/dhammagift/dg-docs)) into `dg-docs/`,
    so `/docs` works right away.
 5. `npm run build-search-db` — **`dg.db`, the SQLite/FTS5 corpus the
-   production server reads.** Around 900 MB and a minute or two; this is the
+   production server reads.** Around 1 GB and a minute or two; this is the
    slow step.
 6. `node test-search-db.js` — asserts the freshly built database is sane
    before you ever start the server.
@@ -117,7 +117,7 @@ filesystem walk, and the same query now answers in roughly two seconds.
 ### Building it
 
 ```bash
-npm run build-search-db     # → dg.db, about 900 MB, ~85 seconds
+npm run build-search-db     # → dg.db, about 1 GB, ~85 seconds
 ```
 
 The build reads the corpus directly — the same trees `scripts/setup.sh` wires
@@ -186,7 +186,7 @@ workers it is answered immediately.
 
 ## Telegram bot (`dgift_bot`)
 
-Requires: Python 3.9+.
+Requires: Python 3.9+, and Node.js with a `dg-node` checkout for the Uposatha days.
 
 ```bash
 git clone https://github.com/dhammagift/dgift_bot.git
@@ -212,7 +212,7 @@ The short meanings in the bot's answers come from the dictionary files of
 `dg-node` (`public/overrides/js/standalone-dpd/`). `dpdmini.py` converts them once into
 `dpd_mini.sqlite` next to the bot (about 30 MB, not in git, built at the first
 query) and checks once a month whether the files are newer, rebuilding in the
-background. The path to `dg-node` is set at the top of `dpdmini.py`.
+background. The path to `dg-node` is set at the top of `dpdmini.py`, in `upo.js` and in `main.py` (`UPO_CORE`).
 
 Word autocomplete and `watcher.py`'s notifications expect a `dg-node`
 running alongside (they read `assets/texts/...`) — the bot doesn't crash
