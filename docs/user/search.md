@@ -139,6 +139,9 @@ GitHub.
 
 ## Working with results
 
+- **Pāḷi · En · ⋮⋮** (bottom right) — the language buttons hide or show the
+  Pali and the translations on screen; ⋮⋮ opens the Translations window to
+  pick translators and their order.
 - **Click at the end of a Pali line** (cursor turns from an arrow into a
   hand) — jump into the reader right at that line.
 - **✦** — an invisible link at the start and end of each quoted fragment,
@@ -214,8 +217,8 @@ it: `"Sn51.*(seyyathāpi|adhivacan|ūpama|opama)"`.
 `kummo`, not `kummova` or other longer matches.
 
 **Tip #4.** Full GNU `grep -E` regex is supported (with proper escaping).
-An AI can generate a pattern for you — see the RegEx cheat sheet in the
-search box's settings for links.
+An AI chat can write a pattern for you; test it in the
+[RegEx Cheat Sheet](#regex-cheat-sheet--try-it-live) below.
 
 **Tip #5.** Results are rendered with
 [DataTables](https://datatables.net/).

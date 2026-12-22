@@ -47,6 +47,9 @@ Shortcuts work on Android and on computers; "Share to Search" on Android
 and Windows. On iPhone and iPad (Safari) neither works: there the
 [Dhamma.Gift app](/dhamma-gift-app) gives both.
 
+In the installed Dhamma.Gift a link to the Uposatha calendar opens in a new
+window: the installed Uposatha app takes it, or else a browser tab.
+
 ## Offline library
 
 The installed site can hold the whole library on the device, so search and

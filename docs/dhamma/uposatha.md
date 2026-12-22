@@ -41,7 +41,7 @@ The calendar shows the Uposatha days as the suttas describe them. Below is the r
 
 - **iPhone and iPad** — *Uposatha by the Suttas* on the [App Store](https://apps.apple.com/app/uposatha-by-the-suttas/id6816601259): the calendar as an app, with reminders and widgets for the home screen and the lock screen.
 - **Android** — *Uposatha by the Suttas* on <SiteLink to="/apps?app=uposatha">Google Play</SiteLink>: the calendar as an app, with reminders and home-screen widgets; a long press on its icon shows the next Uposatha days.
-- **Windows 11** — *Uposatha by the Suttas* in the [Microsoft Store](https://apps.microsoft.com/detail/9NMD1L6H52ZN): the calendar in its own window and three
+- **Windows 10 and 11** — *Uposatha by the Suttas* in the [Microsoft Store](https://apps.microsoft.com/detail/9NMD1L6H52ZN): the calendar in its own window and, on Windows 11, three
   widgets for the Widgets Board (Win + W, then "+"). *Uposatha + kala* — how long to the next Uposatha day and whether it is the
   time for food now; *Day & night* — the part of the day or night that is going on; *Month* — the month with the Uposatha days marked.
 - **Telegram** — `/uposatha` in the chat of [@dgift_bot](https://t.me/dgift_bot), or `@dgift_bot uposatha Chiang Mai` typed in

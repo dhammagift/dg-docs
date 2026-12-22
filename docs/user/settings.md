@@ -104,7 +104,9 @@ anywhere.
   number rather than buttons — the same setting as "Context lines" in
   Quick Settings.
 - **Multiple words, any order** — visible in the UI, but honestly labeled
-  "not yet implemented server-side" — the toggle is disabled.
+  "not yet implemented server-side" — the toggle is disabled. Words at any
+  distance are already found with Quick Settings → **Several words** → In a
+  paragraph / Whole text.
 
 ## Dictionary
 

@@ -41,7 +41,7 @@ import MsStore from '@site/static/img/buttons/msstore-cta.png';
 
 - **iPhone и iPad** — *Uposatha by the Suttas* в [App Store](https://apps.apple.com/app/uposatha-by-the-suttas/id6816601259): календарь как приложение, с напоминаниями и виджетами для экрана «Домой» и экрана блокировки.
 - **Android** — *Uposatha by the Suttas* в <SiteLink to="/apps?app=uposatha">Google Play</SiteLink>: календарь как приложение, с напоминаниями и виджетами на экране; долгое нажатие на значок показывает ближайшие дни упосатхи.
-- **Windows 11** — *Uposatha by the Suttas* в [Microsoft Store](https://apps.microsoft.com/detail/9NMD1L6H52ZN): календарь в своём окне и три виджета для доски
+- **Windows 10 и 11** — *Uposatha by the Suttas* в [Microsoft Store](https://apps.microsoft.com/detail/9NMD1L6H52ZN): календарь в своём окне, а в Windows 11 ещё три виджета для доски
   виджетов (Win + W, затем «+»). *Uposatha + kala* — сколько до ближайшей упосатхи и время ли сейчас для еды; *Day & night* —
   какая часть дня или ночи идёт; *Month* — месяц с отмеченными днями упосатхи.
 - **Telegram** — `/uposatha` в чате с [@dgift_bot](https://t.me/dgift_bot) или `@dgift_bot упосатха Алматы`, набранное в любом

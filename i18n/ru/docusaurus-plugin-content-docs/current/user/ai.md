@@ -68,7 +68,7 @@ https://api.dhamma.gift/mcp
 </TabItem>
 <TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
-Сайт и приложение Gemini пока не умеют подключать внешние инструменты. На компьютере:
+На **сайте Gemini** (gemini.google.com; в США, 18+, только на английском, личный аккаунт Google, включена история): **Settings → Connected Apps → Custom apps → Add a custom app**, введите адрес выше, **Next**. Подключённое там работает и в приложении Gemini на телефоне; чтобы Gemini точно его использовал, наберите `@` и выберите его. На компьютере также:
 
 - **Gemini CLI:** `gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 - **Antigravity:** в файле `~/.gemini/config/mcp_config.json` внутри `"mcpServers"` добавьте

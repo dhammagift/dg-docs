@@ -6,9 +6,10 @@ description: "The whole Canon on your device: one file with every text and a sea
 
 # The offline database (offline library)
 
-The site works without a network on top of one artifact: `dg.db.gz`, a gzipped SQLite database with
-every text in every language and a trigram FTS index. The same file serves the website (as a PWA) and
-the Android and iOS apps.
+The site works without a network on top of the offline library: gzipped SQLite databases with the texts
+and a trigram FTS index, published as packs (the Mahāsaṅgīti, the other editions, translations) that the
+reader chooses. The website (as a PWA) and the current Android and iOS apps download the packs; the older
+one-piece `dg.db.gz` stays for older app versions.
 
 ## Where everything lives
 
@@ -16,11 +17,13 @@ the Android and iOS apps.
 |---|---|---|
 | Corpus sources: the Pali texts of six editions (Thai, BJT, Myanmar, the printed Mahāsaṅgīti MS05, its digital MS, PTS) and the translations | `siteroot/data/suttacentral.net`, `siteroot/data/dhammagift` (symlinks) | — |
 | Server database (built) | `dg.db` | used by `dg-fastify.js`: search, reader, API, MCP |
-| **Offline library** | `siteroot/mobile-data/dg.db.gz` | `/mobile-data/dg.db.gz` |
+| **Offline library: packs** | `siteroot/mobile-data/packs/<id>.<hash>.db.gz` | `/mobile-data/packs/*` |
+| Their manifest | `siteroot/mobile-data/packs-manifest.json` | `/mobile-data/packs-manifest.json` |
+| One-piece library (older apps, frozen) | `siteroot/mobile-data/dg.db.gz` | `/mobile-data/dg.db.gz` |
 | Its manifest | `siteroot/mobile-data/db-manifest.json` | `/mobile-data/db-manifest.json` |
 | Web offline layer | `public/offline/*` (`app.js`, `db-worker.js`, `core-bundle.js`, `offline-status.js`, `offline-library-settings.js`, `platform.js`) | `/offline/*` |
 | Shell cache (service worker) | `public/service-worker.js` | `/sw.js` |
-| Dictionary (DPD, ~24 MB) | `public/overrides/js/standalone-dpd/*` | `/assets/js/standalone-dpd/*` |
+| Dictionary (DPD, ~27 MB) | `public/overrides/js/standalone-dpd/*` | `/assets/js/standalone-dpd/*` |
 
 The artifacts are never committed (hundreds of MB, rebuildable). `siteroot/mobile-data/` is a real
 directory on every host: test and production each have their own.
@@ -28,12 +31,25 @@ directory on every host: test and production each have their own.
 ## What the library is
 
 A copy of the server's `dg.db` with every language, minus the rows of the translators in
-`OFFLINE_EXCLUDED_TRANSLATORS` (`ai`, `bw`): those stay on the server, in neither the texts nor the
+`OFFLINE_EXCLUDED_TRANSLATORS` (`ai`, `bw` and one shown on the test site only): those stay on the server, in neither the texts nor the
 index. The copy is rebuilt from `dg.db` with the same schema and rowids and its own FTS index, not
 cut down with `DELETE` + `VACUUM`. Its `build_id` is the hash of its own content.
 
 Tables: `suttas`, `texts`, `html`, `fts` (FTS5, `tokenize='trigram remove_diacritics 1'`, external
-content over `texts`), `vocab`, `meta`. About 257 MB gzipped and 682 MB on the device.
+content over `texts`), `vocab`, `meta`.
+
+## Packs
+
+The library is cut into packs, each a ready SQLite file with its own FTS index: `root-ms` (the
+Mahāsaṅgīti with the contents and search, required), the other editions `ed-th`, `ed-bjt`, `ed-my`,
+`ed-mso`, `ed-pts`, and the translations `tr-en`, `tr-ru`, `tr-de`, `tr-th` and `tr-small` (the other
+languages). The reader picks them in Settings → Offline library → **Choose…**. On the device a pack is
+stored as its own file and opened beside the main one with `ATTACH`; removing a pack deletes its file.
+`root-ms` is about 111 MB to download and 290 MB on the device; all packs, about 354 MB and 1 GB.
+`packs-manifest.json` lists every pack with its size, `sha256` and `build_id`.
+
+The one-piece `dg.db.gz` described below (about 257 MB gzipped, 682 MB on the device) has been frozen
+since 2026-11-04 at build `3b0765f32062b0bb` for older app versions.
 
 `db-manifest.json` is what clients read first:
 
@@ -55,8 +71,9 @@ The production box does not build the database; the build needs more memory than
    rolling `db-latest` release. It carries the server database (`dg.db.gz`, AI rows included) and
    the offline library (`app-dg.db.gz` + `app-db-manifest.json`), both made by `build-search-db.js
    --publish`.
-2. **The server** installs the release with `scripts/pull-db.sh`. `--app` also puts the offline
-   library into `siteroot/mobile-data/`. It checks the unpacked `sha256` first, moves the archive
+2. **The server** installs the release with `scripts/pull-db.sh`. `--packs` (weekly, from cron)
+   publishes the packs into `siteroot/mobile-data/packs/`; `--app` (the one-piece library) is on hold
+   since 2026-11-04. It checks the unpacked `sha256` first, moves the archive
    into place, and writes the manifest last, so a reader never sees a manifest for a file that is not
    there yet.
 

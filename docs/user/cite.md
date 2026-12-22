@@ -37,7 +37,8 @@ On GitHub, **Cite this repository** gives the same in APA and BibTeX.
 ## A sutta line
 
 Every line of every text has a permanent link: the text's id and the line's number. In the reader the line's
-**✦** menu → **Link** copies it (see [Reading](/read)).
+**✦** menu → **Share** gives it (where there is no share sheet, it is copied); right-click or long-press on **✦**
+copies it at once (see [Reading](/read)).
 
 - **Chicago (note):** Dhamma.Gift, SN 56.11:4.2, Russian translation, https://dhamma.gift/sn56.11:4.2?lang=ru (accessed November 14, 2026).
 - **MLA:** "SN 56.11:4.2." *Dhamma.Gift*, dhamma.gift/sn56.11:4.2?lang=ru. Accessed 14 Nov. 2026.

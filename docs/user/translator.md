@@ -41,7 +41,8 @@ the file and says “Sign in with Google first.”).
 - **Save** — download the translation as JSON and, for a signed-in translator, save it on the server.
 
 In the top bar: **?** opens the instructions, with a video tutorial;
-**ru** switches to the Russian editor; the **Diff Checker** icon opens an
+**ru** switches to the Russian editor; the list icon (**Ready**) opens the
+list of finished Thanissaro translations; the **Diff Checker** icon opens an
 external tool for comparing text versions.
 
 ## Two input modes

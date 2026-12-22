@@ -68,7 +68,7 @@ Added once on the web, it also works in the Claude apps for phone and desktop. I
 </TabItem>
 <TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
-The Gemini website and phone app cannot use outside tools yet. On a computer:
+On the **Gemini website** (gemini.google.com, in the US, 18+, English only, a personal Google account, History on): **Settings → Connected Apps → Custom apps → Add a custom app**, enter the address above, **Next**. Added there, it works in the Gemini phone app too; type `@` and pick it to make Gemini use it. On a computer, also:
 
 - **Gemini CLI:** `gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 - **Antigravity:** in `~/.gemini/config/mcp_config.json`, inside `"mcpServers"`, add

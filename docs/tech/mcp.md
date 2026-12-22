@@ -25,7 +25,7 @@ https://api.dhamma.gift/mcp
 
 </div>
 
-Streamable HTTP, no login, read-only. Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also in the catalogs [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) and [mcp.so](https://mcp.so/), source and setup on [GitHub](https://github.com/dhammagift/dg-mcp); described in the [API docs](https://dhamma.gift/api-docs/).
+Streamable HTTP, no login, read-only. Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also in the catalogs [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) and [LobeHub](https://lobehub.com/mcp/dhammagift-dg-mcp), source and setup on [GitHub](https://github.com/dhammagift/dg-mcp); described in the [API docs](https://dhamma.gift/api-docs/).
 
 ## 2. Add it to your app
 
@@ -67,7 +67,7 @@ Added once on the web, it also works in the Claude apps for phone and desktop. I
 </TabItem>
 <TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
 
-The Gemini website and phone app cannot use outside tools yet. On a computer:
+On the **Gemini website** (gemini.google.com, in the US, 18+, English only, a personal Google account, History on): **Settings → Connected Apps → Custom apps → Add a custom app**, enter the address above, **Next**. Added there, it works in the Gemini phone app too; type `@` and pick it to make Gemini use it. On a computer, also:
 
 - **Gemini CLI:** `gemini mcp add --transport http dhamma-gift https://api.dhamma.gift/mcp`
 - **Antigravity:** in `~/.gemini/config/mcp_config.json`, inside `"mcpServers"`, add
@@ -123,19 +123,21 @@ What it can do there, tool by tool: [below](#tools). An assistant can still misr
 - **Uposatha days** by the Suttas (by the real moon) for any place, as in the Uposatha calendar.
 - **A link to the line** for every quote, and a link to the Compare view with all the editions.
 
-With the server comes a short instruction for the assistant: a teaching is checked against the Suttas and
-the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
+With the server comes a short instruction for the assistant, and the full working rules come from the `get_instructions`
+tool: a teaching is checked against the Suttas and the Vinaya (AN 4.180), a term means what the Suttas define it as, every quoted line is linked.
 
 ## Tools
 
 | Tool | What it does |
 |---|---|
+| `get_instructions` | The project's working rules for answering by the Suttas, each tied to a section of [Principles by the Suttas](/sutta), and the rules for these tools; with `section`, that section in full (`lang`: en, ru). The server asks the assistant to call it first. |
 | `search` | Keyword, substring or regular-expression search over the Suttas and the Vinaya (the Abhidhamma on request, `scope`). Returns a list of the matching suttas (id, title, number of matches, number of similes, reader link): suttas that define the term first, then those named after it, then by how often it occurs. `include_segments` adds the matched Pali lines, `include_translations` with `langs` adds translations. |
-| `get_text` | A sutta by id (`mn1`, `dn22`, `sn56.11`): the Pali, and translations when `langs` is given; `editions` adds the whole text in the other editions, line by line. |
+| `get_text` | A sutta by id (`mn1`, `dn22`, `sn56.11`): the Pali, and translations when `langs` is given; `editions` adds the whole text in the other editions, line by line; `around` (a line id, e.g. `mn141:16.2`) with `window` (lines before and after, default 3) returns only the passage around it. |
 | `compare_editions` | The canon's editions compared line by line: the Mahāsaṅgīti beside Siam Rath (Thailand), Buddha Jayanti (Sri Lanka), Chaṭṭha Saṅgāyana (Myanmar), the printed Mahāsaṅgīti of 2005 and the PTS editions, for the whole canon (the gaps of each edition: [Compare](/compare)). A sutta, a line or a range: first a summary per edition (name, license, lines present, missing, differing), then the lines that differ, word by word. Case, punctuation and ṁ/ṃ do not count. |
 | `compare_translations` | One segment (e.g. `mn129:21.3`) in the Pali, every edition and every available translation side by side. |
 | `list_structure` | What exists: collections, books with sutta counts, translation languages and translators; with a prefix (`mn`, `sn56`) the list of suttas under it. |
-| `dictionary` | A word in the [Dictionary](/dictionary): `dg` — where the Suttas and the Vinaya define the term (the definition line and its segment ids), broader and Vinaya uses, similes and metaphors on it, and what a word stands for when it is the image of a simile (vammika → the body, MN 23); `dpd` — the Digital Pali Dictionary's meanings for the form; `sanskrit` — 20+ dictionaries of the Cologne Digital Sanskrit Lexicon (give the Sanskrit form in IAST: duḥkha, tṛṣṇā). |
+| `dictionary` | A word in the [Dictionary](/dictionary): `dg` — where the Suttas and the Vinaya define the term (the definition line and its segment ids), broader and Vinaya uses, similes and metaphors on it, and what a word stands for when it is the image of a simile (vammika → the body, MN 23); `dpd` — the Digital Pali Dictionary's meanings for the form; `sanskrit` — 20+ dictionaries of the Cologne Digital Sanskrit Lexicon (give the Sanskrit form in IAST: duḥkha, tṛṣṇā). With `dg`, also the known objections on the term; where the glossary has no entry, candidate definitions from the canon found by pattern. |
+| `objections` | The project's base of common objections about the Dhamma: the claim, the answer by the Suttas (with segments) and, kept apart, an everyday or linguistic explanation that is not from the Suttas; by the claim's words (`query`, Pali, English or Russian) or `topic`; `status` says whether the entry has been reviewed. |
 | `uposatha` | The Uposatha days by the Suttas (the 8th and the 14th/15th of each half-month, by the real moon) for the next N days at a place (`lat`, `lon`, time zone; default Bodh Gaya): the begin at the eve's sunset, dawn, noon and the end, with a link to the calendar. |
 
 `get_text`, `compare_editions` and `compare_translations` also return `compare_link`: the text in the reader's

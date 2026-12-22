@@ -81,7 +81,7 @@ Mahāsaṅgīti 2005 (**MS05**) and Pali Text Society (**PTS**): one of them, or
 
 - **Plates.** In the Compare mode by lines each translation line starts with a quiet plate with the translator's
   short name (**Suj**, **Tns**, **O** — the project's own translation), the editions' plates in capitals
-  (**MS**, **BJT**). The line above the text names what is shown: `Pāḷi MS Trn: o`.
+  (**MS**, **BJT**). The line above the text names what is shown: `Pāḷi MS Trn: o from Pali`.
 - **A speaker on every title line.** 🔈 next to the Pali title reads the Pali, next to a translation's title
   that translation, next to an edition's title that edition, down the whole text. The **Voice** item of a
   line's menu reads the text of that line's column too. See [Voice / TTS](/tts).
@@ -97,13 +97,14 @@ The reader's real gem is the per-line context menu. Hover (or tap) the
 start or end of any line — Pali or translation — and a tiny **✦**
 appears; clicking it opens a menu with 7 actions:
 
-<img src={ReaderContextMenu} alt="Segment context menu: Line, Paragraph, Link, Voice, Bookmark, Memorize, Compare" style={{maxWidth: 'min(460px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
+<img src={ReaderContextMenu} alt="Segment context menu: Line, Paragraph, Share, Voice, Bookmark, Memorize, Compare" style={{maxWidth: 'min(460px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
 
 - **Line** — copy this line (Pali + translation) with a link to it.
 - **Paragraph** — copy every line from here to the end of the paragraph
   (for verse/gāthā texts with no shared paragraph, this just copies the
   current line).
-- **Link** — copy just a link to the line, no text.
+- **Share** — the line's link, no text: the system share sheet where the browser has one (phones,
+  tablets), otherwise the link is copied.
 - **Voice** — start voice playback from this line — see
   [Voice / TTS](/tts).
 - **Bookmark** — add the line to favorites — see the "Favorites" tab in
@@ -203,13 +204,14 @@ All hotkeys are listed on [Keyboard shortcuts](/hotkeys).
 to the previous and next text) opens the same passage on other sites. Each site
 has small plates with the Pali editions it gives:
 
-- **4NT** (s.4nt.org) — **SR BJT VRI MS** side by side (in the reader
+- **4NT** (s.dhamma.gift) — **SR BJT VRI MS** side by side (in the reader
   itself: [Compare](/compare)).
 - **Buddhadust** (buddhadust.net) — **BJT VRI MS05**: Michael Olds'
   translation into English, where he has one.
 - **Digital Pali Reader** — **SR VRI**, Thai and Burmese editions.
 - **Tipitaka.lk** — **BJT**, the Buddha Jayanti Tipiṭaka.
 - **SuttaCentral** — **MS**.
+- **The Buddha's Words** (thebuddhaswords.net) — **MS**, where it has the text.
 - **Theravada.ru**, **Theravada.su** — Russian interface only (Theravada.su,
   **VRI**, for the Dīgha Nikāya, the one collection complete there).
 

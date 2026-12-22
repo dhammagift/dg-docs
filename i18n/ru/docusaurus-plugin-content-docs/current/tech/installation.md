@@ -16,7 +16,7 @@ sidebar_position: 1
 | [`dg-docs`](https://github.com/dhammagift/dg-docs) | Этот портал документации (Docusaurus, EN и RU) |
 | [`dg-apps`](https://github.com/dhammagift/dg-apps) | Приложения: Dhamma.Gift, Упосатха и Словарь (Capacitor, Android и iOS). Приложение DG собирает свой UI из чекаута `dg-node`, руками ничего не копируется |
 | [`pali-tts`](https://github.com/dhammagift/pali-tts) | Сервис голоса за `api.dhamma.gift/api/tts` и правила произношения пали |
-| [`dg`](https://github.com/dhammagift/dg) | Легаси PHP-сайт — источник ассетов (`assets/`), 4nt, TTS-плеера (`read/`) и старых страниц (`config/`, `login/`, `memo/`), на которые `dg-node` ссылается симлинками |
+| [`dg-php`](https://github.com/dhammagift/dg-php) (прежнее имя `dg`) | Легаси PHP-сайт — источник ассетов (`assets/`), 4nt, TTS-плеера (`read/`) и старых страниц (`config/`, `login/`, `memo/`), на которые `dg-node` ссылается симлинками |
 | [`offline-data`](https://github.com/dhammagift/offline-data) | Собственные переводы проекта (лучший ru/en перевод, второе мнение, AI-перевод) |
 | [`suttacentral/sc-data`](https://github.com/suttacentral/sc-data) | Внешний репозиторий SuttaCentral — пали-тексты и переводы в формате Bilara (не наш, публичный) |
 | [`dgift_bot`](https://github.com/dhammagift/dgift_bot) | Telegram-бот (Python) |
@@ -58,7 +58,7 @@ cd dg-node
    [`dg-docs`](https://github.com/dhammagift/dg-docs)) в `dg-docs/`, так что
    `/docs` сразу работает.
 5. `npm run build-search-db` — **`dg.db`, корпус SQLite/FTS5, который
-   читает продакшен-сервер.** Около 900 МБ и минута-две; это самый долгий
+   читает продакшен-сервер.** Около 1 ГБ и минута-две; это самый долгий
    шаг.
 6. `node test-search-db.js` — проверяет собранную базу на вменяемость ещё
    до первого запуска сервера.
@@ -116,7 +116,7 @@ Fastify-сервер появился потому, что медленным м
 ### Сборка
 
 ```bash
-npm run build-search-db     # → dg.db, около 900 МБ, ~85 секунд
+npm run build-search-db     # → dg.db, около 1 ГБ, ~85 секунд
 ```
 
 Скрипт читает корпус напрямую — те же деревья, которые подключает
@@ -186,7 +186,7 @@ JavaScript. В одном процессе дешёвый запрос, приш
 
 ## Telegram-бот (`dgift_bot`)
 
-Требуется: Python 3.9+.
+Требуется: Python 3.9+ и Node.js с checkout `dg-node` для дней упосатхи.
 
 ```bash
 git clone https://github.com/dhammagift/dgift_bot.git
@@ -212,7 +212,7 @@ telegram/bin/python main.py config.dgift_bot.json
 (`public/overrides/js/standalone-dpd/`). `dpdmini.py` один раз превращает их в
 `dpd_mini.sqlite` рядом с ботом (около 30 МБ, в git не лежит, собирается при
 первом запросе) и раз в месяц проверяет, не новее ли файлы, пересобирая базу в
-фоне. Путь к `dg-node` задан в начале `dpdmini.py`.
+фоне. Путь к `dg-node` задан в начале `dpdmini.py`, в `upo.js` и в `main.py` (`UPO_CORE`).
 
 Автодополнение слов и уведомления `watcher.py` рассчитаны на соседний
 запущенный `dg-node` (читают `assets/texts/...`) — при их отсутствии бот

@@ -124,7 +124,7 @@ in [Settings](/settings), under "Multi-select".
 | 🔍 | Searches the texts on Dhamma.Gift for the word |
 | Dict.Dhamma.Gift logo (middle button) | Opens the word in the full dictionary — dict.dhamma.gift |
 | The same button with a right click, a middle click or a long tap on a phone | Opens DharmaMitra — grammar analysis of the word |
-| ✕ | Closes the window (Esc) |
+| ✕ | Closes the window (Esc; on a phone, also Back) |
 
 Drag the window by its title and resize it from the bottom right corner.
 
@@ -153,7 +153,9 @@ and it works offline there. Add a word to the address to open its page:
   for it, and **"Open on Dhamma.Gift"**, which runs that search (Alt+3 does
   the same). For a key term of the glossary, the Dhamma.Gift rendering and
   **Defined in:** — every sutta where the word is defined; where the Suttas
-  call something else by the word, an *adhivacana* → line with those suttas.
+  call something else by the word, an *adhivacana* → line with those suttas;
+  then a folded **In the definitions of** line: the terms whose definitions
+  use the word (a click opens it).
 - Double-clicking any word inside an entry also searches for it.
 - The dictionary blocks can be moved up and down (↑/↓). In the Sanskrit
   block, +/− expands or collapses all its dictionaries.
