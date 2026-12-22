@@ -40,7 +40,7 @@ Narrowly contextual translation is a perfectly appropriate path of least resista
 
 ### The Effect of Narrowly Contextual Translation
 
-**A case in point:** the word "hot" in language Z is a complete synonym of two words from language X: "hot-ish" and "fire/conflagration." It follows that both words in language X are also complete synonyms.
+**A case in point:** in an imaginary text, word X is translated as "flying fox"; in another, word X is translated as "polo mallet." Narrowly contextual translation led to the word "bat" losing both its meanings, or acquiring unnecessary additional connotations.
 
 **Example 1, from translations:**
 
