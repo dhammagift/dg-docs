@@ -12,7 +12,7 @@ import SiteLink from '@site/src/components/SiteLink';
   <title>Dhamma.Gift: поиск, ридер и 6 изданий Палийского канона — возможности</title>
 </head>
 
-# Ключевые особенности
+# Ключевые возможности
 
 Dhamma.gift — это набор связанных инструментов вокруг Палийского канона
 (Сутта и Виная) и его переводов: поиск, построчный ридер, словарь пали и
@@ -28,13 +28,13 @@ Dhamma.gift — это набор связанных инструментов в
   подсветкой мест, где они расходятся. См. [Сравнение](/compare).
 - **Поиск по смыслу в Суттах и Винае.** Опишите отрывок своими словами, по-русски или по-английски, и
   получите сутту: [`притча про пилу`](https://dhamma.gift/ru/?q=притча%20про%20пилу) находит MN 21, [`как не бояться смерти`](https://dhamma.gift/ru/?q=как%20не%20бояться%20смерти) — AN 4.184,
-  [`what leads to a long life`](https://dhamma.gift/ru/?q=what%20leads%20to%20a%20long%20life) — AN 5.125. Это предположения по смыслу: сверяйте найденное с текстом.
+  [`что ведёт к долгой жизни`](https://dhamma.gift/ru/?q=что%20ведёт%20к%20долгой%20жизни) — AN 5.125. Это предположения по смыслу: сверяйте найденное с текстом.
   См. [Поиск](/search-guide).
 - **Словарь пали по Суттам и Винае.** Определения и сравнения из Сутт и Винаи для любого слова; для 800
   ключевых терминов — их определение дословно и все строки, где оно дано, с переводом Dhamma.Gift;
   рядом DPD, PTS и санскритские словари. См.
   [Словарь](/dictionary).
-- **Английский перевод Таниссаро Бхиккху построчно рядом с пали** — 1400+ сутт SN, AN, MN, Iti, Ud, Snp, Thag и
+- **Английский перевод Тханиссаро Бхиккху построчно рядом с пали** — 1400+ сутт SN, AN, MN, Iti, Ud, Snp, Thag и
   Thig; на SuttaCentral этого перевода нет. См. [Ридер](/read).
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center', margin: '1rem 0'}}>
@@ -74,8 +74,8 @@ tipitaka.theravada.su и s.dhamma.gift (тайское издание, BJT и CS
 
 <img src="/assets/img/dgsanhkalogo.png" alt="Логотип Dhamma.Gift Read" style={{float: 'left', marginRight: '15px', maxWidth: '96px'}} />
 
-- Построчные пали-русские тексты: АН, ДН, МН, СН, КН (Snp, Уд, Iti, Дхп,
-  Тхаг, Тхиг), а также частично Виная-Вибханга.
+- Построчный пали с русским переводом и ещё на 24 языках: АН, ДН, МН, СН, КН
+  (Снп, Уд, Ити, Дхп, Тхаг, Тхиг) и Виная-Вибханга (на русский переведена частично).
 - Всплывающий по клику [словарь](/dictionary): сначала определение ключевого
   термина из Сутт и Винаи и перевод Dhamma.Gift, за ними краткие значения
   DPD (на русском или английском); работает и без интернета.
@@ -156,9 +156,9 @@ tipitaka.theravada.su и s.dhamma.gift (тайское издание, BJT и CS
 
 ## Офлайн-библиотека
 
-Скачайте библиотеку текстов один раз — в Настройках (**Офлайн-библиотека** →
-**Выбрать…**); приложение предлагает это при первом запуске. Дальше поиск и чтение работают без интернета: на сайте, в
-PWA и в приложениях. В приватном окне браузера она не работает. На сайте
+Скачайте библиотеку текстов один раз — в [Настройках](/settings) (**Офлайн-библиотека** →
+**Выбрать…**); [приложение](/dhamma-gift-app) предлагает это при первом запуске. Дальше поиск и чтение работают без интернета: на сайте, в
+[PWA](/pwa) и в приложениях. В приватном окне браузера она не работает. На сайте
 и в PWA текст, открытый один раз, открывается снова без интернета и без
 библиотеки. См.
 [Офлайн-библиотека](../tech/offline-db.md).
@@ -180,7 +180,7 @@ Dictionary, PTS Dictionary, Buddhadust Glossology, Wisdom Library и
   <a href="https://apps.apple.com/app/dict-dhamma-gift/id6816639947"><img src="/assets/img/buttons/appstore-cta.png" alt="Скачать Dict.Dhamma.Gift в App Store" style={{maxWidth: '200px'}} /></a>
   <SiteLink to="/apps?app=dict"><img src="/assets/img/buttons/google-play-cta.png" alt="Скачать Dict.Dhamma.Gift в Google Play" style={{maxWidth: '200px'}} /></SiteLink>
   <a href="https://apps.microsoft.com/detail/9P3B7HLRXXGC"><img src="/assets/img/buttons/msstore-cta.png" alt="Скачать Dict.Dhamma.Gift из Microsoft Store" style={{maxWidth: '200px'}} /></a>
-  <a href="https://dict.dhamma.gift/"><img src="/assets/img/buttons/pwa-cta.png" alt="Открыть словарь как веб-приложение" style={{maxWidth: '200px'}} /></a>
+  <a href="https://dict.dhamma.gift/ru"><img src="/assets/img/buttons/pwa-cta.png" alt="Открыть словарь как веб-приложение" style={{maxWidth: '200px'}} /></a>
 </div>
 
 <div style={{clear: 'both'}} />
@@ -211,10 +211,10 @@ Dictionary, PTS Dictionary, Buddhadust Glossology, Wisdom Library и
 
 Наберите в любом чате или группе [@Dhammagift_bot](https://t.me/dhammagift_bot)
 (или короткое имя [@Dgift_bot](https://t.me/dgift_bot)), начните вводить
-слово на пали или номер текста — бот покажет варианты и даст ссылки на
+слово на пали или номер текста — [бот](/telegram-bot) покажет варианты и даст ссылки на
 Чтение/Поиск и Словарь. Отдельные мини-приложения:
-[поиск](http://t.me/dhammagift_bot/find), [чтение](http://t.me/dhammagift_bot/read)
-и [словарь](http://t.me/dhammagift_bot/dict).
+[поиск](https://t.me/dhammagift_bot/find), [чтение](https://t.me/dhammagift_bot/read)
+и [словарь](https://t.me/dhammagift_bot/dict).
 
 ## Браузерные расширения
 
@@ -225,9 +225,11 @@ Dictionary, PTS Dictionary, Buddhadust Glossology, Wisdom Library и
   <a href="https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/"><img src="/assets/img/buttons/firefox-cta.png" alt="Firefox Add-ons" style={{maxWidth: '180px'}} /></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj"><img src="/assets/img/buttons/edge-cta.png" alt="Microsoft Edge Store" style={{maxWidth: '180px'}} /></a>
   <a href="https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd"><img src="/assets/img/buttons/opera-cta.png" alt="Opera: установка из Chrome Web Store" style={{maxWidth: '180px'}} /></a>
+  <a href="https://apps.apple.com/app/dict-dhamma-gift-extension/id6814202865"><img src="/assets/img/buttons/safari-cta.png" alt="Safari на Mac: Mac App Store" style={{maxWidth: '180px'}} /></a>
 </div>
 
-В Opera расширение ставится из Chrome Web Store.
+В Opera расширение ставится из Chrome Web Store. Подробнее:
+[Расширение для браузера](/browser-extension).
 
 Скрипт для Tampermonkey: [инструкция по установке](https://github.com/dhammagift/dictPlugin/blob/main/ExtentionMethod.md).
 Плагин всплывающего словаря можно встроить на любой сайт — [описание здесь](https://github.com/dhammagift/dictPlugin?tab=readme-ov-file#dictplugin).

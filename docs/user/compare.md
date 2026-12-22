@@ -36,7 +36,7 @@ There are three national editions: SR, BJT, VRI. MS05 and MS are derived from th
 
 - **✦ → Compare** on any line opens the text with every edition and every translation in your languages, differences on;
   your own Compare settings stay as they were.
-- The **Compare** reader mode (**Alt+Shift+2**) shows by default every edition, a translation in your main language and
+- The **Compare** [reader](/read) mode (**Alt+Shift+2**) shows by default every edition, a translation in your main language and
   the differences. What you change there (editions, lines or columns, translators, differences) is kept.
 - Choose the editions in [Settings](/settings) or the reader's quick settings. In columns (**Alt+C**), a column's
   name (**▾**) opens a menu to put another edition or a translation in it, and **−** / **+** remove or add a column.
@@ -56,8 +56,8 @@ Try it: [sn56.11](https://dhamma.gift/sn56.11?mode=multi&editions=th,bjt,my,mso,
 
 | | what | where |
 |---|---|---|
-| ✅ | no Pātimokkha: the Mahāmakuṭa Pātimokkha is shown (column **Mahāmakuṭa**), its preliminaries whole in the first line | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ✅ | Mahāmakuṭa Pātimokkha: OCR misreadings corrected against the Vibhaṅga rules and VRI (`piṇghapātaṃ` → `piṇḍapātaṃ`, `paṭinissajajeyya` → `paṭinissajjeyya` …), 51 lines | [pli-tv-bu-pm:194.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | no Pātimokkha: the Mahāmakuṭa Pātimokkha is shown (column **Mahāmakuṭa**), its preliminaries whole in the first line | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | Mahāmakuṭa Pātimokkha: OCR misreadings corrected against the Vibhaṅga rules and VRI (`piṇghapātaṃ` → `piṇḍapātaṃ`, `paṭinissajajeyya` → `paṭinissajjeyya` …), 51 lines | [pli-tv-bu-pm:194.1](https://dhamma.gift/pli-tv-bu-pm:194.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Buddha Jayanti (BJT)
 
@@ -66,15 +66,15 @@ Reported: [tipitaka.lk#154](https://github.com/pathnirvana/tipitaka.lk/issues/15
 | | what | where |
 |---|---|---|
 | 📨 | words glued by a quotation mark, 4 places |  |
-| ➖ | two suttas where MS has one | [sn37.5:1.1](https://dhamma.gift/sn37.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn37.15:1.1](https://dhamma.gift/sn37.15?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | two suttas where MS has one | [sn37.5:1.1](https://dhamma.gift/sn37.5:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn37.15:1.1](https://dhamma.gift/sn37.15:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Chaṭṭha Saṅgāyana (VRI)
 
 | | what | where |
 |---|---|---|
-| ✅ | Pātimokkha rule names and section titles ran into the text | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ❗ | almost a whole book in its first line | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | `uddissamānena` for `uddissamāne na` (apart in the Vibhaṅga: "does not listen carefully"); the same in MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | Pātimokkha rule names and section titles ran into the text | [pli-tv-bu-pm:1.1](https://dhamma.gift/pli-tv-bu-pm:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ❗ | almost a whole book in its first line | [ya7.2.1:1.1](https://dhamma.gift/ya7.2.1:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | `uddissamānena` for `uddissamāne na` (apart in the Vibhaṅga: "does not listen carefully"); the same in MS | [pli-tv-bu-pm:138.4](https://dhamma.gift/pli-tv-bu-pm:138.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Mahāsaṅgīti 2005, printed (MS05)
 
@@ -82,12 +82,12 @@ Only clear misprints are corrected: a letter lost or garbled, in one place. Vowe
 
 | | what | where |
 |---|---|---|
-| ✅ | `ānāmi` → `jānāmi` (8 places), `yoveti` → `yo vedi`, `kharapattasannitaṁ` → `kharapattasannibhaṁ` | [an1.439:1.3](https://dhamma.gift/an1.394-574?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [iti99:6.1](https://dhamma.gift/iti99?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ja526:41.2](https://dhamma.gift/ja526?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | the negation `na` missing | [mn94:3.6](https://dhamma.gift/mn94?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [pli-tv-kd2:21.1.1](https://dhamma.gift/pli-tv-kd2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | part of a phrase missing (`pāṇātipātaṁ pahāya`, `so rūpe` …), 9 places | [an10.217:20.2](https://dhamma.gift/an10.217?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn22.149:1.7](https://dhamma.gift/sn22.149?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | a word no other edition has, 15 places | [dn9:33.26](https://dhamma.gift/dn9?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn29:30.4](https://dhamma.gift/dn29?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ➖ | vowel length and spelling (`dussilyaṁ`, `thinamiddha` …), 150 readings | [an10.75:9.4](https://dhamma.gift/an10.75?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [mn10:36.6](https://dhamma.gift/mn10?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ❗ | a few Paṭṭhāna passages missing from the reconstruction site | [patthana3.3:1.1](https://dhamma.gift/patthana3.3?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | `ānāmi` → `jānāmi` (8 places), `yoveti` → `yo vedi`, `kharapattasannitaṁ` → `kharapattasannibhaṁ` | [an1.439:1.3](https://dhamma.gift/an1.394-574:an1.439:1.3?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [iti99:6.1](https://dhamma.gift/iti99:6.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ja526:41.2](https://dhamma.gift/ja526:41.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | the negation `na` missing | [mn94:3.6](https://dhamma.gift/mn94:3.6?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [pli-tv-kd2:21.1.1](https://dhamma.gift/pli-tv-kd2:21.1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | part of a phrase missing (`pāṇātipātaṁ pahāya`, `so rūpe` …), 9 places | [an10.217:20.2](https://dhamma.gift/an10.217:20.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn22.149:1.7](https://dhamma.gift/sn22.149:1.7?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | a word no other edition has, 15 places | [dn9:33.26](https://dhamma.gift/dn9:33.26?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn29:30.4](https://dhamma.gift/dn29:30.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ➖ | vowel length and spelling (`dussilyaṁ`, `thinamiddha` …), 150 readings | [an10.75:9.4](https://dhamma.gift/an10.75:9.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [mn10:36.6](https://dhamma.gift/mn10:36.6?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ❗ | a few Paṭṭhāna passages missing from the reconstruction site | [patthana3.3:1.1](https://dhamma.gift/patthana3.3:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### Mahāsaṅgīti (MS)
 
@@ -95,31 +95,31 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 
 | | what | where |
 |---|---|---|
-| 📨 | `aparimutto` for `parimutto`: the meaning reversed | [sn35.19:2.9](https://dhamma.gift/sn35.19?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn35.20:2.2](https://dhamma.gift/sn35.20?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| 📨 | `Idha, bhikkhave` for `Idhāvuso` | [dn33:1.11.85](https://dhamma.gift/dn33?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| 📨 | two segments in the wrong order | [sn22.7:8.2](https://dhamma.gift/sn22.7?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| 📨 | `vā` missing; `ammukhāvinayena` for `sammukhāvinayena` | [pli-tv-bu-vb-ss13:2.8](https://dhamma.gift/pli-tv-bu-vb-ss13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [pli-tv-pvr5:122.4](https://dhamma.gift/pli-tv-pvr5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| 📨 | the English note "On Display: Title of Section Only" instead of Pali | [sn48.137-146:1.1](https://dhamma.gift/sn48.137-146?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn50.67-76:1.1](https://dhamma.gift/sn50.67-76?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| 📨 | the exposition of the four truths, which the print has, left out | [mn10:44.3](https://dhamma.gift/mn10?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| 📨 | `aparimutto` for `parimutto`: the meaning reversed | [sn35.19:2.9](https://dhamma.gift/sn35.19:2.9?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn35.20:2.2](https://dhamma.gift/sn35.20:2.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| 📨 | `Idha, bhikkhave` for `Idhāvuso` | [dn33:1.11.85](https://dhamma.gift/dn33:1.11.85?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| 📨 | two segments in the wrong order | [sn22.7:8.2](https://dhamma.gift/sn22.7:8.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| 📨 | `vā` missing; `ammukhāvinayena` for `sammukhāvinayena` | [pli-tv-bu-vb-ss13:2.8](https://dhamma.gift/pli-tv-bu-vb-ss13:2.8?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [pli-tv-pvr5:122.4](https://dhamma.gift/pli-tv-pvr5:122.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| 📨 | the English note "On Display: Title of Section Only" instead of Pali | [sn48.137-146:1.1](https://dhamma.gift/sn48.137-146:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn50.67-76:1.1](https://dhamma.gift/sn50.67-76:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| 📨 | the exposition of the four truths, which the print has, left out | [mn10:44.3](https://dhamma.gift/mn10:44.3?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### PTS
 
 | | what | where |
 |---|---|---|
-| ✅ | the start of a sentence torn off before a passage PTS does not print, 38 places | [dn22:18.27](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ❗ | three views told in almost the same formulas: the block of the second stands in place of the first | [mn60:7.1](https://dhamma.gift/mn60?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | the start of a sentence torn off before a passage PTS does not print, 38 places | [dn22:18.27](https://dhamma.gift/dn22:18.27?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ❗ | three views told in almost the same formulas: the block of the second stands in place of the first | [mn60:7.1](https://dhamma.gift/mn60:7.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ➖ | no end lines or headings; the Jātaka verses only; no Netti or Peṭakopadesa |  |
-| ✅ | the Dhammakaya input lost the text from SN 12.66 §20 to SN 12.68 §4: read from the printed edition (Feer 1888, pp. 109-116), 138 lines | [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn12.67:1.1](https://dhamma.gift/sn12.67?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ✅ | end lines PTS does print (Apadāna, saṃyutta ends, Kathāvatthu, Parivāra) and a verse line ending in `samattā` stand in their own lines: 577 lines | [snp4.12:4.4](https://dhamma.gift/snp4.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap100:8.1](https://dhamma.gift/tha-ap100?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | the Dhammakaya input lost the text from SN 12.66 §20 to SN 12.68 §4: read from the printed edition (Feer 1888, pp. 109-116), 138 lines | [sn12.66:13.10](https://dhamma.gift/sn12.66:13.10?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn12.67:1.1](https://dhamma.gift/sn12.67:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | end lines PTS does print (Apadāna, saṃyutta ends, Kathāvatthu, Parivāra) and a verse line ending in `samattā` stand in their own lines: 577 lines | [snp4.12:4.4](https://dhamma.gift/snp4.12:4.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap100:8.1](https://dhamma.gift/tha-ap100:8.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### All editions
 
 | | what | where |
 |---|---|---|
-| ✅ | lines out of place put back: 577 lines in 73 texts, and 185 lines in 19 texts where a repeated passage shifted the alignment | [sn35.229:1.1](https://dhamma.gift/sn35.229?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an4.102:3.2](https://dhamma.gift/an4.102?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ✅ | a chain of headings printed as one line split into its MS headings: 3079 lines in 96 texts (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ✅ | the closing ti of a quotation, printed by PTS as a word of its own, put back on its line: 3026 lines in 1570 texts (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn34.50:1.8](https://dhamma.gift/sn34.50?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
-| ✅ | a line that also held the next, empty line cut at the point where both match (mostly a section title at the end: Buddha Jayanti `[sāriputta sīhanādo]`, Thai Paṭṭhāna `kusalattikahetudukaṃ`): 716 lines (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn22:22.12](https://dhamma.gift/dn22?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | lines out of place put back: 577 lines in 73 texts, and 185 lines in 19 texts where a repeated passage shifted the alignment | [sn35.229:1.1](https://dhamma.gift/sn35.229:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an4.102:3.2](https://dhamma.gift/an4.102:3.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | a chain of headings printed as one line split into its MS headings: 3079 lines in 96 texts (Chaṭṭha Saṅgāyana, Mahāsaṅgīti 2005; Paṭṭhāna, Yamaka) | [patthana3.1:114.0.1](https://dhamma.gift/patthana3.1:114.0.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [ya2.2.1:1.0.1](https://dhamma.gift/ya2.2.1:1.0.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | the closing ti of a quotation, printed by PTS as a word of its own, put back on its line: 3026 lines in 1570 texts (PTS, Buddha Jayanti) | [an1.5:1.2](https://dhamma.gift/an1.1-10:an1.5:1.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn34.50:1.8](https://dhamma.gift/sn34.50-52:sn34.50:1.8?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | a line that also held the next, empty line cut at the point where both match (mostly a section title at the end: Buddha Jayanti `[sāriputta sīhanādo]`, Thai Paṭṭhāna `kusalattikahetudukaṃ`): 716 lines (Buddha Jayanti, Siam Rath, PTS, VRI) | [dn16:1.16.0](https://dhamma.gift/dn16:1.16.0?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [dn22:22.12](https://dhamma.gift/dn22:22.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ❗ | 1050 places left where a word stands in another line (in 250 more the edition prints a passage twice, which is no error); worked through by plan, once a week |  |
 
 In detail, with every place: [editions-problems.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/root/build/compare/editions-problems.md).
@@ -132,19 +132,19 @@ Places where the editions differ not in spelling but in sense, or print stanzas 
 
 | where | edition | reads | the other editions |
 |---|---|---|---|
-| [sn12.66:13.10](https://dhamma.gift/sn12.66?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `hitāya sukhāya` ("I will not drink what is for my long welfare and pleasant"; coherent only if the welfare is in not drinking) | BJT, SR, PTS: `ahitāya dukkhāya` ("…harm and pain"); PTS footnote: the Burmese manuscript B reads the same as VRI. Translations (Bodhi, Ṭhānissaro, SV) follow BJT |
-| [an3.11:1.1](https://dhamma.gift/an3.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `bahujanadukkhāya` ("for the pain of many") | BJT, SR, PTS: `bahujanāsukhāya` ("not for the pleasure of many"); the same at 1.4 |
-| [mn44:29.2](https://dhamma.gift/mn44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `rāgo`: the opposite of pleasant feeling given as passion | the others: `dukkhā vedanā`, painful feeling |
-| [sn21.4:5.4](https://dhamma.gift/sn21.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT, SR | `sabbaganthappamocanaṁ` ("release from all ties") | VRI, MS, PTS: `sabbadukkhappamocanaṁ` ("from all pain"); at iti8:4.4 SR alone |
-| [snp3.12:54.4](https://dhamma.gift/snp3.12?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: "what [the world] considers pain" | the others: `idaṁ sukhanti`: "what the world considers pleasant, the noble see as pain" |
-| [an6.45:12.2](https://dhamma.gift/an6.45?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `evaṁdukkhaṁ` ("so painful") | the others: `evaṅkaṭukaṁ` ("so bitter"); the pair kaṭuka / dukkha also at mn14:17.5 (SR `dukkhāya`) and thi-ap6:3.1 (PTS `dukkhaṁ`) |
-| [an4.44:3.3](https://dhamma.gift/an4.44?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dukkhette vuttabījaṁva` ("like seed sown in a bad field") | the others: `sukhette pūtibījaṁva` ("like rotten seed in a good field") |
+| [sn12.66:13.10](https://dhamma.gift/sn12.66:13.10?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `hitāya sukhāya` ("I will not drink what is for my long welfare and pleasant"; coherent only if the welfare is in not drinking) | BJT, SR, PTS: `ahitāya dukkhāya` ("…harm and pain"); PTS footnote: the Burmese manuscript B reads the same as VRI. Translations (Bodhi, Ṭhānissaro, SV) follow BJT |
+| [an3.11:1.1](https://dhamma.gift/an3.11:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | VRI, MS05, MS | `bahujanadukkhāya` ("for the pain of many") | BJT, SR, PTS: `bahujanāsukhāya` ("not for the pleasure of many"); the same at 1.4 |
+| [mn44:29.2](https://dhamma.gift/mn44:29.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `rāgo`: the opposite of pleasant feeling given as passion | the others: `dukkhā vedanā`, painful feeling |
+| [sn21.4:5.4](https://dhamma.gift/sn21.4:5.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT, SR | `sabbaganthappamocanaṁ` ("release from all ties") | VRI, MS, PTS: `sabbadukkhappamocanaṁ` ("from all pain"); at iti8:4.4 SR alone |
+| [snp3.12:54.4](https://dhamma.gift/snp3.12:54.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `idaṁ dukkhanti upanijjhāyitaṁ`: "what [the world] considers pain" | the others: `idaṁ sukhanti`: "what the world considers pleasant, the noble see as pain" |
+| [an6.45:12.2](https://dhamma.gift/an6.45:12.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `evaṁdukkhaṁ` ("so painful") | the others: `evaṅkaṭukaṁ` ("so bitter"); the pair kaṭuka / dukkha also at mn14:17.5 (SR `dukkhāya`) and thi-ap6:3.1 (PTS `dukkhaṁ`) |
+| [an4.44:3.3](https://dhamma.gift/an4.44:3.3?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dukkhette vuttabījaṁva` ("like seed sown in a bad field") | the others: `sukhette pūtibījaṁva` ("like rotten seed in a good field") |
 
 ### Stanza order
 
 | where | edition | order | in MS |
 |---|---|---|---|
-| [tha-ap376:4.1](https://dhamma.gift/tha-ap376?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap382:4.1](https://dhamma.gift/tha-ap382?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) etc. | SR (18 places), BJT (7) | the stanza `svāgataṃ vata me āsi …` before `kilesā jhāpitā mayhaṃ …` | after it; VRI as MS |
+| [tha-ap376:4.1](https://dhamma.gift/tha-ap376:4.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap382:4.1](https://dhamma.gift/tha-ap382:4.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) etc. | SR (18 places), BJT (7) | the stanza `svāgataṃ vata me āsi …` before `kilesā jhāpitā mayhaṃ …` | after it; VRI as MS |
 
 ### Misprints in the word dukkha
 
@@ -152,15 +152,15 @@ A misprint that makes another real word changes the sense of the line. The text 
 
 | where | edition | printed | the other editions |
 |---|---|---|---|
-| [mn36:9.5](https://dhamma.gift/mn36?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dakkhā vedanā` ("skilful feeling") | `dukkhā vedanā` |
-| [ja524:12.3](https://dhamma.gift/ja524?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dakkho hi luddehi…` ("skilful") | `dukkho` |
-| [an9.13:3.1](https://dhamma.gift/an9.13?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `sukhavedanīyaṁ` for `dukkhavedanīyaṁ`, the question loses its sense; the same at 13.1 | `dukkhavedanīyaṁ` |
-| [thag16.2:6.4](https://dhamma.gift/thag16.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `so mukkhā na hi muccati` | `so dukkhā` |
-| [thig2.9:2.1](https://dhamma.gift/thig2.9?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `dikkhadhammehi` | `dukkhadhammehi` |
-| [thig16.1:63.1](https://dhamma.gift/thig16.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `sukkhaṃ` ("dry") | `dukkhaṁ` |
-| [an4.49:1.4](https://dhamma.gift/an4.49?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `adukkhe … dukkhan ti`: the pair turned round | `dukkhe … sukhanti` |
-| [sn35.29:1.6](https://dhamma.gift/sn35.29?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `sukkhaṃ vā bukkhaṃ vā` | `sukhaṁ vā dukkhaṁ vā` |
-| [mn139:4.6](https://dhamma.gift/mn139?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `anatthadukkhaṃ` | `anatthasaṁhitaṁ` |
+| [mn36:9.5](https://dhamma.gift/mn36:9.5?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dakkhā vedanā` ("skilful feeling") | `dukkhā vedanā` |
+| [ja524:12.3](https://dhamma.gift/ja524:12.3?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | SR | `dakkho hi luddehi…` ("skilful") | `dukkho` |
+| [an9.13:3.1](https://dhamma.gift/an9.13:3.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `sukhavedanīyaṁ` for `dukkhavedanīyaṁ`, the question loses its sense; the same at 13.1 | `dukkhavedanīyaṁ` |
+| [thag16.2:6.4](https://dhamma.gift/thag16.2:6.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `so mukkhā na hi muccati` | `so dukkhā` |
+| [thig2.9:2.1](https://dhamma.gift/thig2.9:2.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | BJT | `dikkhadhammehi` | `dukkhadhammehi` |
+| [thig16.1:63.1](https://dhamma.gift/thig16.1:63.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `sukkhaṃ` ("dry") | `dukkhaṁ` |
+| [an4.49:1.4](https://dhamma.gift/an4.49:1.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `adukkhe … dukkhan ti`: the pair turned round | `dukkhe … sukhanti` |
+| [sn35.29:1.6](https://dhamma.gift/sn35.29:1.6?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `sukkhaṃ vā bukkhaṃ vā` | `sukhaṁ vā dukkhaṁ vā` |
+| [mn139:4.6](https://dhamma.gift/mn139:4.6?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) | PTS | `anatthadukkhaṃ` | `anatthasaṁhitaṁ` |
 
 Not a word, but no other word either: BJT `dukekhana` (ja536:55.2), `dukakhahetu` (thi-ap17:24.2); PTS `dukkaṃ` (mn101:3.5, sn20.9:4.10, tha-ap430:23.3), `dukka-` (sn56.39:1.2, sn56.42:3.3), `dukkass' antakaro` (tha-ap487:10.2), `dukkhaṃ dukkhaṃ` twice (sn35.73:11.1).
 
@@ -216,6 +216,6 @@ Some of these sites check for robots before they open; in a browser they open as
 
 ## Found a mistake?
 
-Send the line link (**✦ → Link**) and what is wrong:
+Send the line link (**✦ → Share**) and what is wrong:
 [GitHub](https://github.com/dhammagift/offline-data/issues), [Telegram](https://t.me/dhamma_gift) or
 [e-mail](mailto:agiftofdhamma@gmail.com).

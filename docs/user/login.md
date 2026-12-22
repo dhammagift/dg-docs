@@ -1,6 +1,6 @@
 ---
 title: "Login and Sync"
-description: "Your favorites, notes, history, reading progress, custom buttons and settings on every device. Sign in with Google, Apple, or anonymously with a secret phrase."
+description: "Your favorites, history, subscriptions, reading progress and settings on every device. Sign in with Google, Apple, or anonymously with a secret phrase."
 slug: /login
 sidebar_position: 7
 ---
@@ -67,7 +67,7 @@ On the site, the login page also has **Backup** and **Restore**. Backup saves
 this device's favorites, settings and recent history (the newest 84 entries)
 to a JSON file. Restore loads such a file back; records from the file replace
 matching data on this device. It all happens in the browser, and no account
-is needed. The apps don't show these buttons.
+is needed. The [apps](/dhamma-gift-app) don't show these buttons.
 
 ## How the secret passphrase is stored
 

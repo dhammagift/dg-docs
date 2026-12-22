@@ -36,7 +36,7 @@ the real search page):
 - **Words** — switches the table from a list of texts to a list of the
   matched words instead.
 - **Show variants** (eye icon) — shows or hides the variant readings of the
-  other editions. Off by default: the variant lines, and the matches found
+  [other editions](/compare). Off by default: the variant lines, and the matches found
   only in them, are left out of the results and their counts.
 - **1/2 columns** — toggles quotes between one wide column and Pali +
   translation side by side.
@@ -125,7 +125,7 @@ erases.
 
 :::tip[Jump straight to a sutta by id]
 Type a sutta id (e.g. `dn22`) instead of a search term
-and you'll land directly in the reader on that sutta, skipping search
+and you'll land directly in the [reader](/read) on that sutta, skipping search
 entirely. Works for DN, MN, SN, AN, the Khuddaka Nikāya books listed
 above, and the Vinaya.
 :::
@@ -134,8 +134,8 @@ above, and the Vinaya.
 your search term) for the pattern
 `seyyathāpi|adhivacan|ūpama|opama|opamma`, ignoring
 `adhivacanasamphass|adhivacanapath|ekarūp|tathārūpa|āmarūpa|\brūpa|evarūpa|\banopam|\battūpa|\bnillopa|opamaññ`.
-Found a case that should be included or excluded? Open an issue on
-GitHub.
+Found a case that should be included or excluded? Open an
+[issue on GitHub](https://github.com/dhammagift/dg-node/issues).
 
 ## Working with results
 
@@ -146,7 +146,7 @@ GitHub.
   hand) — jump into the reader right at that line.
 - **✦** — an invisible link at the start and end of each quoted fragment,
   to open the reader at exactly that spot.
-- **Tap a row** and a Play button appears to read that quote aloud;
+- **Tap a row** and a Play button appears to read that quote [aloud](/tts);
   **Alt+R** reads the results from the first quote, each text's name before
   its quotes.
 - The **Filter** field above the table filters the results already shown.
@@ -161,10 +161,10 @@ GitHub.
 - **Several words.** In Quick Settings (Alt+S), "Several words" chooses how
   words typed together are found: **In a row**, **In a paragraph** or in the
   **Whole text** (all the words, at any distance from each other).
-- **Collections** on the home screen are ready-made searches on one theme;
+- **Collections** on the [home screen](/multitool) are ready-made searches on one theme;
   "Show all" lists them.
 - Below the table: **Main** (the home screen), **History** (search history),
-  **Read** (the table of contents), and a few standalone helper tools —
+  **Read** (the [table of contents](/toc)), and a few standalone helper tools —
   **Make List** (build a list from arbitrary text), **List Diff** (compare
   two lists of links) and **Sutta Diff** (compare editions of a sutta), each
   on its own page. **Visibility** shows or hides table columns.

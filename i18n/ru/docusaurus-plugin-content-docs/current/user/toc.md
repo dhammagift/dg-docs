@@ -16,7 +16,7 @@ import TocPatimokkhaInline from '@site/static/img/help/toc-patimokkha-inline.png
 просматривать всю коллекцию и переходить прямо в нужную главу. Открыть
 можно с любой страницы сайта — **Alt+2**.
 
-<AppFrame src="/toc" title="Живой навигатор TOC" height={700} />
+<AppFrame src="/toc?lang=ru" title="Живой навигатор TOC" height={700} />
 
 ## Возможности
 
@@ -62,6 +62,6 @@ import TocPatimokkhaInline from '@site/static/img/help/toc-patimokkha-inline.png
 
 <img src={TocKhuddakaTooltip} alt="Подсказка: какие книги Кхуддака Никаи показаны по умолчанию" style={{maxWidth: 'min(420px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
 
-Остальные книги (Джатаки и другие) включаются в панели «Быстрые
-настройки» → «Где искать» — см. [Поиск](/search-guide) — тот же
+Остальные книги (Джатаки и другие) включаются в панели [«Быстрые
+настройки»](/settings) → «Где искать» — см. [Поиск](/search-guide) — тот же
 переключатель управляет и тем, что видно здесь, в TOC.

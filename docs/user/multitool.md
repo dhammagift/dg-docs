@@ -36,7 +36,7 @@ Some of what the tiles hold:
 - **Materials** — **Hatthipada** (how the suttas define every word of the
   four noble truths), **Declensions** (a declension trainer) and
   **Patimokkha** (a Patimokkha trainer).
-- **Tools** — the **Uposatha days** calendar by the Suttas,
+- **Tools** — the **[Uposatha days](/uposatha)** calendar by the Suttas,
   **Old.Dhamma.Gift** (the previous version of the site),
   **Sutta Difference** (compare two suttas), **List Difference**, **Line
   to List**, **Blurbs** (build a JSON of sutta summaries), and the **Loop
@@ -85,7 +85,7 @@ the bottom, under "Settings":
   them back afterward).
 
 Your own buttons, edits, custom emoji icons and the tile order are NOT
-synced to the Cloud — they stay purely local to this particular browser.
+synced to the [Cloud](/login) — they stay purely local to this particular browser.
 
 ## Your own picks inside a category
 

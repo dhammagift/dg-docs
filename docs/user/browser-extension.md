@@ -9,7 +9,7 @@ import ExtensionMock from '@site/src/components/ExtensionMock';
 
 # Browser extension
 
-Search the Suttas and look words up in Dict.Dhamma.Gift — the dictionary by
+[Search](/search-guide) the Suttas and look words up in [Dict.Dhamma.Gift](/dictionary) — the dictionary by
 the Suttas and the Vinaya, with DPD, PTS, Gandhari, Sanskrit dictionaries and
 more beside it — on any website: select a
 word or phrase (or just click on a word) and the extension shows the
@@ -59,7 +59,5 @@ DictTango App, and there is no `Alt+Shift+Z` or `Ctrl+C+C`.
 The pop-up above isn't a real screenshot of the extension (an extension
 can't be embedded as an `<iframe>`, unlike the other examples in this
 docs section) — it's a mock-up built from the extension's own real
-colors and look (`dictPlugin/.../content.js`: background `#E1EBED`/
-`#07021D`, `border-radius: 8px`, red close button
-`rgba(206,5,32,...)`). A real screenshot can replace it at any time.
+colors and look.
 :::

@@ -44,12 +44,12 @@ export const Show = ({cover, title, lang, badges}) => (
   title="Suttas and Vinaya in Pāli"
   lang="Пали"
   badges={[
-    [YouTubeMusic, 'Listen on YouTube Music', 'https://www.youtube.com/playlist?list=PLR9ba080Y--4'],
-    [ApplePodcasts, 'Listen on Apple Podcasts', 'https://podcasts.apple.com/us/podcast/suttas-and-vinaya-in-pāli/id6825338351'],
-    [AmazonMusic, 'Listen on Amazon Music', 'https://music.amazon.com/podcasts/2d52d312-7433-4337-be88-0296b4f137fb'],
-    [PodcastIndex, 'Listen on Podcast Index', 'https://podcastindex.org/podcast/8079440'],
-    [Rss, 'Subscribe via RSS feed', 'https://files.dhamma.gift/podcast/pli.xml'],
-    [YandexMusic, 'Listen on Yandex Music', 'https://music.yandex.ru/album/44624722'],
+    [YouTubeMusic, 'Слушать в YouTube Music', 'https://www.youtube.com/playlist?list=PLR9ba080Y--4'],
+    [ApplePodcasts, 'Слушать в Apple Podcasts', 'https://podcasts.apple.com/us/podcast/suttas-and-vinaya-in-pāli/id6825338351'],
+    [AmazonMusic, 'Слушать в Amazon Music', 'https://music.amazon.com/podcasts/2d52d312-7433-4337-be88-0296b4f137fb'],
+    [PodcastIndex, 'Слушать в Podcast Index', 'https://podcastindex.org/podcast/8079440'],
+    [Rss, 'Подписаться по RSS', 'https://files.dhamma.gift/podcast/pli.xml'],
+    [YandexMusic, 'Слушать в Яндекс Музыке', 'https://music.yandex.ru/album/44624722'],
   ]}
 />
 
@@ -58,12 +58,12 @@ export const Show = ({cover, title, lang, badges}) => (
   title="Сутты и Виная Палийского канона"
   lang="Русский"
   badges={[
-    [YouTubeMusic, 'Listen on YouTube Music', 'https://www.youtube.com/playlist?list=PLY1n40Yg4a1o'],
-    [ApplePodcasts, 'Listen on Apple Podcasts', 'https://podcasts.apple.com/us/podcast/сутты-и-виная-палийского-канона/id6825337615'],
-    [AmazonMusic, 'Listen on Amazon Music', 'https://music.amazon.com/podcasts/e7de6ae9-f8ab-4cce-a33f-887680355adb'],
-    [PodcastIndex, 'Listen on Podcast Index', 'https://podcastindex.org/podcast/8079443'],
-    [Rss, 'Subscribe via RSS feed', 'https://files.dhamma.gift/podcast/ru.xml'],
-    [YandexMusicSoon, 'Coming soon to Yandex Music'],
+    [YouTubeMusic, 'Слушать в YouTube Music', 'https://www.youtube.com/playlist?list=PLY1n40Yg4a1o'],
+    [ApplePodcasts, 'Слушать в Apple Podcasts', 'https://podcasts.apple.com/us/podcast/сутты-и-виная-палийского-канона/id6825337615'],
+    [AmazonMusic, 'Слушать в Amazon Music', 'https://music.amazon.com/podcasts/e7de6ae9-f8ab-4cce-a33f-887680355adb'],
+    [PodcastIndex, 'Слушать в Podcast Index', 'https://podcastindex.org/podcast/8079443'],
+    [Rss, 'Подписаться по RSS', 'https://files.dhamma.gift/podcast/ru.xml'],
+    [YandexMusicSoon, 'Скоро в Яндекс Музыке'],
   ]}
 />
 
@@ -72,12 +72,12 @@ export const Show = ({cover, title, lang, badges}) => (
   title="Suttas and Vinaya of the Pali Canon"
   lang="Английский"
   badges={[
-    [YouTubeMusic, 'Listen on YouTube Music', 'https://www.youtube.com/playlist?list=PLJK1dkppMGjg'],
-    [ApplePodcasts, 'Listen on Apple Podcasts', 'https://podcasts.apple.com/us/podcast/suttas-and-vinaya-of-the-pali-canon/id6825338912'],
-    [AmazonMusic, 'Listen on Amazon Music', 'https://music.amazon.com/podcasts/8e33cb05-3488-4f4b-ba0e-30323067a8c4'],
-    [PodcastIndex, 'Listen on Podcast Index', 'https://podcastindex.org/podcast/8079442'],
-    [Rss, 'Subscribe via RSS feed', 'https://files.dhamma.gift/podcast/en.xml'],
-    [Spotify, 'Listen on Spotify', 'https://open.spotify.com/show/03BVbxuiraGTgNW29OPDk7'],
+    [YouTubeMusic, 'Слушать в YouTube Music', 'https://www.youtube.com/playlist?list=PLJK1dkppMGjg'],
+    [ApplePodcasts, 'Слушать в Apple Podcasts', 'https://podcasts.apple.com/us/podcast/suttas-and-vinaya-of-the-pali-canon/id6825338912'],
+    [AmazonMusic, 'Слушать в Amazon Music', 'https://music.amazon.com/podcasts/8e33cb05-3488-4f4b-ba0e-30323067a8c4'],
+    [PodcastIndex, 'Слушать в Podcast Index', 'https://podcastindex.org/podcast/8079442'],
+    [Rss, 'Подписаться по RSS', 'https://files.dhamma.gift/podcast/en.xml'],
+    [Spotify, 'Слушать в Spotify', 'https://open.spotify.com/show/03BVbxuiraGTgNW29OPDk7'],
   ]}
 />
 

@@ -18,20 +18,20 @@ import SiteLink from '@site/src/components/SiteLink';
 ### Охватываемые продукты
 
 **Сервисы Telegram**
-- Telegram-боты: [@Dhammagift_bot](https://t.me/dhammagift_bot) (основной
+- [Telegram-боты](/telegram-bot): [@Dhammagift_bot](https://t.me/dhammagift_bot) (основной
   бот для поиска по суттам и пали-словарю), [@Dgift_bot](https://t.me/dgift_bot)
   (короткое имя бота).
-- Мини-приложения Telegram: [поиск](http://t.me/dhammagift_bot/find),
-  [чтение](http://t.me/dhammagift_bot/read), [словарь](http://t.me/dhammagift_bot/dict), [Memo](http://t.me/dhammagift_bot/memo).
+- Мини-приложения Telegram: [поиск](https://t.me/dhammagift_bot/find),
+  [чтение](https://t.me/dhammagift_bot/read), [словарь](https://t.me/dhammagift_bot/dict), [Memo](https://t.me/dhammagift_bot/memo).
 
-**Приложения** (у каждого: PWA, Android, iOS и Windows)
-- **Dhamma.Gift** — <SiteLink to="/">PWA</SiteLink> · <SiteLink to="/apps?app=dg">Android</SiteLink> · [iOS](https://apps.apple.com/app/dhamma-gift/id6813706217) · [Windows](https://apps.microsoft.com/detail/9NK892G5P5GT)
-- **Dict.Dhamma.Gift** — [PWA](https://dict.dhamma.gift) · <SiteLink to="/apps?app=dict">Android</SiteLink> · [iOS](https://apps.apple.com/app/dict-dhamma-gift/id6816639947) · [Windows](https://apps.microsoft.com/detail/9P3B7HLRXXGC)
-- **Uposatha** (календарь упосатхи; в App Store и Microsoft Store — «Uposatha by the Suttas») — <SiteLink to="/uposatha-calendar">PWA</SiteLink> · <SiteLink to="/apps?app=uposatha">Android</SiteLink> · [iOS](https://apps.apple.com/app/uposatha-by-the-suttas/id6816601259) · [Windows](https://apps.microsoft.com/detail/9NMD1L6H52ZN)
+**Приложения** (у каждого: [PWA](/pwa), Android, iOS и Windows)
+- **[Dhamma.Gift](/dhamma-gift-app)** — <SiteLink to="/">PWA</SiteLink> · <SiteLink to="/apps?app=dg">Android</SiteLink> · [iOS](https://apps.apple.com/app/dhamma-gift/id6813706217) · [Windows](https://apps.microsoft.com/detail/9NK892G5P5GT)
+- **[Dict.Dhamma.Gift](/dictionary)** — [PWA](https://dict.dhamma.gift/ru) · <SiteLink to="/apps?app=dict">Android</SiteLink> · [iOS](https://apps.apple.com/app/dict-dhamma-gift/id6816639947) · [Windows](https://apps.microsoft.com/detail/9P3B7HLRXXGC)
+- **[Uposatha](/uposatha)** (календарь упосатхи; в App Store и Microsoft Store — «Uposatha by the Suttas») — <SiteLink to="/uposatha-calendar">PWA</SiteLink> · <SiteLink to="/apps?app=uposatha">Android</SiteLink> · [iOS](https://apps.apple.com/app/uposatha-by-the-suttas/id6816601259) · [Windows](https://apps.microsoft.com/detail/9NMD1L6H52ZN)
 
 Приложения работают онлайн и офлайн. Во всём, что описано в этой политике, приложение для iOS ведёт себя так же, как Android-версия.
 
-**Браузерные расширения**
+**[Браузерные расширения](/browser-extension)**
 - [Расширение для Chrome](https://chromewebstore.google.com/detail/dhammagift-search-and-wor/dnnogjdcmhbiobpnkhdbfnfjnjlikabd)
 - [Расширение для Firefox](https://addons.mozilla.org/en-US/firefox/addon/dhamma-gift/)
 - [Расширение для Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/dhammagift-search-and-wo/aokegkhdaijkikbdocanadeghllhfmhj)
@@ -49,13 +49,13 @@ import SiteLink from '@site/src/components/SiteLink';
 ### Облачная синхронизация (опционально)
 
 Эта функция включается на сайте и/или в PWA, Android- или iOS-приложении
-Dhamma.gift **только по желанию пользователя** для сохранения истории,
+Dhamma.gift **только по желанию пользователя** для [сохранения](/login) истории,
 избранного, прогресса чтения, подписок и настроек между устройствами.
 
 - **Инфраструктура** — данные хранятся во внешней облачной базе данных
   **Google Firebase**.
 - **Методы входа**:
-  - *Анонимный вход* — при использовании секретной фразы она хэшируется на
+  - *Анонимный вход* — при использовании секретной фразы она хешируется на
     вашем устройстве (SHA-256) перед отправкой. В базе хранится только
     анонимный идентификатор, исходная фраза не сохраняется.
   - *Google-аккаунт* — используется только ваш email для идентификации
@@ -65,8 +65,8 @@ Dhamma.gift **только по желанию пользователя** для
     пользователя Apple и email, который передаёт Apple (если выбрано «Скрыть
     e-mail», это анонимный адрес для пересылки, созданный Apple), и
     используем их только для идентификации сессии.
-- **Хранение данных** — сохраняются только ваши закладки (Favorites, включая цитаты для запоминания из Meditate & Memorize),
-  история поиска, прогресс чтения текстов, подписки «Ежедневного чтения» с отметками о прочитанном и ваши настройки (включая текст на странице Memo). Эти данные доступны исключительно
+- **Хранение данных** — сохраняются только ваши закладки (избранное, включая цитаты для запоминания из Meditate & Memorize),
+  история поиска, прогресс чтения текстов, подписки «Ежедневного чтения» с отметками о прочитанном и ваши настройки (включая текст на странице [Memo](/memo)). Эти данные доступны исключительно
   вам после авторизации.
 - **Удаление** — вы можете в любой момент полностью удалить все свои данные
   из облачной базы через кнопку «Удалить аккаунт и данные» в меню синхронизации.
@@ -76,7 +76,7 @@ Dhamma.gift **только по желанию пользователя** для
 Продукты обрабатывают только минимальные технические данные, необходимые
 для основной функциональности:
 
-- **Поиск** — передаются только поисковые запросы, ссылки на тексты или
+- **[Поиск](/search-guide)** — передаются только поисковые запросы, ссылки на тексты или
   выбранные слова для словаря. Как и любой запрос, они попадают в журналы
   веб-сервера вместе с вашим IP-адресом и хранятся там 14 дней.
 - **Синхронизация** — при использовании функции синхронизации хранится
@@ -112,7 +112,7 @@ Dhamma.gift **только по желанию пользователя** для
   У расширения нет аналитики и нет аккаунта.
 - **Telegram-бот** — чтобы помнить ваш выбор, бот хранит под вашим ID
   пользователя Telegram только язык интерфейса и город, сохранённый для списка
-  Упосатхи (`/uposatha reset` забывает город). Название города наш сервер
+  упосатхи (`/uposatha reset` забывает город). Название города наш сервер
   ищет в сервисе геокодирования Open-Meteo (geocoding-api.open-meteo.com),
   без вашего ID. Inline-запросы записываются в журнал бота вместе с ID
   пользователя; журнал хранится 30 дней, затем удаляется.
@@ -135,7 +135,7 @@ Dhamma.gift **только по желанию пользователя** для
 
 - <SiteLink to="/">dhamma.gift</SiteLink> / [dict.dhamma.gift](https://dict.dhamma.gift/)
   — для поиска и чтения.
-- **api.dhamma.gift** (и резервный api2.dhamma.gift) — голоса DG: получает
+- **api.dhamma.gift** (и резервный api2.dhamma.gift) — [голоса DG](/tts): получает
   текст, который читается вслух, а при ИИ-поиске — текст запроса. Здесь же
   работают MCP-сервер и API.
 - **files.dhamma.gift** — MP3-файлы текстов.
@@ -169,7 +169,7 @@ Dhamma.gift **только по желанию пользователя** для
   поэтому они видят и ваш IP-адрес. Это их сервис и их политика
   конфиденциальности.
 - **Google Fonts** (fonts.googleapis.com, fonts.gstatic.com) — шрифты на
-  некоторых страницах, например «Настройки» и Hatthipada. Их загружает ваш браузер,
+  некоторых страницах, например [«Настройки»](/settings) и Hatthipada. Их загружает ваш браузер,
   поэтому Google видит ваш IP-адрес.
 - **cdnjs.cloudflare.com** — скрипт для графиков на странице Hatthipada.
 - **ИИ-поиск** — только когда точный поиск ничего не нашёл или вы нажали
@@ -190,7 +190,7 @@ Dhamma.gift **только по желанию пользователя** для
   ключом приложение отправляет его в Google напрямую.
 
 Данные пользователей не передаются третьим сторонам для маркетинговых или
-иных целей.
+рекламных целей.
 
 ### Хранение данных
 
@@ -199,9 +199,9 @@ Dhamma.gift **только по желанию пользователя** для
   Поисковые запросы попадают только в журналы сервера (см. ниже).
 - **При синхронизации** — данные (история, избранное, прогресс чтения, подписки, настройки) хранятся
   в облачной базе Google до тех пор, пока пользователь не решит их удалить.
-- **Офлайн-библиотека** — выбранные вами тексты (обязательная Махасангити —
+- **[Офлайн-библиотека](../tech/offline-db.md)** — выбранные вами тексты (обязательная Махасангити —
   около 110 МБ загрузки и 290 МБ на устройстве; всё вместе — около 350 МБ и
-  1 ГБ) скачиваются с dhamma.gift и хранится только на вашем
+  1 ГБ) скачиваются с dhamma.gift и хранятся только на вашем
   устройстве. На сайте и в PWA загрузка начинается только по вашему
   согласию. Приложения для Android и iOS всегда спрашивают перед загрузкой,
   в том числе по Wi-Fi, и называют её размер; если вы отказались,

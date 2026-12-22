@@ -13,7 +13,7 @@ import TabItem from '@theme/TabItem';
 # Dhamma.Gift in your AI app
 
 Add Dhamma.Gift to Claude, ChatGPT, Gemini or Grok, and the assistant searches the Suttas and the Vinaya
-itself: it quotes the Pali line by line with translations and links each quote to its line in the reader.
+itself: it quotes the Pali line by line with translations and links each quote to its line in the [reader](/read).
 No account on Dhamma.Gift, no key, free.
 
 <div className="dg-ai-card">
@@ -105,6 +105,6 @@ In plain words, in any language. For example:
 </div>
 
 
-The assistant gets the texts from Dhamma.Gift: the Pali (Mahāsaṅgīti and five other editions), translations
-in many languages, search by words, phrases and regular expressions. What it can do there, tool by tool: [MCP server](/tech/mcp).
+The assistant gets the texts from Dhamma.Gift: the Pali (Mahāsaṅgīti and [five other editions](/compare)), translations
+in many languages, [search](/search-guide) by words, phrases and regular expressions. What it can do there, tool by tool: [MCP server](/tech/mcp).
 An assistant can still misread a text: check what it says against the lines it links.

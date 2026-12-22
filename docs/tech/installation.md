@@ -12,15 +12,15 @@ together make up one product:
 
 | Repository | What it is |
 |---|---|
-| [`dg-node`](https://github.com/dhammagift/dg-node) | The main site (Fastify): search, reader, the site's API and the MCP server |
+| [`dg-node`](https://github.com/dhammagift/dg-node) | The main site (Fastify): [search](/search-guide), [reader](/read), the site's API and the [MCP server](./mcp.md) |
 | [`dg-docs`](https://github.com/dhammagift/dg-docs) | This docs portal (Docusaurus, EN and RU) |
-| [`dg-apps`](https://github.com/dhammagift/dg-apps) | The apps: Dhamma.Gift, Uposatha and the Dictionary (Capacitor, Android and iOS). The DG app builds its UI from a `dg-node` checkout, nothing is copied by hand |
-| [`pali-tts`](https://github.com/dhammagift/pali-tts) | The voice service behind `api.dhamma.gift/api/tts`, and the Pāḷi pronunciation rules |
+| [`dg-apps`](https://github.com/dhammagift/dg-apps) | The apps: [Dhamma.Gift](/dhamma-gift-app), [Uposatha](/uposatha) and the [Dictionary](/dictionary) (Capacitor, Android and iOS). The DG app builds its UI from a `dg-node` checkout, nothing is copied by hand |
+| [`pali-tts`](https://github.com/dhammagift/pali-tts) | The [voice](/tts) service behind `api.dhamma.gift/api/tts`, and the Pāḷi pronunciation rules |
 | [`dg-php`](https://github.com/dhammagift/dg-php) (formerly `dg`) | The legacy PHP site — the source of assets (`assets/`), 4nt, the TTS player (`read/`) and old pages (`config/`, `login/`, `memo/`) that `dg-node` links to via symlinks |
 | [`offline-data`](https://github.com/dhammagift/offline-data) | The project's own translations (best ru/en translation, second opinion, AI translation) |
 | [`suttacentral/sc-data`](https://github.com/suttacentral/sc-data) | The external SuttaCentral repository — Pali texts and translations in Bilara format (not ours, public) |
 | [`dgift_bot`](https://github.com/dhammagift/dgift_bot) | The Telegram bot (Python) |
-| [`dictPlugin`](https://github.com/dhammagift/dictPlugin) | The browser extension (Chrome/Firefox/Safari) + userscript |
+| [`dictPlugin`](https://github.com/dhammagift/dictPlugin) | The [browser extension](/browser-extension) (Chrome/Firefox/Safari) + userscript |
 
 Only the site itself (`dg-node`) can be brought up fully automatically
 with one script — everything else (the legacy repo, the texts) it uses
@@ -157,7 +157,7 @@ PORT=3005 npm run start:fastify   # or anywhere else
 ### Under PM2
 
 ```bash
-pm2 start dg-fastify.js --name dg-fastify -i 2 --max-memory-restart 700M
+pm2 start dg-fastify.js --name dg-prod -i 2 --max-memory-restart 700M
 pm2 save
 ```
 

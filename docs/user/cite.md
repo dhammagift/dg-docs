@@ -8,7 +8,7 @@ slug: /cite
 
 ## The dataset
 
-The project's translation, the Pali segment by segment, the glossary with the places where the Suttas define each
+The project's translation, the Pali segment by segment, the [glossary](/glossary) with the places where the Suttas define each
 term, and the texts Principles by Suttas and Rationale are published as a dataset on
 [Zenodo](https://doi.org/10.5281/zenodo.23491473), [Hugging Face](https://huggingface.co/datasets/dhammagift/dg-dataset)
 and [GitHub](https://github.com/dhammagift/dg-dataset).

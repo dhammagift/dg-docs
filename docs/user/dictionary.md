@@ -69,7 +69,7 @@ dictionary on and off; on the site **Alt+A** does the same.
 
 ## Pick a dictionary mode and try it in the reader
 
-Below is a real reader page with Quick Settings open. In the "Dictionary"
+Below is a real [reader](/read) page with Quick Settings open. In the "Dictionary"
 block pick the language and the mode, then click any Pali word in the text. On
 the site Quick Settings open from the sliders icon in the search field or with
 **Alt+S**.
@@ -147,9 +147,9 @@ and it works offline there. Add a word to the address to open its page:
 
 - **On the left** — favorite and recent words. The clock button in the header
   hides and shows this column; on a phone it opens the list.
-- **Next to the word** — ☆ to favorites (Alt+Q), 🔊 read aloud (Alt+R), copy
+- **Next to the word** — ☆ to favorites (Alt+Q), 🔊 [read aloud](/tts) (Alt+R), copy
   the word and a link to it.
-- **Under the word** — how many texts and matches Dhamma.Gift search finds
+- **Under the word** — how many texts and matches Dhamma.Gift [search](/search-guide) finds
   for it, and **"Open on Dhamma.Gift"**, which runs that search (Alt+3 does
   the same). For a key term of the glossary, the Dhamma.Gift rendering and
   **Defined in:** — every sutta where the word is defined; where the Suttas
@@ -178,7 +178,7 @@ The menu (Alt+M) is one panel:
 
 Help (?, Alt+H) and Share are icons in the menu header. On
 dhamma.gift/dict the menu also has **Compass** (Alt+P) — the Dhamma.Gift quick
-window with the site's favorites and history, key suttas and Memo.
+window with the site's favorites and history, key suttas and [Memo](/memo).
 
 ### Offline dictionary
 
@@ -224,8 +224,8 @@ dictionaries and resources:
 | Alt+R | Read the word aloud |
 | Alt+T | Toggle theme |
 | Alt+− / Alt+= / Alt+0 | Smaller / larger / normal font size |
-| Alt+1 | Switch interface language (En/Ru) — or click «Pāḷi → En/Ru» next to the logo |
-| Alt+2 | Dhamma.Gift table of contents |
+| Alt+1 | Switch interface language (En/Ru) — or click "Pāḷi → En/Ru" next to the logo |
+| Alt+2 | Dhamma.Gift [table of contents](/toc) |
 | Alt+3 | This word in Dhamma.Gift search |
 
 ## The Dict.Dhamma.Gift app

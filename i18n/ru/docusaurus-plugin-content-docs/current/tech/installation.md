@@ -12,15 +12,15 @@ sidebar_position: 1
 
 | Репозиторий | Что это |
 |---|---|
-| [`dg-node`](https://github.com/dhammagift/dg-node) | Основной сайт (Fastify): поиск, ридер, API сайта и MCP-сервер |
+| [`dg-node`](https://github.com/dhammagift/dg-node) | Основной сайт (Fastify): [поиск](/search-guide), [ридер](/read), API сайта и [MCP-сервер](./mcp.md) |
 | [`dg-docs`](https://github.com/dhammagift/dg-docs) | Этот портал документации (Docusaurus, EN и RU) |
-| [`dg-apps`](https://github.com/dhammagift/dg-apps) | Приложения: Dhamma.Gift, Упосатха и Словарь (Capacitor, Android и iOS). Приложение DG собирает свой UI из чекаута `dg-node`, руками ничего не копируется |
-| [`pali-tts`](https://github.com/dhammagift/pali-tts) | Сервис голоса за `api.dhamma.gift/api/tts` и правила произношения пали |
+| [`dg-apps`](https://github.com/dhammagift/dg-apps) | Приложения: [Dhamma.Gift](/dhamma-gift-app), [Упосатха](/uposatha) и [Словарь](/dictionary) (Capacitor, Android и iOS). Приложение DG собирает свой UI из чекаута `dg-node`, руками ничего не копируется |
+| [`pali-tts`](https://github.com/dhammagift/pali-tts) | Сервис [голоса](/tts) за `api.dhamma.gift/api/tts` и правила произношения пали |
 | [`dg-php`](https://github.com/dhammagift/dg-php) (прежнее имя `dg`) | Легаси PHP-сайт — источник ассетов (`assets/`), 4nt, TTS-плеера (`read/`) и старых страниц (`config/`, `login/`, `memo/`), на которые `dg-node` ссылается симлинками |
 | [`offline-data`](https://github.com/dhammagift/offline-data) | Собственные переводы проекта (лучший ru/en перевод, второе мнение, AI-перевод) |
 | [`suttacentral/sc-data`](https://github.com/suttacentral/sc-data) | Внешний репозиторий SuttaCentral — пали-тексты и переводы в формате Bilara (не наш, публичный) |
 | [`dgift_bot`](https://github.com/dhammagift/dgift_bot) | Telegram-бот (Python) |
-| [`dictPlugin`](https://github.com/dhammagift/dictPlugin) | Браузерное расширение (Chrome/Firefox/Safari) + userscript |
+| [`dictPlugin`](https://github.com/dhammagift/dictPlugin) | [Браузерное расширение](/browser-extension) (Chrome/Firefox/Safari) + userscript |
 
 Только сам сайт (`dg-node`) можно поднять полностью автоматически одним
 скриптом — остальное (легаси-репо, тексты) он использует как внешние
@@ -156,7 +156,7 @@ PORT=3005 npm run start:fastify   # или любой другой
 ### Под PM2
 
 ```bash
-pm2 start dg-fastify.js --name dg-fastify -i 2 --max-memory-restart 700M
+pm2 start dg-fastify.js --name dg-prod -i 2 --max-memory-restart 700M
 pm2 save
 ```
 
