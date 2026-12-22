@@ -168,7 +168,7 @@ Not a word, but no other word either: BJT `dukekhana` (ja536:55.2), `dukakhahetu
 
 | Edition | Country, script | Where it stands |
 |---|---|---|
-| Cambodian Tipiṭaka (Buddhist Institute, Phnom Penh, 1929-1969) | Cambodia, Khmer | national; its Pali is typed for about a third of the volumes ([Silicon Wat](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription), CC0); SN 56.11, DN 22, MN 141 and SN 12.2 already compared; waiting for the rest of the typing |
+| Cambodian Tipiṭaka (Buddhist Institute, Phnom Penh, 1929-1969) | Cambodia, Khmer | national; its Pali is typed for about a third of the volumes ([Silicon Wat](https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription), CC0). On test.dhamma.gift as `km`, **a test edition, not complete**: the typed volumes (Vinaya, DN, MN 1-100, AN 1-5, part of the Abhidhamma) and, read from the scans, SN 22.1-102 and some suttas (SN 56.11, MN 141, AN 6.63 and others); most of SN, MN 101-152, AN 6-11 and the Khuddaka Nikāya are not there yet. An empty `km` line means the volume is not there yet, not that the Khmer edition lacks it. The text from the scans was checked against them by one reader: look at the scan before quoting it |
 | Lao Tipiṭaka | Laos, Lao | no printed Pali canon in digital form found yet (only a Lao translation from Thai); we are asking monks in Laos |
 | Thai edition of 1893 (King Chulalongkorn) | Thailand, Thai | the first printed Tipiṭaka, 39 volumes; a candidate |
 | Fifth Council (Mandalay, 1871, the Kuthodaw marble slabs) | Myanmar, Burmese | the older Burmese text; a candidate |
