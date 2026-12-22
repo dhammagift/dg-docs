@@ -102,10 +102,9 @@ anywhere.
 - **Context lines** — how many lines to show before/after a match, as a
   number rather than buttons — the same setting as "Context lines" in
   Quick Settings.
-- **Multiple words, any order** — visible in the UI, but honestly labeled
-  "not yet implemented server-side" — the toggle is disabled. Words at any
-  distance are already found with Quick Settings → **Several words** → In a
-  paragraph / Whole text.
+- **Several words** — how words typed together are found: In a row, In a
+  paragraph or In the whole text — the same setting as "Several words" in
+  Quick Settings.
 
 ## Dictionary
 
