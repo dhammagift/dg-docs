@@ -111,6 +111,7 @@ Errors of SuttaCentral's version, introduced by their edits; the printed edition
 | ➖ | no end lines or headings; the Jātaka verses only; no Netti or Peṭakopadesa |  |
 | ✅ | the Dhammakaya input lost the text from SN 12.66 §20 to SN 12.68 §4: read from the printed edition (Feer 1888, pp. 109-116), 138 lines | [sn12.66:13.10](https://dhamma.gift/sn12.66:13.10?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [sn12.67:1.1](https://dhamma.gift/sn12.67:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 | ✅ | end lines PTS does print (Apadāna, saṃyutta ends, Kathāvatthu, Parivāra) and a verse line ending in `samattā` stand in their own lines: 577 lines | [snp4.12:4.4](https://dhamma.gift/snp4.12:4.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [tha-ap100:8.1](https://dhamma.gift/tha-ap100:8.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
+| ✅ | words PTS prints with no space after a dash or a question mark (`āmantesi:-Tasmātiha`, `paṭisañcikkhati--kāya…`, `vā?kathaṃ`) set apart, each on its own line; false variants gone: 537 lines | [mn123:2.18](https://dhamma.gift/mn123:2.18?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1), [an4.121:6.2](https://dhamma.gift/an4.121:6.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1) |
 
 ### All editions
 

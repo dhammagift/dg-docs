@@ -112,6 +112,7 @@ import CompareDiff from '@site/static/img/help/compare-diff.png';
 | ➖ | нет строк-концовок и заголовков; Джатака только стихи; нет Нетти и Петакопадесы |  |
 | ✅ | во вводе Dhammakaya выпал текст с SN 12.66 §20 до SN 12.68 §4: прочитан с печатного издания (Feer 1888, с. 109-116), 138 строк | [sn12.66:13.10](https://dhamma.gift/sn12.66:13.10?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [sn12.67:1.1](https://dhamma.gift/sn12.67:1.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 | ✅ | концовки, которые PTS печатает (Ападана, концы самъютт, Катхаваттху, Паривара), и строка стиха на `samattā` стоят в своих строках: 577 строк | [snp4.12:4.4](https://dhamma.gift/snp4.12:4.4?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [tha-ap100:8.1](https://dhamma.gift/tha-ap100:8.1?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
+| ✅ | слова, которые PTS печатает без пробела после тире или знака вопроса (`āmantesi:-Tasmātiha`, `paṭisañcikkhati--kāya…`, `vā?kathaṃ`), разделены, каждое в своей строке; ложные разночтения ушли: 537 строк | [mn123:2.18](https://dhamma.gift/mn123:2.18?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru), [an4.121:6.2](https://dhamma.gift/an4.121:6.2?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1&lang=ru) |
 
 ### Все издания
 
