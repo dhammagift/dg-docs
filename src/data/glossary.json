@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-25",
   "source": {
     "sheetId": "1s7n7ogJhdtSIweVO9aad63_k7lWrZgyPRUFg34AobMg",
     "gid": "0",
@@ -2985,6 +2985,14 @@
             "sn45.122-126:1.9",
             "sn45.128-132:1.9",
             "sn45.134-138:1.9"
+          ]
+        },
+        {
+          "kind": "no formula",
+          "text": "vīthi (gopālaka: vīthiṁ jānāti = ariyaṁ aṭṭhaṅgikaṁ maggaṁ yathābhūtaṁ pajānāti)",
+          "refs": [
+            "an11.17:24.1",
+            "an11.17:24.2"
           ]
         }
       ],
@@ -6973,7 +6981,17 @@
           "mn127:14.1",
           "an3.70:18.10"
         ]
-      }
+      },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "bhikkhu asamayavimutto karaṇīyaṁ attano na samanupassati katassa vā paticayaṁ (devatā manomayaṁ kāyaṁ upapannā)",
+          "refs": [
+            "an11.13:10.3",
+            "an11.13:10.4"
+          ]
+        }
+      ]
     },
     {
       "id": "dhamma",
@@ -7103,6 +7121,14 @@
           "text": "dhaja (dhammo hi isinaṁ dhajo)",
           "refs": [
             "an4.48:5.3"
+          ]
+        },
+        {
+          "kind": "no formula",
+          "text": "dhūma (gopālaka: dhūmaṁ kattā = yathāsutaṁ yathāpariyattaṁ dhammaṁ vitthārena paresaṁ desetā hoti)",
+          "refs": [
+            "an11.17:21.1",
+            "an11.17:21.2"
           ]
         },
         {
@@ -12291,6 +12317,14 @@
           "refs": [
             "iti27:3.1"
           ]
+        },
+        {
+          "kind": "no formula",
+          "text": "atirekapūjā (gopālaka: usabhe atirekapūjāya pūjetā = therā … saṅghapitaro: tesu mettaṁ kāyakammaṁ … vacīkammaṁ … manokammaṁ paccupaṭṭhāpeti)",
+          "refs": [
+            "an11.17:27.1",
+            "an11.17:27.2"
+          ]
         }
       ],
       "forms": [
@@ -13301,6 +13335,21 @@
           "refs": [
             "sn35.245:9.10"
           ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "ekādasa nidhimukhāni",
+          "refs": []
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "agāraṁ ekādasa dvāraṁ āditte (ekādasa amatadvārāni)",
+          "refs": [
+            "an11.16:10.2",
+            "an11.16:10.3",
+            "an11.16:10.4",
+            "an11.16:10.5"
+          ]
         }
       ],
       "forms": [
@@ -14085,6 +14134,24 @@
           "pli-tv-bu-vb-pj4:4.1.17"
         ]
       },
+      "metaphors": [
+        {
+          "kind": "seyyathāpi",
+          "text": "kumbho nikkujjo vamateva udakaṁ, no vantaṁ paccāvamati",
+          "refs": [
+            "an11.13:11.2",
+            "an11.13:11.4"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "sukkhe tiṇadāye aggi mutto ḍahaññeva gacchati, no daḍḍhaṁ paccudāvattati",
+          "refs": [
+            "an11.13:11.3",
+            "an11.13:11.4"
+          ]
+        }
+      ],
       "forms": [
         "pahāna",
         "pahānañca",
@@ -14322,6 +14389,16 @@
       "pali": "pāmojja",
       "ru": "смягчённая-радость",
       "en": "softened-joy",
+      "metaphors": [
+        {
+          "kind": "no formula",
+          "text": "pīta (gopālaka: pītaṁ jānāti = labhati atthavedaṁ, labhati dhammavedaṁ, labhati dhammūpasaṁhitaṁ pāmojjaṁ)",
+          "refs": [
+            "an11.17:23.1",
+            "an11.17:23.2"
+          ]
+        }
+      ],
       "forms": [
         "pāmojja",
         "pāmojjassa",
@@ -20074,6 +20151,14 @@
             "sn47.51-62:1.1",
             "sn52.8:1.3"
           ]
+        },
+        {
+          "kind": "no formula",
+          "text": "gocara (gopālaka: gocarakusalo = cattāro satipaṭṭhāne yathābhūtaṁ pajānāti)",
+          "refs": [
+            "an11.17:25.1",
+            "an11.17:25.2"
+          ]
         }
       ],
       "forms": [
@@ -20550,6 +20635,18 @@
           "refs": [
             "an3.96:1.1",
             "an3.96:2.2"
+          ]
+        },
+        {
+          "kind": "seyyathāpi",
+          "text": "rukkho sākhāpalāsavipanno / sampanno (sīla → avippaṭisāra → pāmojja … vimuttiñāṇadassana)",
+          "refs": [
+            "an11.3:2.1",
+            "an11.3:4.1",
+            "an11.4:3.1",
+            "an11.4:5.1",
+            "an11.5:2.1",
+            "an11.5:4.1"
           ]
         }
       ],
@@ -24294,6 +24391,14 @@
           "refs": [
             "an3.128:6.3",
             "an3.128:6.4"
+          ]
+        },
+        {
+          "kind": "no formula",
+          "text": "āsāṭikā (gopālaka: āsāṭikaṁ hāretā = uppannaṁ kāmavitakkaṁ nādhivāseti pajahati vinodeti byantīkaroti anabhāvaṁ gameti)",
+          "refs": [
+            "an11.17:19.1",
+            "an11.17:19.2"
           ]
         }
       ],
