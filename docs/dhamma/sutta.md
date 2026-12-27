@@ -11,6 +11,7 @@ import SuttaLink from '@site/src/components/SuttaLink';
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
 import VijjaHatthipada from '@site/static/img/thumb/vijja-hatthipada-nobg.webp';
+import Mahapadesa from '@site/static/img/thumb/mahapadesa-nobg.webp';
 
 <head>
   <script type="application/ld+json">{"{\"@context\": \"https://schema.org\", \"@type\": \"Dataset\", \"name\": \"Dhamma.Gift: the Suttas read by the Suttas' own definitions\", \"description\": \"The Suttas define their own key terms: the question \\\"Katamañca, bhikkhave, X?\\\" (\\\"And what, monks, is X?\\\") is answered, and the answer closes with \\\"idaṁ vuccati, bhikkhave, X\\\". This dataset gives that reading as open data: the Pali root text with the Dhamma.Gift Russian translation segment by segment, the glossary of terms with the project's Russian and English renderings and, where the canon defines a term, the definition and the lines where it stands, and the Principles by the Suttas and the Rationale in English and Russian.\", \"url\": \"https://huggingface.co/datasets/dhammagift/dg-dataset\", \"sameAs\": [\"https://github.com/dhammagift/dg-dataset\", \"https://doi.org/10.5281/zenodo.23491473\"], \"identifier\": \"https://doi.org/10.5281/zenodo.23491473\", \"license\": \"https://creativecommons.org/licenses/by/4.0/\", \"isAccessibleForFree\": true, \"creator\": {\"@type\": \"Organization\", \"name\": \"Dhamma.Gift\", \"url\": \"https://dhamma.gift/\"}, \"inLanguage\": [\"pi\", \"ru\", \"en\"], \"keywords\": [\"Pali Canon\", \"Sutta\", \"Vinaya\", \"Pali\", \"parallel corpus\", \"glossary\", \"Buddhism\", \"translation\"], \"distribution\": [{\"@type\": \"DataDownload\", \"encodingFormat\": \"application/jsonl\", \"contentUrl\": \"https://huggingface.co/datasets/dhammagift/dg-dataset/resolve/main/data/parallel_pli_ru.jsonl\"}, {\"@type\": \"DataDownload\", \"encodingFormat\": \"application/jsonl\", \"contentUrl\": \"https://huggingface.co/datasets/dhammagift/dg-dataset/resolve/main/data/glossary.jsonl\"}]}"}</script>
@@ -18,7 +19,7 @@ import VijjaHatthipada from '@site/static/img/thumb/vijja-hatthipada-nobg.webp';
 
 # Dhamma Principles
 
-<img src={VijjaHatthipada} alt="Dhamma Principles" className="dg-hero-image" />
+<img src={Mahapadesa} alt="The Four Great References: the Sutta and the Vinaya as the measure" className="dg-hero-image" />
 
 <PageTools />
 
@@ -216,6 +217,8 @@ voice breaks his samādhi, and the next generation follows the example.
 <SuttaLink index={15}>Read →</SuttaLink>
 
 ## The four truths in depth — Hatthipada
+
+<img src={VijjaHatthipada} alt="The elephant's footprint" className="dg-hero-image" />
 
 As in <SiteLink to="/mn28:2.1?lang=en&hide=id">MN 28</SiteLink>: the footprints of all animals fit into the elephant's, and everything skilful fits into the four noble truths. <SiteLink to="/hatthipada/?lang=en">Hatthipada</SiteLink> shows how the suttas themselves define every word of the truths: click a word and its definitions open ("Katamā ca, bhikkhave, X?" … "idaṁ vuccati X"), their words click again, as deep as you go. Only the Pāḷi of the four nikāyas and the suttas' own formulas; the translation is a reference.
 
