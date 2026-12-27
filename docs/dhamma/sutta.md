@@ -10,7 +10,6 @@ import SuttaBrowser from '@site/src/components/SuttaBrowser';
 import SuttaLink from '@site/src/components/SuttaLink';
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
-import VijjaHatthipada from '@site/static/img/thumb/vijja-hatthipada-nobg.webp';
 import Mahapadesa from '@site/static/img/thumb/mahapadesa-nobg.webp';
 
 <head>
@@ -217,8 +216,6 @@ voice breaks his samādhi, and the next generation follows the example.
 <SuttaLink index={15}>Read →</SuttaLink>
 
 ## The four truths in depth — Hatthipada
-
-<img src={VijjaHatthipada} alt="The elephant's footprint" className="dg-hero-image" />
 
 As in <SiteLink to="/mn28:2.1?lang=en&hide=id">MN 28</SiteLink>: the footprints of all animals fit into the elephant's, and everything skilful fits into the four noble truths. <SiteLink to="/hatthipada/?lang=en">Hatthipada</SiteLink> shows how the suttas themselves define every word of the truths: click a word and its definitions open ("Katamā ca, bhikkhave, X?" … "idaṁ vuccati X"), their words click again, as deep as you go. Only the Pāḷi of the four nikāyas and the suttas' own formulas; the translation is a reference.
 

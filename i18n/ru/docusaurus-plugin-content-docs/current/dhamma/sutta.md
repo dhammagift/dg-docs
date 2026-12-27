@@ -10,7 +10,6 @@ import SuttaBrowser from '@site/src/components/SuttaBrowser';
 import SuttaLink from '@site/src/components/SuttaLink';
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
-import VijjaHatthipada from '@site/static/img/thumb/vijja-hatthipada-nobg.webp';
 import Mahapadesa from '@site/static/img/thumb/mahapadesa-nobg.webp';
 
 <head>
@@ -202,8 +201,6 @@ import Mahapadesa from '@site/static/img/thumb/mahapadesa-nobg.webp';
 следующее поколение перенимает увиденное. <SuttaLink index={15} />
 
 ## Четыре истины вглубь — Hatthipada
-
-<img src={VijjaHatthipada} alt="След слона" className="dg-hero-image" />
 
 Как в <SiteLink to="/mn28:2.1?lang=ru&hide=id">МН 28</SiteLink>: следы всех животных умещаются в след слона, так всё полезное умещается в четыре благородные истины. <SiteLink to="/hatthipada/?lang=ru">Hatthipada</SiteLink> показывает, как сами сутты определяют каждое слово истин: нажимаете на слово — открываются его определения из сутт («Katamā ca, bhikkhave, X?» … «idaṁ vuccati X»), в них снова нажимаются слова, и так сколько угодно глубоко. Только пали четырёх никай и формулы самих сутт; перевод — для справки.
 
