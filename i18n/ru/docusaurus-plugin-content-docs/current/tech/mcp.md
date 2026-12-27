@@ -25,7 +25,7 @@ https://api.dhamma.gift/mcp
 
 </div>
 
-Streamable HTTP, без входа, только чтение. Сервер есть в [официальном реестре MCP](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) под именем `gift.dhamma/pali-canon`, а также в каталогах [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) и [LobeHub](https://lobehub.com/mcp/dhammagift-dg-mcp), описание и установка — на [GitHub](https://github.com/dhammagift/dg-mcp); он также описан в [документации API](https://dhamma.gift/api-docs/).
+Streamable HTTP, без входа, только чтение. Есть в каталогах приложений [Claude](https://claude.ai/directory/connectors/dhamma-gift) и [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b212d0831e08191b3a0ddbc45d5f24b). Сервер есть в [официальном реестре MCP](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) под именем `gift.dhamma/pali-canon`, а также в каталогах [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) и [LobeHub](https://lobehub.com/mcp/dhammagift-dg-mcp), описание и установка — на [GitHub](https://github.com/dhammagift/dg-mcp); он также описан в [документации API](https://dhamma.gift/api-docs/).
 
 ## 2. Добавьте его в своё приложение
 
@@ -57,12 +57,20 @@ Streamable HTTP, без входа, только чтение. Сервер ес
 </TabItem>
 <TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
 
+1. Откройте [**Dhamma.Gift в ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6b212d0831e08191b3a0ddbc45d5f24b) и войдите, если попросит.
+2. Нажмите **Connect**. Ни аккаунт, ни ключ не нужны; есть и на бесплатном тарифе.
+3. Начните **новый чат** и выберите **Dhamma.Gift** в меню **+**.
+
+<details>
+<summary>Если страница не открылась: добавить вручную</summary>
+
 1. Откройте [chatgpt.com](https://chatgpt.com) в браузере и войдите.
 2. **Settings → Plugins** (или сразу [chatgpt.com/plugins](https://chatgpt.com/plugins)), затем **Browse directory**.
 3. **Add** (вверху справа) → **Custom MCP server**. Name: **Dhamma.Gift**.
 4. Connection: **Server URL**, адрес выше. Authentication: **No authentication**.
 5. Подтвердите и добавьте.
-6. Начните **новый чат** и выберите **Dhamma.Gift** в меню **+**.
+
+</details>
 
 </TabItem>
 <TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
