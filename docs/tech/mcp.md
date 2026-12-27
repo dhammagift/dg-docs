@@ -25,7 +25,7 @@ https://api.dhamma.gift/mcp
 
 </div>
 
-Streamable HTTP, no login, read-only. Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also in the catalogs [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) and [LobeHub](https://lobehub.com/mcp/dhammagift-dg-mcp), source and setup on [GitHub](https://github.com/dhammagift/dg-mcp); described in the [API docs](https://dhamma.gift/api-docs/).
+Streamable HTTP, no login, read-only. In the app directories of [Claude](https://claude.ai/directory/connectors/dhamma-gift) and [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b212d0831e08191b3a0ddbc45d5f24b). Listed in the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=gift.dhamma) as `gift.dhamma/pali-canon`; also in the catalogs [Glama](https://glama.ai/mcp/connectors/gift.dhamma/pali-canon) and [LobeHub](https://lobehub.com/mcp/dhammagift-dg-mcp), source and setup on [GitHub](https://github.com/dhammagift/dg-mcp); described in the [API docs](https://dhamma.gift/api-docs/).
 
 ## 2. Add it to your app
 
@@ -57,12 +57,20 @@ Added once on the web, it also works in the Claude apps for phone and desktop. I
 </TabItem>
 <TabItem value="chatgpt" label="ChatGPT" attributes={{className: 'dg-app-chatgpt'}}>
 
+1. Open [**Dhamma.Gift in ChatGPT**](https://chatgpt.com/plugins/plugin_asdk_app_6b212d0831e08191b3a0ddbc45d5f24b) and sign in if it asks.
+2. Press **Connect**. No account or key is needed; the free plan has it too.
+3. Start a **new chat** and choose **Dhamma.Gift** in the **+** menu.
+
+<details>
+<summary>If that page does not open: add it by hand</summary>
+
 1. Open [chatgpt.com](https://chatgpt.com) in a browser and sign in.
 2. **Settings → Plugins** (or [chatgpt.com/plugins](https://chatgpt.com/plugins)), then **Browse directory**.
 3. **Add** (top right) → **Custom MCP server**. Name: **Dhamma.Gift**.
 4. Connection: **Server URL**, the address above. Authentication: **No authentication**.
 5. Confirm and add it.
-6. Start a **new chat** and choose **Dhamma.Gift** in the **+** menu.
+
+</details>
 
 </TabItem>
 <TabItem value="gemini" label="Gemini" attributes={{className: 'dg-app-gemini'}}>
