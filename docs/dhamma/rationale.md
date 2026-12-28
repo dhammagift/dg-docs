@@ -8,8 +8,11 @@ sidebar_label: Rationale
 
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
+import AniDrum from '@site/static/img/thumb/ani-drum-nobg.webp';
 
 # Rationale
+
+<img src={AniDrum} alt="SN 20.7: the drum repaired peg by peg until only the pegs were left" className="dg-hero-image" />
 
 <PageTools />
 
