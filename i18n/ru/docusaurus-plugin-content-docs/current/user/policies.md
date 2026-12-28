@@ -282,6 +282,9 @@ Dhamma.gift использует
   с разрешения автора (1 декабря 2026). Текст дословный, только разнесён по строкам; его введение, примечания и
   сокращения — на [его странице](https://dhamma.gift/assets/texts/harvey.html), каждое примечание со ссылкой на свою строку.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
+- **Джон Келли, Сью Сойер, Виктория Яреам**: DN 31, по документу с
+  [Access to Insight](http://www.accesstoinsight.org/tipitaka/dn/dn.31.0.ksw0.html), только бесплатно, на его условиях
+  использования; они приведены полностью в [KELLY-SAWYER-YAREHAM-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/KELLY-SAWYER-YAREHAM-LICENSE.md). Текст только разнесён по строкам.
 
 ### Всё остальное — бесплатно и только для некоммерческого использования
 

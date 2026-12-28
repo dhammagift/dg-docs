@@ -278,6 +278,9 @@ Details, file by file:
   author's permission (1 December 2026). The text is verbatim, only cut onto the lines; his introduction, notes and
   abbreviations are on [his page](https://dhamma.gift/assets/texts/harvey.html), each note linked to its line.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
+- **John Kelly, Sue Sawyer, Victoria Yareham**: DN 31, derived from the document at
+  [Access to Insight](http://www.accesstoinsight.org/tipitaka/dn/dn.31.0.ksw0.html), free of charge only, under its terms of
+  use, given in full in [KELLY-SAWYER-YAREHAM-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/KELLY-SAWYER-YAREHAM-LICENSE.md). The text is only cut onto the lines.
 
 ### Everything else — free, non-commercial use only
 
