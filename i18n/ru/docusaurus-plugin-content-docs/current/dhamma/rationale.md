@@ -8,8 +8,11 @@ sidebar_label: Обоснование
 
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
+import Phenapinda from '@site/static/img/thumb/albumart-samadhi-nobg.webp';
 
 # Обоснование
+
+<img src={Phenapinda} alt="СН 22.95: образ как комок пены, чувствование как пузырь, сознавание как мираж, составляющие как ствол банана, распознавание как фокус" className="dg-hero-image" />
 
 <PageTools />
 
