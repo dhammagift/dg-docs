@@ -295,6 +295,10 @@ Details, file by file:
 Materials created by the Dhamma.gift project are distributed under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
+A translation signed **ed. o** has been edited by the project according to its [Principles](/principles): the
+edits are ours, not the translator's. In English these are the translations by **Bhikkhu Sujato** and **Bhikkhu
+Brahmali**; their originals stay in the public domain and can be opened in the reader too.
+
 All other texts are published here with the permission of their authors and
 publishers, for **free, non-commercial use only**; the rights remain with
 them:
