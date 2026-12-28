@@ -236,6 +236,10 @@ adapt them freely, including commercially, with no permission needed. This
 includes the Thai translation of the Bhikkhunī Pātimokkha by **Jayasāro
 Bhikkhu**. See [SuttaCentral licensing](https://suttacentral.net/licensing).
 
+The English Dhammapada by **Eugene Watson Burlingame** (1921) is in the public domain
+because of its age; the text is from the [digital edition](https://ancient-buddhist-texts.net/English-Texts/Sentences-of-the-Law/index.htm)
+by Ānandajoti Bhikkhu.
+
 ### Other Pali editions: each under its own license
 
 Dhamma.gift uses several
@@ -299,8 +303,8 @@ All other texts are published here with the permission of their authors and
 publishers, for **free, non-commercial use only**; the rights remain with
 them:
 
-- English translations by **Ṭhānissaro Bhikkhu** — see
-  [dhammatalks.org](https://www.dhammatalks.org/);
+- English translations by **Ṭhānissaro Bhikkhu**, the Mahāvagga of the Vinaya together
+  with **Khematto Bhikkhu** — see [dhammatalks.org](https://www.dhammatalks.org/);
 - Russian translations by **A. Ya. Syrkin**, **V. N. Toporov** and the other
   translators credited on each text;
 - edited versions of those Russian translations, prepared by the project.
