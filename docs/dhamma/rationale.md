@@ -8,8 +8,11 @@ sidebar_label: Rationale
 
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
+import Phenapinda from '@site/static/img/thumb/albumart-samadhi-nobg.webp';
 
 # Rationale
+
+<img src={Phenapinda} alt="SN 22.95: image like a lump of foam, feeling like a bubble, cognition like a mirage, constituents like a plantain trunk, recognition like a magic trick" className="dg-hero-image" />
 
 <PageTools />
 
