@@ -8,11 +8,8 @@ sidebar_label: Обоснование
 
 import SiteLink from '@site/src/components/SiteLink';
 import PageTools from '@site/src/components/PageTools';
-import AniDrum from '@site/static/img/thumb/ani-drum-nobg.webp';
 
 # Обоснование
-
-<img src={AniDrum} alt="СН 20.7: барабан, который чинили колышек за колышком, пока от него не остались одни колышки" className="dg-hero-image" />
 
 <PageTools />
 
