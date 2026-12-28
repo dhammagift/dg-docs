@@ -239,6 +239,11 @@ Bilara) — палийские тексты и переводы — переда
 чьего-либо разрешения. Сюда входит и тайский перевод Бхиккхуни-патимоккхи
 **Джаясаро Бхиккху**. См. [лицензирование SuttaCentral](https://suttacentral.net/licensing).
 
+Английский перевод Дхаммапады **Юджина Уотсона Бёрлингейма** (1921) находится в
+общественном достоянии за давностью; текст взят из
+[электронного издания](https://ancient-buddhist-texts.net/English-Texts/Sentences-of-the-Law/index.htm)
+Анандаджоти Бхиккху.
+
 ### Другие издания Палийского канона: у каждого своя лицензия
 
 Dhamma.gift использует
@@ -282,6 +287,13 @@ Dhamma.gift использует
   с разрешения автора (1 декабря 2026). Текст дословный, только разнесён по строкам; его введение, примечания и
   сокращения — на [его странице](https://dhamma.gift/assets/texts/harvey.html), каждое примечание со ссылкой на свою строку.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
+- **Джон Келли, Сью Сойер, Виктория Яреам**: DN 31, по документу с
+  [Access to Insight](http://www.accesstoinsight.org/tipitaka/dn/dn.31.0.ksw0.html), только бесплатно, на его условиях
+  использования; они приведены полностью в [KELLY-SAWYER-YAREHAM-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/KELLY-SAWYER-YAREHAM-LICENSE.md). Текст только разнесён по строкам.
+- **Анандаджоти Бхиккху**: его переводы с сайта [Ancient Buddhist Texts](https://ancient-buddhist-texts.net/),
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ru), с указанием автора: Ānandajoti Bhikkhu
+  ([его условия](https://ancient-buddhist-texts.net/Miscellaneous/Copyright-Notice.htm)). Здесь они разнесены по
+  строкам. Всё, что сделано на их основе, остаётся под той же лицензией.
 
 ### Всё остальное — бесплатно и только для некоммерческого использования
 
@@ -292,8 +304,8 @@ Dhamma.gift использует
 **бесплатно и только для некоммерческого использования**; права на них
 остаются за правообладателями:
 
-- английские переводы **Тханиссаро Бхиккху** — см.
-  [dhammatalks.org](https://www.dhammatalks.org/);
+- английские переводы **Тханиссаро Бхиккху**, Махавагга Винаи — вместе с
+  **Кхематто Бхиккху**, см. [dhammatalks.org](https://www.dhammatalks.org/);
 - русские переводы **А. Я. Сыркина**, **В. Н. Топорова** и других
   переводчиков, указанных при каждом тексте;
 - отредактированные проектом версии этих русских переводов.

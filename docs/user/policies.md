@@ -236,6 +236,10 @@ adapt them freely, including commercially, with no permission needed. This
 includes the Thai translation of the Bhikkhunī Pātimokkha by **Jayasāro
 Bhikkhu**. See [SuttaCentral licensing](https://suttacentral.net/licensing).
 
+The English Dhammapada by **Eugene Watson Burlingame** (1921) is in the public domain
+because of its age; the text is from the [digital edition](https://ancient-buddhist-texts.net/English-Texts/Sentences-of-the-Law/index.htm)
+by Ānandajoti Bhikkhu.
+
 ### Other Pali editions: each under its own license
 
 Dhamma.gift uses several
@@ -278,6 +282,13 @@ Details, file by file:
   author's permission (1 December 2026). The text is verbatim, only cut onto the lines; his introduction, notes and
   abbreviations are on [his page](https://dhamma.gift/assets/texts/harvey.html), each note linked to its line.
   [HARVEY-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/HARVEY-LICENSE.md).
+- **John Kelly, Sue Sawyer, Victoria Yareham**: DN 31, derived from the document at
+  [Access to Insight](http://www.accesstoinsight.org/tipitaka/dn/dn.31.0.ksw0.html), free of charge only, under its terms of
+  use, given in full in [KELLY-SAWYER-YAREHAM-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/KELLY-SAWYER-YAREHAM-LICENSE.md). The text is only cut onto the lines.
+- **Ānandajoti Bhikkhu**: his translations from [Ancient Buddhist Texts](https://ancient-buddhist-texts.net/),
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), attribution Ānandajoti Bhikkhu
+  ([his copyright notice](https://ancient-buddhist-texts.net/Miscellaneous/Copyright-Notice.htm)). Here they are cut
+  onto the lines. What is made from them stays under the same license.
 
 ### Everything else — free, non-commercial use only
 
@@ -288,8 +299,8 @@ All other texts are published here with the permission of their authors and
 publishers, for **free, non-commercial use only**; the rights remain with
 them:
 
-- English translations by **Ṭhānissaro Bhikkhu** — see
-  [dhammatalks.org](https://www.dhammatalks.org/);
+- English translations by **Ṭhānissaro Bhikkhu**, the Mahāvagga of the Vinaya together
+  with **Khematto Bhikkhu** — see [dhammatalks.org](https://www.dhammatalks.org/);
 - Russian translations by **A. Ya. Syrkin**, **V. N. Toporov** and the other
   translators credited on each text;
 - edited versions of those Russian translations, prepared by the project.
