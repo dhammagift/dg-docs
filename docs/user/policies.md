@@ -281,11 +281,19 @@ Details, file by file:
 - **John Kelly, Sue Sawyer, Victoria Yareham**: DN 31, derived from the document at
   [Access to Insight](http://www.accesstoinsight.org/tipitaka/dn/dn.31.0.ksw0.html), free of charge only, under its terms of
   use, given in full in [KELLY-SAWYER-YAREHAM-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/KELLY-SAWYER-YAREHAM-LICENSE.md). The text is only cut onto the lines.
+- **Ānandajoti Bhikkhu**: his translations from [Ancient Buddhist Texts](https://ancient-buddhist-texts.net/),
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), attribution Ānandajoti Bhikkhu
+  ([his copyright notice](https://ancient-buddhist-texts.net/Miscellaneous/Copyright-Notice.htm)). Here they are cut
+  onto the lines. What is made from them stays under the same license.
 
 ### Everything else — free, non-commercial use only
 
 Materials created by the Dhamma.gift project are distributed under
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+A translation signed **ed. o** has been edited by the project according to its [Principles](/principles): the
+edits are ours, not the translator's. In English these are the translations by **Bhikkhu Sujato** and **Bhikkhu
+Brahmali**; their originals stay in the public domain and can be opened in the reader too.
 
 All other texts are published here with the permission of their authors and
 publishers, for **free, non-commercial use only**; the rights remain with

@@ -285,11 +285,19 @@ Dhamma.gift использует
 - **Джон Келли, Сью Сойер, Виктория Яреам**: DN 31, по документу с
   [Access to Insight](http://www.accesstoinsight.org/tipitaka/dn/dn.31.0.ksw0.html), только бесплатно, на его условиях
   использования; они приведены полностью в [KELLY-SAWYER-YAREHAM-LICENSE.md](https://github.com/dhammagift/offline-data/blob/main/dhammagift/translation/en_other/KELLY-SAWYER-YAREHAM-LICENSE.md). Текст только разнесён по строкам.
+- **Анандаджоти Бхиккху**: его переводы с сайта [Ancient Buddhist Texts](https://ancient-buddhist-texts.net/),
+  [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ru), с указанием автора: Ānandajoti Bhikkhu
+  ([его условия](https://ancient-buddhist-texts.net/Miscellaneous/Copyright-Notice.htm)). Здесь они разнесены по
+  строкам. Всё, что сделано на их основе, остаётся под той же лицензией.
 
 ### Всё остальное — бесплатно и только для некоммерческого использования
 
 Материалы, созданные проектом Dhamma.gift, распространяются по лицензии
 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ru).
+
+Подпись **ред. o** (в английских переводах **ed. o**) означает, что перевод отредактирован проектом по его
+[Принципам](/principles): правки наши, а не переводчика. Из английских это переводы **Бхиккху Суджато** и **Бхиккху
+Брахмали**; их исходные тексты остаются в общественном достоянии, и их тоже можно открыть в ридере.
 
 Остальные тексты публикуются здесь с разрешения их авторов и издателей,
 **бесплатно и только для некоммерческого использования**; права на них
