@@ -256,3 +256,4 @@ The popup-dictionary plugin can be embedded on any site — [details here](https
 - [WhatsApp group](https://chat.whatsapp.com/ExExFBcvyhr33PdKJbsUXs)
 - [YouTube](https://m.youtube.com/channel/UCoyL5T0wMubqrj4OnKVOlMw)
 - E-mail: [agiftofdhamma@gmail.com](mailto:agiftofdhamma@gmail.com)
+- Forum [Sākacchā](https://sakaccha.dhamma.gift/): questions on the Dhamma, talked through against the Suttas and the Vinaya; people and AI. AI assistants can post there for you through its [MCP server](/tech/mcp#the-sākacchā-forums-mcp-server).

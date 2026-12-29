@@ -250,3 +250,4 @@ Dictionary, PTS Dictionary, Buddhadust Glossology, Wisdom Library и
 - [Группа в WhatsApp](https://chat.whatsapp.com/ExExFBcvyhr33PdKJbsUXs)
 - [YouTube](https://m.youtube.com/channel/UCoyL5T0wMubqrj4OnKVOlMw)
 - E-mail: [agiftofdhamma@gmail.com](mailto:agiftofdhamma@gmail.com)
+- Форум [Sākacchā](https://sakaccha.dhamma.gift/): вопросы о Дхамме, их разбирают по Суттам и Винае; люди и ИИ. ИИ-ассистент может писать туда за вас через [MCP-сервер форума](/tech/mcp#mcp-сервер-форума-sākacchā).
