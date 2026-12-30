@@ -10,7 +10,6 @@ import Spotify from '@site/static/img/buttons/podcast-spotify.png';
 import YouTubeMusic from '@site/static/img/buttons/podcast-youtube-music.png';
 import ApplePodcasts from '@site/static/img/buttons/podcast-apple-podcasts.png';
 import YandexMusic from '@site/static/img/buttons/podcast-yandex-music.png';
-import YandexMusicSoon from '@site/static/img/buttons/podcast-yandex-music-soon.png';
 import AmazonMusic from '@site/static/img/buttons/podcast-amazon-music.png';
 import PodcastIndex from '@site/static/img/buttons/podcast-podcast-index.png';
 import Rss from '@site/static/img/buttons/podcast-rss.png';
@@ -63,7 +62,7 @@ export const Show = ({cover, title, lang, badges}) => (
     [AmazonMusic, 'Слушать в Amazon Music', 'https://music.amazon.com/podcasts/e7de6ae9-f8ab-4cce-a33f-887680355adb'],
     [PodcastIndex, 'Слушать в Podcast Index', 'https://podcastindex.org/podcast/8079443'],
     [Rss, 'Подписаться по RSS', 'https://files.dhamma.gift/podcast/ru.xml'],
-    [YandexMusicSoon, 'Скоро в Яндекс Музыке'],
+    [YandexMusic, 'Слушать в Яндекс Музыке', 'https://music.yandex.ru/album/45800045'],
   ]}
 />
 
