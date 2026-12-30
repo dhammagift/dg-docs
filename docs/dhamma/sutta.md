@@ -235,7 +235,7 @@ relevant line:
   { label: 'MN 103', desc: 'If the meaning (attha) does not agree, it is worth sorting out, even at the cost of some friction.', src: '/mn103:11.2?lang=en&hide=id' },
   { label: 'AN 4.3', desc: 'Praising or blaming without examining first is a failing; examination comes before judgment.', src: '/an4.3:1.3?lang=en&hide=id' },
   { label: 'AN 2.24', desc: 'Presenting a discourse of explicit meaning as needing interpretation — a source of mistranslation.', src: '/an2.24:1.3?lang=en&hide=id' },
-  { label: 'AN 2.25', desc: 'The reverse: presenting what needs interpretation as already definitive.', src: '/an2.25:1.3?lang=en&hide=id' },
+  { label: 'AN 2.25', desc: 'The two who do not misrepresent the Tathāgata: what needs interpreting is presented as needing it, the explicit as explicit.', src: '/an2.25:1.3?lang=en&hide=id' },
   { label: 'AN 2.23', desc: 'Two ways to misrepresent the Realized One: ascribing a meaning he did not state, or denying one he did.', src: '/an2.23:1.3?lang=en&hide=id' },
   { label: 'AN 4.42', desc: 'Four ways of answering a question — not every question deserves a flat yes/no.', src: '/an4.42:1.3?lang=en&hide=id' },
   { label: 'SN 20.7 — Āṇi', desc: 'Memorized texts get distorted over time, like a drum repaired peg by peg.', src: '/sn20.7:1.2?lang=en&hide=id' },

@@ -17,6 +17,6 @@ import SiteLink from '@site/src/components/SiteLink';
 
 - **[Дхамма](/sutta)** — сутта-критерии, на которых основан проект, принципы перевода и обоснование.
 - **[Помощь пользователю](/key-features)** — ключевые возможности и как пользоваться [мультитулом](/multitool), [поиском](/search-guide), [ридером](/read), [настройками](/settings), [оглавлением (TOC)](/toc), [озвучкой (TTS)](/tts), [входом](/login), [Мемо](/memo) и другими инструментами.
-- **Приложения** — Dhamma.Gift, [Dict.Dhamma.Gift](/dictionary) и [Uposatha](/uposatha) для Android, iOS и Windows, все на одной странице: <SiteLink to="/apps">/apps</SiteLink>. См. также [Приложение Dhamma.Gift](/dhamma-gift-app) и [PWA](/pwa).
+- **Приложения** — Dhamma.Gift, [Dict.Dhamma.Gift](/dictionary) и [Uposatha](/uposatha) для Android, iOS и Windows: Google Play и App Store на <SiteLink to="/apps">/apps</SiteLink>, Microsoft Store — на странице каждого приложения. См. также [Приложение Dhamma.Gift](/dhamma-gift-app) и [PWA](/pwa).
 - **Технические детали** — [запуск DG у себя](/installation), [офлайн-база](./tech/offline-db.md), [MCP-сервер](./tech/mcp.md) и [Voice API](./tech/voice-api.md). Для ИИ-инструментов: <SiteLink to="/llms.txt">/llms.txt</SiteLink> и <SiteLink to="/llms-full.txt">/llms-full.txt</SiteLink>.
 - **API** — см. <SiteLink to="/api-docs/">/api-docs/</SiteLink>, справочник Swagger для разработчиков и Дхамма тех-энтузиастов.

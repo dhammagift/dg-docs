@@ -88,6 +88,9 @@ pauses at most 180. One such request counts as ten against the per-minute limit.
   with attribution.
 - `dg`, `dgru`, `dgen`: all rights reserved; only on the Dhamma.Gift website and apps, anything else
   with prior written permission (see Terms of use above).
+- `puriso`: trained by Dhamma.Gift in Piper from the `ruslan` voice (RUSLAN corpus, CC BY-NC-SA 4.0) on clips of
+  Supertonic's voice M1 ([Supertone/supertonic](https://huggingface.co/Supertone/supertonic), OpenRAIL): non-commercial use only,
+  with attribution.
 - `priyamvada`, `alan`, `kathleen`, `irina`: [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices),
   each under its own licence.
 

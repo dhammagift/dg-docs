@@ -218,7 +218,7 @@ For some texts, an **MP3:** line under the text (for example **MP3: Pali ·
 English**) gives the whole sutta as one file, in Pāḷi and in the
 translation, read by the DG voices; hover the translation link to see the
 translator. The Vinaya's two Vibhaṅgas have audio as well:
-Pāḷi for 347 rules and Russian for 34.
+Pāḷi and English for 347 rules, Russian for 34.
 
 ## MP3 for the Memo page
 
