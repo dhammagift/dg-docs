@@ -208,6 +208,7 @@ Play — это отдельная функция, подробнее в [Гол
 - **Buddhadust** (buddhadust.net) — **BJT VRI MS05**: перевод Майкла Олдса
   на английский, где он есть.
 - **Digital Pali Reader** — **SR VRI**, тайское и мьянманское издания.
+- **84000.org** — **SR**, издание Siam Rath и его тайский перевод, вся сутта целиком.
 - **Tipitaka.lk** — **BJT**, Будда Джаянти Типитака.
 - **SuttaCentral** — **MS**.
 - **The Buddha's Words** (thebuddhaswords.net) — **MS**, где текст там есть.

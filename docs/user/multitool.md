@@ -25,6 +25,8 @@ resources, study materials, and utilities: **Read Pāḷi**, **External**
 (other Pali editions), **Subscriptions**, **AI & Dicts**, **Materials**,
 **Tools**, **Favorites, history, subscriptions** and **Help**.
 
+Above the tiles, **Continue: SN 56.11** takes you back to the last text you read, at the same line.
+
 Some of what the tiles hold:
 
 - **External** — **S.4nt.org** (also at s.dhamma.gift) shows the Thai,

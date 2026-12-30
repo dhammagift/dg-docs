@@ -61,7 +61,9 @@ Search covers the Mahāsaṅgīti text and the variant readings collated from
 the other editions: Thai (Siam Rath), Sri Lankan (BJT), Burmese (VRI) and the
 PTS (**With variant readings** in Quick Settings, on by default). A word read
 differently in another edition is found too, and with **Show variants** on the
-result shows the Mahāsaṅgīti line with the readings for it.
+result shows the Mahāsaṅgīti line with the readings for it. Words that stand only in the other editions'
+headings are found too (`suttantapiṭak`). When a word is found only in the variants while **Show variants** is
+off, the header says so ("Only in the variants: 28 texts · Show") and shows them on a press.
 
 ## Basics
 
