@@ -30,7 +30,8 @@ Logging in (any of the three ways) on a device that already has its own history 
 favorites shows a choice:
 
 - **Merge Data** — keep what's already on this device and add the cloud data
-  on top of it.
+  on top of it; what was read, starred and subscribed to here goes to the cloud
+  and to your other devices too, with its own dates (the newest 400 history entries).
 - **Overwrite from Cloud** — wipe this device's data and pull down the cloud copy
   instead.
 

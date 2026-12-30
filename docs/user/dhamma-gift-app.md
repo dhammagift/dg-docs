@@ -45,7 +45,7 @@ reader ([Search](/search-guide)). In the [reader](/read): a text beside its
 translation, reading modes, Pāli in other scripts. Tap a Pāli word — the
 [dictionary](/dictionary) opens, offline too. Tap a paragraph — it is read
 aloud ([Voice](/tts)). The app opens where you left off: the last search, a
-text, the contents or [Memo](/memo) (Settings → On start, open).
+text at the line you were reading, the contents or [Memo](/memo) (Settings → On start, open).
 
 ## Built into the phone
 

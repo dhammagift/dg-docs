@@ -36,6 +36,8 @@ highlighted.
 - **Controls** — Play/Pause, previous/next sentence.
 - **Navigation** — pause, click a Pali sentence to highlight it, press Play
   to resume from there.
+- **Lock screen** — the notification and the lock screen show the line being read and, under it, the
+  text's name. The screen may go off while the DG voice or Google reads; the system voice keeps it on.
 - **Mode** — what is read: Pāḷi / Pāḷi + translation / translation /
   translation + Pāḷi.
 - **Speed** — the speed button opens a slider with presets; the default
@@ -96,6 +98,9 @@ with no network, on the [reader](/read) and on the Memo page. The 🗑 icon dele
 The English and Russian voices download a shared pronunciation module with
 the first of them. While a DG voice is reading online, the player itself
 offers **Listen offline · Download** with the voice's size; × hides the offer.
+Several voices can be chosen at once: they download one after another in the same queue as the
+[offline library](../tech/offline-db.md), go on after a reload and, in the current apps, with the app minimised.
+Progress and cancel are in the voice list and in [Settings](/settings) beside the library.
 
 :::warning[Cūḷa DG and Yojanāni DG voices: all rights reserved]
 The **Cūḷa DG** and **Yojanāni DG** voices are made from recordings of real people's voices. All rights

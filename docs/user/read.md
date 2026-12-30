@@ -210,6 +210,7 @@ has small plates with the Pali editions it gives:
 - **Buddhadust** (buddhadust.net) — **BJT VRI MS05**: Michael Olds'
   translation into English, where he has one.
 - **Digital Pali Reader** — **SR VRI**, Thai and Burmese editions.
+- **84000.org** — **SR**, the Siam Rath edition and its Thai translation, the whole sutta.
 - **Tipitaka.lk** — **BJT**, the Buddha Jayanti Tipiṭaka.
 - **SuttaCentral** — **MS**.
 - **The Buddha's Words** (thebuddhaswords.net) — **MS**, where it has the text.
