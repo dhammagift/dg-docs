@@ -31,11 +31,11 @@ Dhamma.gift — это набор связанных инструментов в
   [`что ведёт к долгой жизни`](https://dhamma.gift/ru/?q=что%20ведёт%20к%20долгой%20жизни) — AN 5.125. Это предположения по смыслу: сверяйте найденное с текстом.
   См. [Поиск](/search-guide).
 - **Словарь пали по Суттам и Винае.** Определения и сравнения из Сутт и Винаи для любого слова; для 800
-  ключевых терминов — их определение дословно и все строки, где оно дано, с переводом Dhamma.Gift;
+  ключевых терминов — перевод Dhamma.Gift, для 500 из них — определение из Сутт дословно и все строки, где оно дано;
   рядом DPD, PTS и санскритские словари. См.
   [Словарь](/dictionary).
-- **Английский перевод Тханиссаро Бхиккху построчно рядом с пали** — 1400+ сутт SN, AN, MN, Iti, Ud, Snp, Thag и
-  Thig; на SuttaCentral этого перевода нет. См. [Ридер](/read).
+- **Английский перевод Тханиссаро Бхиккху построчно рядом с пали** — 1400+ сутт DN, MN, SN, AN, Dhp, Khp, Iti, Ud,
+  Snp, Thag и Thig; на SuttaCentral этого перевода нет. См. [Ридер](/read).
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center', margin: '1rem 0'}}>
   <span style={{flex: '1 1 150px', maxWidth: '200px'}}><a href="https://apps.apple.com/app/dhamma-gift/id6813706217"><img src="/assets/img/buttons/appstore-cta.png" alt="Скачать в App Store" style={{width: '100%', display: 'block'}} /></a></span>
@@ -75,7 +75,8 @@ tipitaka.theravada.su и s.dhamma.gift (тайское издание, BJT и CS
 <img src="/assets/img/dgsanhkalogo.png" alt="Логотип Dhamma.Gift Read" style={{float: 'left', marginRight: '15px', maxWidth: '96px'}} />
 
 - Построчный пали с русским переводом и ещё на 24 языках: АН, ДН, МН, СН, КН
-  (Снп, Уд, Ити, Дхп, Тхаг, Тхиг) и Виная-Вибханга (на русский переведена частично).
+  (Снп, Уд, Ити, Дхп, Тхаг, Тхиг) и вся Виная: Патимоккха, Вибханга, Кхандхака, Паривара
+  (на русский переведена частично).
 - Всплывающий по клику [словарь](/dictionary): сначала определение ключевого
   термина из Сутт и Винаи и перевод Dhamma.Gift, за ними краткие значения
   DPD (на русском или английском); работает и без интернета.
@@ -101,7 +102,7 @@ tipitaka.theravada.su и s.dhamma.gift (тайское издание, BJT и CS
   [Горячие клавиши](/hotkeys).
 - **Внешние ссылки** — меню над текстом (и ещё раз в его конце)
   открывает то же место на 4NT (s.dhamma.gift), Buddhadust, Digital Pali Reader,
-  Tipitaka.lk, SuttaCentral и The Buddha's Words.
+  84000.org, Tipitaka.lk, SuttaCentral, The Buddha's Words и Theravada.ru.
 
 <div style={{clear: 'both'}} />
 
@@ -168,8 +169,8 @@ tipitaka.theravada.su и s.dhamma.gift (тайское издание, BJT и CS
 <img src="/assets/svg/dg-logo-dark.svg" alt="Логотип Dict.Dhamma.Gift" style={{float: 'left', marginRight: '15px', maxWidth: '96px'}} />
 
 Словарь пали по Суттам и Винае, удобный и на телефоне: для 800 ключевых
-терминов — определение из Сутт и Винаи и все строки, где оно дано, с
-переводом Dhamma.Gift; затем, в порядке страницы,
+терминов — перевод Dhamma.Gift, для 500 из них — определение из Сутт и Винаи и
+все строки, где оно дано; затем, в порядке страницы,
 [DPD](https://digitalpalidictionary.github.io/) (Digital Pāḷi Dictionary),
 Sutta-Vinaya Definitions and Similes (определения и сравнения из Сутт и Винаи для любого слова), Gandhari
 Dictionary, PTS Dictionary, Buddhadust Glossology, Wisdom Library и

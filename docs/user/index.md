@@ -31,10 +31,10 @@ editions of the Canon at once, with the differences highlighted.
   [`what leads to a long life`](https://dhamma.gift/?q=what%20leads%20to%20a%20long%20life) AN 5.125. These are guesses by meaning: check them against the text. See
   [Search](/search-guide).
 - **A Pali dictionary by the Suttas and the Vinaya.** Definitions and similes from the Suttas and the Vinaya for any word;
-  for 800 key terms, their definition word for word and every line where it is given, with the
-  Dhamma.Gift rendering; DPD, PTS and Sanskrit dictionaries beside it. See [Dictionary](/dictionary).
-- **Thanissaro Bhikkhu's English beside the Pali, line by line** — 1,400+ suttas of SN, AN, MN, Iti, Ud, Snp,
-  Thag and Thig, a translation SuttaCentral does not have. See [Reader](/read).
+  for 800 key terms the Dhamma.Gift rendering, for 500 of them the Suttas' definition word for word and every
+  line where it is given; DPD, PTS and Sanskrit dictionaries beside it. See [Dictionary](/dictionary).
+- **Thanissaro Bhikkhu's English beside the Pali, line by line** — 1,400+ suttas of DN, MN, SN, AN, Dhp, Khp,
+  Iti, Ud, Snp, Thag and Thig, a translation SuttaCentral does not have. See [Reader](/read).
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center', margin: '1rem 0'}}>
   <span style={{flex: '1 1 150px', maxWidth: '200px'}}><a href="https://apps.apple.com/app/dhamma-gift/id6813706217"><img src="/assets/img/buttons/appstore-cta.png" alt="Download on the App Store" style={{width: '100%', display: 'block'}} /></a></span>
@@ -74,7 +74,8 @@ s.dhamma.gift (the Thai, BJT and CST editions side by side). See
 <img src="/assets/img/dgsanhkalogo.png" alt="Dhamma.Gift Read logo" style={{float: 'left', marginRight: '15px', maxWidth: '96px'}} />
 
 - Line-by-line Pali with an English translation, and 24 more languages: AN, DN,
-  MN, SN, KN (Snp, Ud, Iti, Dhp, Thag, Thig) and the Vinaya Vibhaṅga.
+  MN, SN, KN (Snp, Ud, Iti, Dhp, Thag, Thig) and the whole Vinaya: Pātimokkha,
+  Vibhaṅga, Khandhaka, Parivāra.
 - A click-to-look-up popup [dictionary](/dictionary): the definition of a key term
   from the Suttas and the Vinaya and the Dhamma.Gift rendering first, DPD's short
   meanings (English or Russian) after it; offline too.
@@ -100,7 +101,7 @@ s.dhamma.gift (the Thai, BJT and CST editions side by side). See
   [Keyboard shortcuts](/hotkeys).
 - **External links** — the menu above the text (and again at its end)
   opens the same passage on 4NT (s.dhamma.gift), Buddhadust, Digital Pali Reader,
-  Tipitaka.lk, SuttaCentral and The Buddha's Words.
+  84000.org, Tipitaka.lk, SuttaCentral and The Buddha's Words.
 
 <div style={{clear: 'both'}} />
 
@@ -173,8 +174,8 @@ See [Offline library](../tech/offline-db.md).
 <img src="/assets/svg/dg-logo-dark.svg" alt="Dict.Dhamma.Gift logo" style={{float: 'left', marginRight: '15px', maxWidth: '96px'}} />
 
 A Pali dictionary by the Suttas and the Vinaya, built for phones and tablets
-too: for 800 key terms, the definition from the Suttas and the Vinaya and every line where it is
-given, with the Dhamma.Gift rendering; then, in the page's order,
+too: for 800 key terms the Dhamma.Gift rendering, for 500 of them the definition from the Suttas and the
+Vinaya and every line where it is given; then, in the page's order,
 [DPD](https://digitalpalidictionary.github.io/) (Digital Pāḷi Dictionary),
 Sutta-Vinaya Definitions and Similes (definitions and similes from the Suttas and the Vinaya for any word), the
 Gandhari Dictionary, PTS Dictionary, Buddhadust Glossology, Wisdom Library and

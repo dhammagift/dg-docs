@@ -31,7 +31,7 @@ directory on every host: test and production each have their own.
 ## What the library is
 
 A copy of the server's `dg.db` with every language, minus the rows of the translators in
-`OFFLINE_EXCLUDED_TRANSLATORS` (`ai`, `bw` and one shown on the test site only): those stay on the server, in neither the texts nor the
+`OFFLINE_EXCLUDED_TRANSLATORS` (`ai`, `bw`): those stay on the server, in neither the texts nor the
 index. The copy is rebuilt from `dg.db` with the same schema and rowids and its own FTS index, not
 cut down with `DELETE` + `VACUUM`. Its `build_id` is the hash of its own content.
 

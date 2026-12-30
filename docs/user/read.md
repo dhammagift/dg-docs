@@ -68,8 +68,8 @@ A mode isn't tied to one fixed language — "Devanagari", for instance,
 shows Pali in whichever script you've selected (see below) alongside the
 Latin transliteration, not literally the Devanagari script only.
 
-Translations come in 25 languages. For Thai, Mahachula (DN 1–34,
-MN 1–76) comes first, then Siam Rath.
+Translations come in 25 languages. For Thai, Mahachula (DN, MN, SN, AN,
+Ud, Iti, Snp) comes first, then Siam Rath.
 
 ## Pali editions
 
@@ -82,8 +82,8 @@ Mahāsaṅgīti 2005 (**MS05**) and Pali Text Society (**PTS**): one of them, or
 - **Plates.** In the Compare mode by lines each translation line starts with a quiet plate with the translator's
   short name (**Suj**, **Tns**, **O** — the project's own translation), the editions' plates in capitals
   (**MS**, **BJT**). The line above the text names what is shown: `Pāḷi MS Trn: o from Pali`.
-- **A speaker on every title line.** 🔈 next to the Pali title reads the Pali, next to a translation's title
-  that translation, next to an edition's title that edition, down the whole text. The **Voice** item of a
+- **A speaker on every title line.** 🔈 next to the Pali title reads the Pali, next to each translation's title
+  that translation, down the whole text. The **Voice** item of a
   line's menu reads the text of that line's column too. See [Voice / TTS](/tts).
 - **Pāḷi / translation on and off** (the pill at the bottom right, **Alt+Z**) keeps the line you are reading
   where it is on the screen.
@@ -141,8 +141,8 @@ The burger menu (☰) has **−** and **+** buttons for the text size, from
 [Settings](/settings)), **Alt+0** goes back to 100 %. The line you are
 reading stays where it was on the screen.
 
-The starting size follows the device: 100 % on a computer, 110 % on a phone,
-120 % on a tablet. In the [Dhamma.Gift app](/dhamma-gift-app) a two-finger
+The menu shows 100 % on every device, but the base follows the device: on a phone the text is 10 % larger
+than on a computer, on a tablet 20 %. In the [Dhamma.Gift app](/dhamma-gift-app) a two-finger
 pinch changes the text size in the reader and in the search results.
 
 ## Dictionary

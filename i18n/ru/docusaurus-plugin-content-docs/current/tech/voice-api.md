@@ -88,6 +88,9 @@ new Audio('data:audio/mp3;base64,' + (await r.json()).audioContent).play();
   с указанием авторства.
 - `dg`, `dgru`, `dgen`: все права защищены; только на сайте и в приложениях Dhamma.Gift, остальное — с
   предварительного письменного разрешения (см. «Условия использования» выше).
+- `puriso`: обучен Dhamma.Gift в Piper из голоса `ruslan` (корпус RUSLAN, CC BY-NC-SA 4.0) на записях
+  мужского голоса M1 из Supertonic ([Supertone/supertonic](https://huggingface.co/Supertone/supertonic), OpenRAIL): только некоммерческое
+  использование, с указанием источника.
 - `priyamvada`, `alan`, `kathleen`, `irina`: [rhasspy/piper-voices](https://huggingface.co/rhasspy/piper-voices),
   у каждого своя лицензия.
 

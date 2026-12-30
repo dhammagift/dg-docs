@@ -56,7 +56,7 @@ anywhere.
 
 ## General
 
-- **Interface language** — English, Russian or Thai: menus and labels
+- **Interface language** — English or Russian: menus and labels
   (doesn't affect text languages).
 - **Theme** — light / dark / auto. **Alt+T**. (Stored in
   `localStorage.theme` — the same key this Help site itself uses for its
@@ -71,8 +71,8 @@ anywhere.
 
 ## Reading
 
-- **Reading languages** — far more than just English and Russian: 25
-  languages with a text count for each. The first one
+- **Reading languages** — far more than just English and Russian: 33
+  languages, 25 of them with a text count. The first one
   picked is your primary language, and how many you pick determines the
   reader's display mode (see [Reading modes](/read#reading-modes)); drag
   the chips to reorder them.
@@ -153,7 +153,7 @@ Mahāsaṅgīti with the variant readings of all editions. See
 | Key | Action |
 |---|---|
 | Alt+S | Open/close Quick Settings (the sliders icon next to search) |
-| Alt+Shift+S | Open/close this full Settings page |
+| Alt+Shift+S | Open this full Settings page (Esc closes it) |
 | Alt+F, Alt+Shift+F or Ctrl+Shift+F (Cmd+Shift+F on Mac) | Find on page; plain Ctrl+F stays the browser's own find bar |
 | Alt+Z | Languages in turn: Pali and translation → Pali only → translation only |
 | Alt+T | Theme |

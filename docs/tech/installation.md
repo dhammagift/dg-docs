@@ -157,32 +157,15 @@ PORT=3005 npm run start:fastify   # or anywhere else
 ### Under PM2
 
 ```bash
-pm2 start dg-fastify.js --name dg-prod -i 2 --max-memory-restart 700M
+pm2 start dg-fastify.js --name dg-prod
 pm2 save
 ```
 
-Two things are worth knowing before doing that.
+One process (PM2's fork mode) is enough, and that is how dhamma.gift runs: `node:sqlite` is
+synchronous, so the searches run in worker threads — two for the first page of results, two for the
+rest — and a heavy search (`ana`, ~3,000 texts) no longer holds up anyone else's query. A dead worker
+falls back to a run in the main process.
 
-**PM2 spawns cluster workers with its own Node, not the one on your `PATH`.**
-If the PM2 daemon was started under an older Node, every worker dies the
-instant it reaches `require('node:sqlite')` — and because PM2 pipes a cluster
-worker's output through IPC, it dies before anything reaches the log, so you
-get an endless restart loop with empty log files. Fork mode hides the problem,
-since it launches a fresh `node` from `PATH`. Check with
-`ls -l /proc/$(pgrep -f 'God Daemon')/exe`; fix by pointing the `PATH` in
-`/etc/systemd/system/pm2-root.service` at a current Node, then
-`systemctl daemon-reload && pm2 save && pm2 update`.
-
-**Set a memory ceiling.** Each worker holds its own copy of the
-transliteration runtime and settles around 550–600 MB under load, so two
-workers on a 4 GB machine is comfortable and three is not. `max_memory_restart`
-restarts a worker that grows past the limit while the other keeps serving.
-
-Clustering is worth it because a heavy search occupies the event loop for its
-whole duration — `node:sqlite` is synchronous and the enrichment is CPU-bound
-JavaScript. On a single process a cheap query issued during a heavy one waits
-for it (measured: 0.07 s alone, 2.2 s behind a `dukkha` search); with two
-workers it is answered immediately.
 
 ## Telegram bot (`dgift_bot`)
 

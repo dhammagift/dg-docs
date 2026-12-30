@@ -38,14 +38,14 @@ There are three national editions: SR, BJT, VRI. MS05 and MS are derived from th
   your own Compare settings stay as they were.
 - The **Compare** [reader](/read) mode (**Alt+Shift+2**) shows by default every edition, a translation in your main language and
   the differences. What you change there (editions, lines or columns, translators, differences) is kept.
-- Choose the editions in [Settings](/settings) or the reader's quick settings. In columns (**Alt+C**), a column's
+- Choose the editions in [Settings](/settings) (Editions in the reader) or in the Translations window (**⋮⋮** on the Pāḷi / En pill). In columns (**Alt+C**), a column's
   name (**▾**) opens a menu to put another edition or a translation in it, and **−** / **+** remove or add a column.
 - The **Differences** switch highlights where an edition departs from the reading of the national editions shown
   (SR, BJT, VRI): their majority decides, any two outweigh the third. With no majority (two shown that differ, or all three
   different) Siam Rath weighs most, then Buddha Jayanti, then Chaṭṭha Saṅgāyana, and the lighter one is marked. MS05, MS and PTS are marked where they differ from it but do not vote. With one
   national edition shown, it is the reference; with none, every edition shown votes.
 
-<img src={CompareDiff} alt="SN 56.11 in Buddha Jayanti, Chaṭṭha Saṅgāyana and Siam Rath with Differences on" style={{maxWidth: 'min(720px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
+<img src={CompareDiff} alt="SN 56.11 in Siam Rath, Buddha Jayanti and Chaṭṭha Saṅgāyana, line by line, with Differences on" style={{maxWidth: 'min(720px, 100%)', display: 'block', margin: '0 auto 1.5rem'}} />
 
 Try it: [sn56.11](https://dhamma.gift/sn56.11?mode=multi&editions=th,bjt,my,mso,ms,pts&diff=1).
 
