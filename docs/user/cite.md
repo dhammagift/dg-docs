@@ -43,6 +43,7 @@ copies it at once (see [Reading](/read)).
 - **Chicago (note):** Dhamma.Gift, SN 56.11:4.2, Russian translation, https://dhamma.gift/sn56.11:4.2?lang=ru (accessed November 14, 2026).
 - **MLA:** "SN 56.11:4.2." *Dhamma.Gift*, dhamma.gift/sn56.11:4.2?lang=ru. Accessed 14 Nov. 2026.
 - **APA:** Dhamma.Gift. (n.d.). *SN 56.11:4.2* [Russian translation]. Retrieved November 14, 2026, from https://dhamma.gift/sn56.11:4.2?lang=ru
+- **GOST (Russian publications):** Dhamma.Gift. SN 56.11:4.2, русский перевод. https://dhamma.gift/sn56.11:4.2?lang=ru (дата обращения: 14.11.2026).
 
 Name the Pali edition when you quote the Pali: the Mahāsaṅgīti (MS) by default, or the one picked in the reader
 (SR, BJT, VRI, MS05, PTS).

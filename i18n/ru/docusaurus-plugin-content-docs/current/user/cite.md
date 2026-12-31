@@ -40,7 +40,10 @@ BibTeX:
 **✦** → **Поделиться** (где нет системного окна, ссылка копируется); правый клик или долгое нажатие на **✦** сразу
 копирует её (см. [Чтение](/read)).
 
-> Dhamma.Gift. SN 56.11:4.2, русский перевод. https://dhamma.gift/sn56.11:4.2?lang=ru (дата обращения: 14.11.2026).
+- **Chicago (note):** Dhamma.Gift, SN 56.11:4.2, Russian translation, https://dhamma.gift/sn56.11:4.2?lang=ru (accessed November 14, 2026).
+- **MLA:** "SN 56.11:4.2." *Dhamma.Gift*, dhamma.gift/sn56.11:4.2?lang=ru. Accessed 14 Nov. 2026.
+- **APA:** Dhamma.Gift. (n.d.). *SN 56.11:4.2* [Russian translation]. Retrieved November 14, 2026, from https://dhamma.gift/sn56.11:4.2?lang=ru
+- **ГОСТ:** Dhamma.Gift. SN 56.11:4.2, русский перевод. https://dhamma.gift/sn56.11:4.2?lang=ru (дата обращения: 14.11.2026).
 
 Цитируя пали, называйте издание: по умолчанию Махасангити (MS), или то, что выбрано в ридере (SR, BJT, VRI, MS05, PTS).
 
