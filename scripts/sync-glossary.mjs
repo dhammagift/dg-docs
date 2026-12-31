@@ -75,6 +75,7 @@ async function addForms(terms, previous) {
   }
   const byBase = new Map();
   for (const [form, headwords] of Object.entries(i2h)) {
+    if (!form.trim()) continue; // DPD's index has an empty form under the phrases: it made forms [""] of 31 terms
     for (const hw of headwords) {
       if (hw.endsWith(' (DG)')) continue; // the glossary's own entries the dictionary job added
       const base = norm(hw.replace(/\s+\d+(\.\d+)?$/, ''));
