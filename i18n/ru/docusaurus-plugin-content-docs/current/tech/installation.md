@@ -28,7 +28,8 @@ sidebar_position: 1
 [WSL](https://learn.microsoft.com/windows/wsl/install)):
 
 ```bash
-git clone --depth 1 https://github.com/dhammagift/dg-node.git && dg-node/scripts/start.sh
+git clone --depth 1 https://github.com/dhammagift/dg-node.git &&
+  dg-node/scripts/start.sh
 ```
 
 Затем откройте [http://localhost:3000](http://localhost:3000). При первом запуске всё ставится само: минута-две на быстром

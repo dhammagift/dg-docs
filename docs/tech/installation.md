@@ -28,7 +28,8 @@ On Linux or macOS, with **git** and **curl** (on Windows, the same inside
 [WSL](https://learn.microsoft.com/windows/wsl/install)):
 
 ```bash
-git clone --depth 1 https://github.com/dhammagift/dg-node.git && dg-node/scripts/start.sh
+git clone --depth 1 https://github.com/dhammagift/dg-node.git &&
+  dg-node/scripts/start.sh
 ```
 
 Then open [http://localhost:3000](http://localhost:3000). The first start installs everything by itself: a minute or
