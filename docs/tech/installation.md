@@ -22,150 +22,101 @@ together make up one product:
 | [`dgift_bot`](https://github.com/dhammagift/dgift_bot) | The Telegram bot (Python) |
 | [`dictPlugin`](https://github.com/dhammagift/dictPlugin) | The [browser extension](/browser-extension) (Chrome/Firefox/Safari) + userscript |
 
-Only the site itself (`dg-node`) can be brought up fully automatically
-with one script — everything else (the legacy repo, the texts) it uses
-as external data, wired in via symlinks (see `CLAUDE.md` → "Prod: paths
-and symlinks"), not as npm dependencies.
+## Your own site, one command
 
-## The site (`dg-node`) — from nothing to a running server
-
-Requires **Node.js 22.5 or newer**, **npm** and
-**git**. The version floor is not a preference: the server reads its search
-database through `node:sqlite`, which only exists from 22.5 on. `setup.sh`
-checks this first and stops with a clear message rather than letting it fail
-later.
+On Linux or macOS, with **git** and **curl** (on Windows, the same inside
+[WSL](https://learn.microsoft.com/windows/wsl/install)):
 
 ```bash
-git clone https://github.com/dhammagift/dg-node.git
-cd dg-node
-./scripts/setup.sh     # a few minutes, mostly cloning the texts
-./scripts/start.sh     # → http://localhost:3000
+git clone --depth 1 https://github.com/dhammagift/dg-node.git && dg-node/scripts/start.sh
 ```
 
-That is the whole thing. `setup.sh` does, in one pass:
+Then open [http://localhost:3000](http://localhost:3000). The first start installs everything by itself: a minute or
+two on a fast connection, about 650 MB to download and 2 GB on disk. The search, the reader, all the editions and
+translations, the Uposatha calendar and these docs run on your machine.
 
-1. Sparse-clones three external repositories next to `dg-node` — by
-   default into `../dg-data/`:
-   - `suttacentral/sc-data` (`sc_bilara_data/`, `structure/`) — Pali texts
-   - `dhammagift/offline-data` (`dhammagift/`) — the project's translations
-   - `dhammagift/dg` (`assets/`, `4nt/`, `config/`, `login/`, `memo/`,
-     `read/`) — legacy assets
-2. Rebuilds the symlinks `siteroot/{assets,4nt,config,login,memo,read}`
-   and `siteroot/data/{suttacentral.net,dhammagift}` so they point at the
-   fresh clones (the same thing CI does, just without `sudo` or system
-   paths — this version is meant for a regular dev machine).
-3. `npm install` in the `dg-node` root.
-4. Clones the built docs portal (the `dist` branch of
-   [`dg-docs`](https://github.com/dhammagift/dg-docs)) into `dg-docs/`,
-   so `/docs` works right away.
-5. `npm run build-search-db` — **`dg.db`, the SQLite/FTS5 corpus the
-   production server reads.** Around 1 GB and a minute or two; this is the
-   slow step.
-6. `node test-search-db.js` — asserts the freshly built database is sane
-   before you ever start the server.
+| | |
+|---|---|
+| Start it again | `dg-node/scripts/start.sh` |
+| Stop it | `Ctrl+C` |
+| Another port | `PORT=3005 dg-node/scripts/start.sh` |
+| Update | `cd dg-node && git pull && scripts/setup.sh` |
+| Remove it | delete the folders `dg-node` and `dg-data` |
 
-Safe to re-run: already-cloned repositories are left alone (unless
-`--force` is passed), symlinks are just rebuilt, the databases are rebuilt
-from scratch.
+What stays with dhamma.gift: the [voice](/tts) comes from `api.dhamma.gift`, and signing in and the search by meaning need
+the site's own keys.
 
-`DATA_DIR=/other/path ./scripts/setup.sh` — if you'd rather not clone
-next to `dg-node`.
+## Your own translations {#my-translations}
 
-Check it works:
+Put your files into `dg-node/my-translations/` and start the site again. They appear in the reader, in the list of
+translations and in the search, beside the others; a new language works too. Take a file out, and it is gone at the next start.
 
-```
-http://localhost:3000/search?q=kacchapa&scope=dhamma&langs=ru,en
-http://localhost:3000/dn22:1.1
+The format is SuttaCentral's (Bilara): one JSON file per text, named *text*`_translation-`*language*`-`*translator*`.json`, for
+example `dn22_translation-en-anna.json`:
+
+```json
+{
+  "dn22:1.1": "So I have heard. ",
+  "dn22:1.2": "At one time the Buddha was staying in the land of the Kurus… "
+}
 ```
 
-### Which server is running
+- The line numbers are those of the Pāḷi text on the site. A line you have not translated is simply left out.
+- The translator's name takes Latin letters and digits; it has to be one the site does not have yet for that text.
+- Folders inside are fine. Another place: `DG_MY_TRANSLATIONS=/path/to/folder dg-node/scripts/start.sh`.
+- What could not be taken, and why, is printed at the start.
 
-`dg-fastify.js` is production — run under pm2 as `dg-prod`.
+## What the installation does
 
-| | Engine | Start | Default port |
-|---|---|---|---|
-| `dg-fastify.js` | Fastify, SQLite FTS5 (`dg.db`) | `./scripts/start.sh`, `npm start`, or `npm run start:fastify` | 3000 |
-| `unused/dg-light.js` | Express, searches by shelling out to `grep` — **legacy, unused in prod** | `npm run start:express` | 3001 |
+`scripts/start.sh` runs `scripts/setup.sh` the first time. It changes nothing outside the two folders and needs no `sudo`:
 
-`scripts/start.sh` launches the first one — it is what production serves.
-`dg-light.js` is kept only for reference; nothing requires() it and it isn't
-kept in sync with the client anymore.
+1. **Node.js.** The server needs 22.5 or newer (`node:sqlite`). If the machine has none, an official build goes into
+   `dg-node/.node/`.
+2. **npm packages.**
+3. **The older files** the site still uses (icons, styles, scripts) from
+   [`dg-php`](https://github.com/dhammagift/dg-php), into `dg-data/` beside `dg-node`. `DATA_DIR=/other/path` puts them elsewhere.
+4. **`dg.db`**, the texts, the translations and the search index: the same build dhamma.gift runs on, checked by its
+   sum. A broken-off download goes on where it stopped.
+5. **These docs**, the built pages from the `dist` branch of `dg-docs`, for `/docs`.
 
-The docs portal (what you're reading now) is its own repository,
-[`dg-docs`](https://github.com/dhammagift/dg-docs), built in two locales:
+Run `scripts/setup.sh` again at any time: what is there is left alone, and the database is replaced if there is a newer one.
+
+On Debian and Ubuntu the rarer scripts (beyond Devanāgarī, Thai and the other common ones) need `sudo apt install python3-venv`.
+
+### On a server
+
+```bash
+cd dg-node && scripts/setup.sh
+pm2 start scripts/start.sh --name dg && pm2 save
+```
+
+One process is enough: the searches run in worker threads, so a heavy one does not hold up the others. 2 GB of memory will do.
+
+## The search database (`dg.db`)
+
+All the texts are in one SQLite file with a full-text index, and the server (`dg-fastify.js`) reads nothing else. It is
+made by a program: never edit it by hand, the next build replaces it. What people write (translators' names, reader modes)
+is in `configs/`.
+
+To build it yourself from the source texts instead of downloading it:
+
+```bash
+scripts/setup.sh --build
+```
+
+It also fetches SuttaCentral's `sc-data` and the project's `offline-data` (about 2 GB more), takes six or seven minutes and
+checks the result with `node test-search-db.js`.
+
+## This documentation
+
+Its own repository, [`dg-docs`](https://github.com/dhammagift/dg-docs), built in two languages:
 
 ```bash
 git clone https://github.com/dhammagift/dg-docs.git && cd dg-docs
 npm install
-npm run build      # English version → build/
-npm run build:ru   # Russian version → build-ru/
+npm run build      # English → build/
+npm run build:ru   # Russian → build-ru/
 ```
-
-`dg-node/dg-docs/` is a git-ignored clone of that repository's `dist`
-branch (the built pages, which CI publishes); `setup.sh` clones it, and the
-servers refresh it from `dist` (a test host may follow `dist-preview`).
-
-## The search database (`dg.db`) and the Fastify server
-
-The Fastify server exists because `grep` was not
-the slow part: a full-corpus `/search?q=dukkha` took about 42 seconds, of
-which raw `grep` was half a second — the rest was re-reading thousands of JSON
-files to fill in quotes, translations and titles for the hits. Moving the
-whole corpus into SQLite made that enrichment an indexed lookup instead of a
-filesystem walk, and the same query now answers in roughly two seconds.
-
-### Building it
-
-```bash
-npm run build-search-db     # → dg.db, about 1 GB, ~85 seconds
-```
-
-The build reads the corpus directly — the same trees `scripts/setup.sh` wires
-up — and derives everything it needs itself.
-
-`dg.db` is generated and git-ignored. Never hand-edit it: the next build
-replaces the file wholesale. Anything written by a person — translator
-credits, reader modes, translator priority — lives in `configs/` instead.
-
-To check a freshly built database:
-
-```bash
-node test-search-db.js
-```
-
-It asserts the invariants a silent build regression would break: that the
-corpus is actually there, that the index does substring matching rather than
-prefix matching, that diacritics and `ё`/`е` fold, that hidden translations
-stay out of the index, that no segment is stored twice, and that the search
-queries use indexes instead of scanning.
-
-### Node version
-
-The server reads the database through **`node:sqlite`, built into Node since
-22.5** — there is no `better-sqlite3` or other native module to compile. That
-also makes the Node version a hard requirement rather than a preference: on
-anything older, `require('node:sqlite')` throws
-`ERR_UNKNOWN_BUILTIN_MODULE` and the server does not start.
-
-### Running
-
-```bash
-npm run start:fastify             # port 3000
-PORT=3005 npm run start:fastify   # or anywhere else
-```
-
-### Under PM2
-
-```bash
-pm2 start dg-fastify.js --name dg-prod
-pm2 save
-```
-
-One process (PM2's fork mode) is enough, and that is how dhamma.gift runs: `node:sqlite` is
-synchronous, so the searches run in worker threads — two for the first page of results, two for the
-rest — and a heavy search (`ana`, ~3,000 texts) no longer holds up anyone else's query. A dead worker
-falls back to a run in the main process.
-
 
 ## Telegram bot (`dgift_bot`)
 
