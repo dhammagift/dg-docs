@@ -43,10 +43,10 @@ translations, the Uposatha calendar and these docs run on your machine.
 | Update | `cd dg-node && git pull && scripts/setup.sh` |
 | Remove it | delete the folders `dg-node` and `dg-data` |
 
-What stays with dhamma.gift: the [voice](/tts) comes from `api.dhamma.gift`, and signing in and the search by meaning need
-the site's own keys.
+What stays with dhamma.gift: the [voice](/tts) and the search by meaning come from `api.dhamma.gift`, so they need the
+internet, and signing in needs the site's own keys.
 
-## Your own translations {#my-translations}
+## Your own translations
 
 Put your files into `dg-node/my-translations/` and start the site again. They appear in the reader, in the list of
 translations and in the search, beside the others; a new language works too. Take a file out, and it is gone at the next start.
